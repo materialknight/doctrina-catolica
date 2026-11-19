@@ -3098,7 +3098,7 @@ title: Deuteronomio
 [33, 26](#c33-v26) [[278]](#n-278){:#rn-278} No hay igual al Dios de Yeschurún, el que en auxilio tuyo marcha sobre los cielos, y en su majestad sobre las nubes.
 {:#c33-v26}
 
-[33, 27](#c33-v27) [[279]](#n-279){:#rn-279} El Dios eterno es refugio (tuyo), y tu sostén son los brazos eternos. El mismo expulsa delante de ti al enemigo, y dice: "¡Destruye!". Israel habita en seguridad, la fuente de Jacob brota aparte, en una tierra de trigo y de vino y cuyos cielos destilan el rocío.
+[33, 27](#c33-v27) [[279]](#n-279){:#rn-279} El Dios eterno es refugio (tuyo), y tu sostén son los brazos eternos. Él mismo expulsa delante de ti al enemigo, y dice: "¡Destruye!". Israel habita en seguridad, la fuente de Jacob brota aparte, en una tierra de trigo y de vino y cuyos cielos destilan el rocío.
 {:#c33-v27}
 
 [33, 28](#c33-v28) [[280]](#n-280){:#rn-280} ¡Dichoso tú, oh Israel! ¿Quién como tú, oh pueblo salvado por Yahvé, el escudo de tu auxilio, y la espada de tu triunfo? Tus enemigos rehusarán reconocerte, pero tú hollarás sus alturas.»

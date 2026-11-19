@@ -225,8 +225,10 @@ title: Carta del apóstol san Pablo a Tito
 [2, 11](#c2-v11) ss. En este pasaje usado como Epístola de Navidad. S. Pablo vincula según se ve la primera venida de Jesús como Maestro (v. [11](#c2-v11) y 12) con su Parusía o segunda venida como premio (v. [13](#c2-v13)). «He aquí que vengo presto, y conmigo mi recompensa» (Apocalipsis [22, 12](apocalipsis#c22-v12)).
 {:#nt-c2-v11}
 
-[2, 13](#c2-v13) **La dichosa esperanza**: Así se llama el segundo advenimiento de Cristo en gloria y majestad (2 Tesalonicenses [2, 8](2-tesalonicenses#c2-v8); 1 Timoteo [6, 14](1-timoteo#c6-v14); 2 Timoteo [1, 10](2-timoteo#c1-v10); [4, 1](2-timoteo#c4-v1); [4, 8](2-timoteo#c4-v8)). Dios y Salvador: No se refiere esta vez al Padre, sino, según el contexto, solo a Jesucristo. Así lo han interpretado los Padres griegos y latinos.
+[2, 13](#c2-v13) **La dichosa esperanza**: Así se llama el segundo advenimiento de Cristo en gloria y majestad (2 Tesalonicenses [2, 8](2-tesalonicenses#c2-v8); 1 Timoteo [6, 14](1-timoteo#c6-v14); 2 Timoteo [1, 10](2-timoteo#c1-v10); [4, 1](2-timoteo#c4-v1); [4, 8](2-timoteo#c4-v8)).
 {:#nt-c2-v13}
+
+**Dios y Salvador**: No se refiere esta vez al Padre, sino, según el contexto, solo a Jesucristo. Así lo han interpretado los Padres griegos y latinos.
 
 [2, 14](#c2-v14)
 {:#nt-c2-v14}

@@ -821,7 +821,7 @@ title: 2 Macabeos
 [7, 22](#c7-v22) [[\*\*]](#nt-c7-v22) les dijo: «Yo no sé cómo fuisteis formados en mi seno; porque ni yo os di el alma, el espíritu y la vida, ni fui tampoco la que coordiné los miembros de cada uno de vosotros;
 {:#c7-v22}
 
-[7, 23](#c7-v23) [[\*\*]](#nt-c7-v23) sino que el Creador del universo es el que formó al hombre en su origen, y el que dio principio a todas las cosas; y El mismo os volverá por su misericordia el espíritu y la vida, puesto que ahora, por amor de sus leyes, no hacéis aprecio de vosotros mismos.»
+[7, 23](#c7-v23) [[\*\*]](#nt-c7-v23) sino que el Creador del universo es el que formó al hombre en su origen, y el que dio principio a todas las cosas; y Él mismo os volverá por su misericordia el espíritu y la vida, puesto que ahora, por amor de sus leyes, no hacéis aprecio de vosotros mismos.»
 {:#c7-v23}
 
 [7, 24](#c7-v24) Antíoco, considerándose humillado y creyendo que aquellas voces eran un insulto a él, como quedase todavía el más pequeño de todos, comenzó no solo a persuadirle con palabras, sino a asegurarle también con juramento, que le haría rico y feliz si abandonaba las leyes de sus padres, y que le tendría por uno de sus amigos, y le daría cuanto necesitase.
@@ -2172,7 +2172,7 @@ A la oración el sacerdote debe unir el espíritu de desinterés. El sacerdote d
 [7, 22](#c7-v22) Cf. Job [10, 8](job#c10-v8) ss.; Salmo [138, 15](salmos#c138-v15); Eclesiastés [11, 5](eclesiastes#c11-v5): Notemos la distinción entre el **alma** y el **espíritu**, que coincide con San Pablo (1 Tesalonicenses [5, 23](1-tesalonicenses#c5-v23); Hebreos [4, 12](hebreos#c4-v12)).
 {:#nt-c7-v22}
 
-[7, 23](#c7-v23) **El mismo os volverá**, etc.: He aquí el motivo más firme de la fortaleza de esta familia de mártires: la virtud de la esperanza (véase v. [9](#c7-v9)).
+[7, 23](#c7-v23) **Él mismo os volverá**, etc.: He aquí el motivo más firme de la fortaleza de esta familia de mártires: la virtud de la esperanza (véase v. [9](#c7-v9)).
 {:#nt-c7-v23}
 
 [7, 27](#c7-v27) **Ten piedad de mí**... ¡«y déjate martirizar»! Una madre del mundo habría dicho exactamente lo contrario.

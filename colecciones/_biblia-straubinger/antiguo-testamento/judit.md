@@ -930,7 +930,7 @@ No existiendo el original hebreo (arameo), seguimos en esta traducción el texto
 
 ### Aquior bendice a Judit
 
-[13, 27](#c13-v27) También Aquior, al ser llamado, se presentó, y Judit le dijo: «El Dios de Israel, de quien tú diste testimonio de que sabe tomar venganza de sus enemigos, El mismo ha cortado esta noche por mi mano la cabeza de todos los incrédulos.
+[13, 27](#c13-v27) También Aquior, al ser llamado, se presentó, y Judit le dijo: «El Dios de Israel, de quien tú diste testimonio de que sabe tomar venganza de sus enemigos, Él mismo ha cortado esta noche por mi mano la cabeza de todos los incrédulos.
 {:#c13-v27}
 
 [13, 28](#c13-v28) Y para que conozcas que es así, ve aquí la cabeza de Holofernes, el que en su soberbia despreció al Dios de Israel y te amenazó con muerte, diciendo: «Después de mi triunfo sobre el pueblo de Israel, mandaré atravesarte el costado con la espada».»

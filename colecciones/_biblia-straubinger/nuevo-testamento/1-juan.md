@@ -307,7 +307,7 @@ title: Primera carta del apóstol san Juan
 [5, 5](#c5-v5) ¿Quién es el que vence al mundo sino el que cree que Jesús es el Hijo de Dios?
 {:#c5-v5}
 
-[5, 6](#c5-v6) El mismo es el que vino a través de agua y de sangre: Jesucristo; no en el agua solamente, sino en el agua y en la sangre; y el Espíritu es el que da testimonio, por cuanto el Espíritu es la verdad [[\*\*]](#nt-c5-v6).
+[5, 6](#c5-v6) Él mismo es el que vino a través de agua y de sangre: Jesucristo; no en el agua solamente, sino en el agua y en la sangre; y el Espíritu es el que da testimonio, por cuanto el Espíritu es la verdad [[\*\*]](#nt-c5-v6).
 {:#c5-v6}
 
 [5, 7](#c5-v7) Porque tres son los que dan testimonio [en el cielo: el Padre, el Verbo y el Espíritu Santo, y estos tres son uno [[\*\*]](#nt-c5-v7).

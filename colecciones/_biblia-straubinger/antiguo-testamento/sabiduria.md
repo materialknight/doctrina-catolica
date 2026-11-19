@@ -1196,7 +1196,7 @@ Tratándose de un libro deuterocanónico, que no está en la Biblia hebrea, pres
 [15, 16](#c15-v16) Porque es hombre quien los hizo, y recibió prestado el espíritu quien los formó; ni jamás podrá hombre alguno fabricar un dios semejante a sí;
 {:#c15-v16}
 
-[15, 17](#c15-v17) por cuanto, siendo mortal, forma con manos sacrílegas una cosa muerta. El mismo es mejor que aquellos a quienes adora, pues él, aunque mortal, ha obtenido la vida, pero aquellos nunca vivirán.
+[15, 17](#c15-v17) por cuanto, siendo mortal, forma con manos sacrílegas una cosa muerta. Él mismo es mejor que aquellos a quienes adora, pues él, aunque mortal, ha obtenido la vida, pero aquellos nunca vivirán.
 {:#c15-v17}
 
 [15, 18](#c15-v18) [[\*\*]](#nt-c15-v18) Y aun adoran a los más viles animales, que comparados con las demás bestias irracionales, son de peor condición que estas.

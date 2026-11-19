@@ -316,7 +316,7 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [3, 15](#c3-v15) y disteis muerte al autor de la vida, a quien Dios ha levantado de entre los muertos; de lo cual nosotros somos testigos.
 {:#c3-v15}
 
-[3, 16](#c3-v16) Por la fe en su nombre, a este a quien vosotros veis y conocéis, Su nombre le ha fortalecido; y la fe que de Él viene, es la que le dio esta perfecta salud delante de todos vosotros» [[\*\*]](#nt-c3-v16).
+[3, 16](#c3-v16) Por la fe en su Nombre, a este a quien vosotros veis y conocéis, Su Nombre le ha fortalecido; y la fe que de Él viene, es la que le dio esta perfecta salud delante de todos vosotros» [[\*\*]](#nt-c3-v16).
 {:#c3-v16}
 
 #### Pedro exhorta al pueblo a creer en Cristo
@@ -776,7 +776,7 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [7, 37](#c7-v37) Este es aquel Moisés que dijo a los hijos de Israel: "Dios os suscitará un profeta de entre vuestros hermanos, como a mí".
 {:#c7-v37}
 
-[7, 38](#c7-v38) Este es aquel que estuvo en medio del pueblo congregado en el desierto, con el ángel que le hablaba en el monte Sina, y con nuestros padres; el cual recibió también palabras de vida para dároslas [[\*\*]](#nt-c7-v38).
+[7, 38](#c7-v38) Este es aquel que estuvo en medio del pueblo congregado en el desierto, con el Ángel que le hablaba en el monte Sinaí, y con nuestros padres; el cual recibió también palabras de vida para dároslas [[\*\*]](#nt-c7-v38).
 {:#c7-v38}
 
 [7, 39](#c7-v39) A este no quisieron someterse nuestros padres; antes bien lo desecharon y con sus corazones se volvieron a Egipto,
@@ -1262,7 +1262,7 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [10, 42](#c10-v42) Él nos mandó predicar al pueblo y dar testimonio de que Este es Aquel que ha sido destinado por Dios a ser juez de los vivos y de los muertos [[\*\*]](#nt-c10-v42).
 {:#c10-v42}
 
-[10, 43](#c10-v43) De Este dan testimonio todos los profetas (diciendo) que cuantos crean en Él, recibirán remisión de los pecados por su nombre» [[\*\*]](#nt-c10-v43).
+[10, 43](#c10-v43) De Este dan testimonio todos los profetas (diciendo) que cuantos crean en Él, recibirán remisión de los pecados por su Nombre» [[\*\*]](#nt-c10-v43).
 {:#c10-v43}
 
 #### Bautismo de Cornelio
@@ -1778,7 +1778,7 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [15, 13](#c15-v13) Después que ellos callaron, tomó Santiago la palabra y dijo: «Varones, hermanos, escuchadme [[\*\*]](#nt-c15-v13).
 {:#c15-v13}
 
-[15, 14](#c15-v14) Simeón ha declarado cómo primero Dios ha visitado a los gentiles para escoger de entre ellos un pueblo consagrado a su nombre [[\*\*]](#nt-c15-v14).
+[15, 14](#c15-v14) Simeón ha declarado cómo primero Dios ha visitado a los gentiles para escoger de entre ellos un pueblo consagrado a su Nombre [[\*\*]](#nt-c15-v14).
 {:#c15-v14}
 
 [15, 15](#c15-v15) Con esto concuerdan las palabras de los profetas, según está escrito:
@@ -2639,7 +2639,7 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [22, 15](#c22-v15) Porque le serás testigo ante todos los hombres, de lo que has visto y oído.
 {:#c22-v15}
 
-[22, 16](#c22-v16) Ahora pues, ¿por qué te detienes? Levántate, bautízate y lava tus pecados, invocando su nombre".
+[22, 16](#c22-v16) Ahora pues, ¿por qué te detienes? Levántate, bautízate y lava tus pecados, invocando su Nombre".
 {:#c22-v16}
 
 [22, 17](#c22-v17) Y acaeció que yo, hallándome de vuelta en Jerusalén y orando en el Templo tuve un éxtasis;
@@ -3488,7 +3488,7 @@ Dante alude a esto en el «Paraíso» por boca de S. Pedro Damián, presentando 
 [3, 13](#c3-v13) Nótese cómo los apóstoles, al hablar de Dios, distinguen siempre con perfecta propiedad las divinas Personas. San Pedro llama Dios de Abrahán, de Isaac y de Jacob al divino Padre, esto es, a la primera Persona, pues añade que «glorificó a su Hijo Jesús», y sería una monstruosidad decir que Cristo es Hijo de la Trinidad o de una Esencia divina impersonal, como lo hizo el herético P. Berruyer, a quien refuta admirablemente San Alfonso de Ligorio. Tal error, en el cual quizás incurre hoy sin darse cuenta más de un cristiano, es lo que el IV Concilio Lateranense llama «la cuaternidad» (Denz. 431).
 {:#nt-c3-v13}
 
-[3, 16](#c3-v16) **Por la fe en su nombre**: La fe excede, pues, infinitamente todo poder humano. Y si el mundo no le da tanta importancia es porque, como dice S. Ambrosio, «el corazón estrecho de los impíos no puede contener la grandeza de la fe». Véase Mateo [9, 22](mateo#c9-v22); Marcos [5, 34](marcos#c5-v34); Lucas [7, 50](lucas#c7-v50); [8, 48](lucas#c8-v48); [17, 19](lucas#c17-v19); [18, 42](lucas#c18-v42); etc.
+[3, 16](#c3-v16) **Por la fe en su Nombre**: La fe excede, pues, infinitamente todo poder humano. Y si el mundo no le da tanta importancia es porque, como dice S. Ambrosio, «el corazón estrecho de los impíos no puede contener la grandeza de la fe». Véase Mateo [9, 22](mateo#c9-v22); Marcos [5, 34](marcos#c5-v34); Lucas [7, 50](lucas#c7-v50); [8, 48](lucas#c8-v48); [17, 19](lucas#c17-v19); [18, 42](lucas#c18-v42); etc.
 {:#nt-c3-v16}
 
 [3, 17](#c3-v17) Véase en Mateo [27, 18](mateo#c27-v18) y nota la seducción del pueblo por los sacerdotes de Israel.
@@ -3548,7 +3548,7 @@ Sobre la **resurrección de entre los muertos**, cf. también Filipenses [3, 11]
 [4, 16](#c4-v16) ss. Ejemplo clásico del *espíritu farisaico* que peca contra la luz (Juan [9, 30](juan#c9-v30)): no pueden negar la verdad del milagro, pero entonces, en vez de admitirla, tratan de ocultarla. Véase el caso notable del ciego de nacimiento en Juan [9](juan#c9). Esto muestra, además, que, como enseñó Jesús, no es el milagro lo que engendra la fe (Lucas [16, 31](lucas#c16-v31) y nota), sino la Palabra sembrada en el corazón que la entiende (Mateo [13, 23](mateo#c13-v23) y nota).
 {:#nt-c4-v16}
 
-[4, 19](#c4-v19) Cf. un caso análogo en [5, 29](c5-v29). Admirable respuesta, preciosa luz y estímulo. No somos autómatas para dejarnos llevar ciegamente (1 Corintios [12, 2](1-corintios#c12-v2)). Sabemos que Dios no se contradice, por lo cual no puede haber oposición entre la obediencia a los que en Su nombre mandan y la voluntad divina. En caso de conflicto como este, Él mismo nos da la conciencia que ha de ser quien decida (cf. [17, 11](#c17-v11); Romanos [14, 23](romanos#c14-v23); 1 Tesalonicenses [5, 21](1-tesalonicenses#c5-v21); Santiago [4, 17](santiago#c4-v17), etc.).
+[4, 19](#c4-v19) Cf. un caso análogo en [5, 29](c5-v29). Admirable respuesta, preciosa luz y estímulo. No somos autómatas para dejarnos llevar ciegamente (1 Corintios [12, 2](1-corintios#c12-v2)). Sabemos que Dios no se contradice, por lo cual no puede haber oposición entre la obediencia a los que en su Nombre mandan y la voluntad divina. En caso de conflicto como este, Él mismo nos da la conciencia que ha de ser quien decida (cf. [17, 11](#c17-v11); Romanos [14, 23](romanos#c14-v23); 1 Tesalonicenses [5, 21](1-tesalonicenses#c5-v21); Santiago [4, 17](santiago#c4-v17), etc.).
 {:#nt-c4-v19}
 
 [4, 20](#c4-v20) En esta bellísima confesión, que más parece un desahogo del alma apostólica, vemos la fuerza incontenible del Evangelio, «vino nuevo que rompe los cueros viejos» (Mateo [9, 17](mateo#c9-v17); cf. Job [32, 19](job#c32-v19)). Es la embriaguez del Espíritu, que los hacía pasar por borrachos ante el mundo ([2, 13](#c2-v13) y [15](#c2-v15)), como Cristo pasaba por loco ante sus parientes (Marcos [3, 21](marcos#c3-v21)).
@@ -3738,7 +3738,7 @@ Como observa Boudou, y también Fillion, Knabenbauer, etc., según S. Clemente R
 
 **Como a mí**: algunos traducen «semejante a mí», pero el contexto muestra claramente que el pensamiento de Esteban, como lo dice Fillion, es hacer un paralelo de Moisés con Cristo, no en cuanto a su persona, sino por cuanto este otro Príncipe y Redentor, bien superior a Moisés, no obstante haber sido muy manifiestamente acreditado por Dios, fue sin embargo rechazado por los judíos como lo fuera Moisés (v. [35](#c7-v35)), y luego resucitó de entre los muertos para cumplir su obra después de ese rechazo. Tal es el claro sentido de las palabras de Jesús en Juan [12, 24](juan#c12-v24); Lucas [24, 26](lucas#c24-v26) y [46](lucas#c24-v46) s., etc.
 
-[7, 38](#c7-v38) **Pueblo congregado**: literalmente *Iglesia*, que significa la asamblea o congregación de *los sacados afuera*. Así llama Esteban en pleno desierto al conjunto de los hijos de Israel sacados de Egipto, Jesús se propuso congregar en uno a todos los hijos de Dios que estaban dispersos (Juan [11, 52](juan#c11-v52)), y, después de su rechazo por Israel, «Dios visitó a los gentiles para escoger de entre ellos un pueblo para su nombre» ([15, 14](#c15-v14)). Los cristianos, según lo dice Cristo muchas veces, no son ya del mundo, porque Él los ha sacado fuera del mundo (cf. Juan [15, 19](juan#c15-v19); [17, 14](juan#c17-v14)-16; etc.).
+[7, 38](#c7-v38) **Pueblo congregado**: Literalmente: «Iglesia», que significa la «asamblea o congregación de los *sacados afuera*». Así llama Esteban en pleno desierto al conjunto de los hijos de Israel sacados de Egipto, Jesús se propuso congregar en uno a todos los hijos de Dios que estaban dispersos (Juan [11, 52](juan#c11-v52)), y, después de su rechazo por Israel, «Dios visitó a los gentiles para escoger de entre ellos un pueblo para su Nombre» ([15, 14](#c15-v14)). Los cristianos, según lo dice Cristo muchas veces, no son ya del mundo, porque Él los ha sacado fuera del mundo (cf. Juan [15, 19](juan#c15-v19); [17, 14](juan#c17-v14)-16, etc.).
 {:#nt-c7-v38}
 
 **Para dároslas**: otros traen «dárnoslas». Recibir las Palabras del Padre para dárnoslas, es la misión que se atribuye el mismo Jesús (Juan [17, 8](juan#c17-v8); Hebreos [1, 2](hebreos#c1-v2)). Notemos que aun al mensaje de Moisés se llama aquí **palabras de vida**. ¡Cuánto más no lo serán las del Evangelio! Cf. Juan [6, 36](juan#c6-v36); [12, 49](juan#c12-v49) s.; [15, 15](juan#c15-v15), etc.
@@ -4554,7 +4554,7 @@ Es muy de recordar este ejemplo, para no confundir esa abundancia de predicació
 
 **Sin saber**, etc.: Vemos que el don de profecía, que S. Pablo posee en grado eminentísimo, no significa que supiese por sí mismo lo que iba a sucederle, sino cuando Dios se lo revela especialmente (cf. v. [25](#c20-v25); 2 Timoteo [4, 6](2-timoteo#c4-v6); 2 Pedro [1, 14](2-pedro#c1-v14)).
 
-[20, 24](#c20-v24) **El ministerio**: la *Vulgata* dice «el ministerio de la palabra». Nótese la preciosa expresión «**el Evangelio de la gracia**». En el v. [32](#c20-v32) lo llama «*la palabra de su gracia*», siempre empeñado en mostrar el carácter esencialmente misericordioso del mensaje de Cristo, que El mismo llamó «la Buena Nueva».
+[20, 24](#c20-v24) **El ministerio**: la *Vulgata* dice «el ministerio de la palabra». Nótese la preciosa expresión «**el Evangelio de la gracia**». En el v. [32](#c20-v32) lo llama «*la palabra de su gracia*», siempre empeñado en mostrar el carácter esencialmente misericordioso del mensaje de Cristo, que Él mismo llamó «la Buena Nueva».
 {:#nt-c20-v24}
 
 [20, 27](#c20-v27) **El designio entero**: Es lo que Jesús había ordenado en Mateo [28, 20](mateo#c28-v20) (cf. 2 Corintios [4, 2](2-corintios#c4-v2); Gálatas [1, 10](galatas#c1-v10); 2 Timoteo [2, 15](2-timoteo#c2-v15)). Bien sabía el apóstol que pronto vendrían falsos pastores (v. [29](#c20-v29) ss.). Véase en Apocalipsis [22, 18](apocalipsis#c22-v18) s., las maldiciones de los que disminuyen o aumentan las Palabras de Dios.
