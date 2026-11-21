@@ -5515,7 +5515,7 @@ Aducen asimismo el testimonio de los Padres y antiguos intérpretes que se han p
 [8, 11](#c8-v11)
 {:#nt-c8-v11}
 
-> «La palomau002014 volvió al arca, con un ramo de olivo en el pico. De igual modo, el alma que es semejante a la paloma, vuelve de nuevo al Señor, porque en él halla descanso.» (Sermón del Sábado Santo)
+> «La paloma —dice san Buenaventura— volvió al arca, con un ramo de olivo en el pico. De igual modo, el alma que es semejante a la paloma, vuelve de nuevo al Señor, porque en él halla descanso.» (Sermón del Sábado Santo)
 
 Desde entonces el ramo de olivo se toma como símbolo de la paz. Tanto la paloma como el aceite de olivos son también símbolos del Espíritu Santo, cuya obra pacificadora no debemos olvidar en esta primera reconciliación del género humano con Dios; pues la paz es, según San Pablo, «fruto del Espíritu» (Gálatas [5, 22](galatas#c5-v22)). Sobre la actividad del Espíritu Santo en la creación véanse las notas a Génesis [1, 1](genesis#c1-v1) y [2](#c1-v2).
 

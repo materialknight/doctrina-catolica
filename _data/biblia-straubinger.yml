@@ -26,30 +26,33 @@ contenido:
           - encabezado: Rut
             enlace: biblia-straubinger/rut#
           - encabezado: Introducción a los libros de Samuel
-            enlace: biblia-straubinger/libros-de-samuel
+            enlace: biblia-straubinger/libros-de-samuel#
             sublista:
               - encabezado: 1 Samuel (I Reyes)
                 enlace: biblia-straubinger/1-samuel#
               - encabezado: 2 Samuel (II Reyes)
                 enlace: biblia-straubinger/2-samuel#
           - encabezado: Introducción a los libros de Reyes
-            enlace: biblia-straubinger/libros-de-reyes
+            enlace: biblia-straubinger/libros-de-reyes#
             sublista:
               - encabezado: 1 Reyes (III Reyes)
                 enlace: biblia-straubinger/1-reyes#
               - encabezado: 2 Reyes (IV Reyes)
                 enlace: biblia-straubinger/2-reyes#
           - encabezado: Introducción a los libros de Crónicas
-            enlace: biblia-straubinger/libros-de-cronicas
+            enlace: biblia-straubinger/libros-de-cronicas#
             sublista:
               - encabezado: 1 Crónicas (I Paralipómenos)
                 enlace: biblia-straubinger/1-cronicas#
               - encabezado: 2 Crónicas (II Paralipómenos)
                 enlace: biblia-straubinger/2-cronicas#
-          - encabezado: Esdras
-            enlace: biblia-straubinger/esdras#
-          - encabezado: Nehemías
-            enlace: biblia-straubinger/nehemias#
+          - encabezado: Introducción a Esdras y Nehemías
+            enlace: biblia-straubinger/esdras-y-nehemias#
+            sublista:
+              - encabezado: Esdras
+                enlace: biblia-straubinger/esdras#
+              - encabezado: Nehemías
+                enlace: biblia-straubinger/nehemias#
           - encabezado: Tobías
             enlace: biblia-straubinger/tobias#
           - encabezado: Judit

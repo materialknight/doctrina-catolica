@@ -2108,9 +2108,9 @@ Después que yo llegué a Egipto en el año treinta y ocho del reinado del rey P
 
 [15](#c29-v15){:#c29-v15} [[391]](#n-391){:#rn-391} Encierra la limosna en el seno del pobre, y ella rogará por ti para librarte de todo mal.
 
-[16](#c29-v16){:#c29-v16} [[392]](#n-392){:#rn-392},
+[16](#c29-v16){:#c29-v16} [[392]](#n-392){:#rn-392} .
 
-[17](#c29-v17){:#c29-v17} ,
+[17](#c29-v17){:#c29-v17} .
 
 [18](#c29-v18){:#c29-v18} Peleará contra tu enemigo mejor que el escudo y la lanza de un campeón.
 

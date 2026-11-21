@@ -2573,7 +2573,7 @@ title: 1 Samuel (I Reyes)
 [30, 12](#c30-v12) Le dieron también un trozo de torta de higos secos, y dos atados de pasas. Y cuando hubo comido, se recobró; pues no había comido pan, ni bebido agua, en tres días y tres noches.
 {:#c30-v12}
 
-[30, 13](#c30-v13) Preguntole David: «¿De quién eres y de dónde vienes?» Contestó:« Soy un esclavo egipcio que sirvo a un amalecita; hace tres días me abandonó mi amo, porque caí enfermo.
+[30, 13](#c30-v13) Preguntole David: «¿De quién eres y de dónde vienes?» Contestó: «Soy un esclavo egipcio que sirvo a un amalecita; hace tres días me abandonó mi amo, porque caí enfermo.
 {:#c30-v13}
 
 [30, 14](#c30-v14) [[237]](#n-237){:#rn-237} Hicimos una incursión en la parte meridional de los cereteos y de Judá, y por el mediodía de Caleb; y hemos quemado a Siceleg.»

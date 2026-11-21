@@ -798,7 +798,7 @@ Así Jeremías llama Jacob e Israel al Hijo de Dios, que ha recibido del Padre d
 
 Por tanto, que ninguno piense que existe otro Dios Padre distinto de nuestro Creador, como lo imaginan los herejes, que desprecian al Dios verdadero y hacen un ídolo del Dios inexistente, creándose un padre por encima de nuestro Creador y tienen para sí el haber descubierto algo más grande que la verdad.
 
-En realidad, todos estos son impíos y blasfeman contra su Creador y Padre ,como ya hemos demostrado en la Exposición y Refutación de la Falsa Gnosis. Otros, todavía desprecian la venida del Hijo de Dios y la economía de su encarnación trasmitida por los apóstoles y vaticinada por los profetas para la restauración de la humanidad, como concisamente hemos demostrado.
+En realidad, todos estos son impíos y blasfeman contra su Creador y Padre, como ya hemos demostrado en la Exposición y Refutación de la Falsa Gnosis. Otros, todavía desprecian la venida del Hijo de Dios y la economía de su encarnación trasmitida por los apóstoles y vaticinada por los profetas para la restauración de la humanidad, como concisamente hemos demostrado.
 
 También a estas personas hay que contarlas entre los incrédulos. Otros todavía no acogen los dones del Espíritu Santo y rechazan el carisma profético, por cuyo rocío el hombre produce frutos de vida divina. De estos dice Isaías: «Serán como un terebinto sin hojas y como un jardín sin agua» (Is [1, 30]({{ "biblia-straubinger/isaias#c1-v30" | relative_url }})). Estos no son de utilidad alguna para Dios, pues no producen frutos.
 

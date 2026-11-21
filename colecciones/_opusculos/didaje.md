@@ -368,7 +368,7 @@ El manuscrito que preserva completa la *Didajé* (el *Codex Hierosolymitanus*) f
 [16, 4](#c16-v4) Habiendo aumentado la iniquidad, unos a otros se odiarán, se perseguirán y se traicionarán; y entonces aparecerá el Engañador del mundo diciéndose Hijo de Dios, y hará señales y prodigios. La tierra será entregada en sus manos, y cometerá iniquidades como jamás se han visto desde el principio.
 {:#c16-v4}
 
-[16, 5](#c16-v5) [[\*\*]](#nt-c16-v5) Entonces la obra de cada uno será probada por el fuego, y muchos serán escandalizados y perecerán, pero los que perseveren en La Fé, serán salvados por este Depósito.
+[16, 5](#c16-v5) [[\*\*]](#nt-c16-v5) Entonces la obra de cada uno será probada por el fuego, y muchos serán escandalizados y perecerán, pero los que perseveren en la Fe, serán salvados por este Depósito.
 {:#c16-v5}
 
 [16, 6](#c16-v6) Y entonces aparecerán las señales de la verdad: Primero, la señal de la apertura del cielo, despues la señal del sonido de trompeta, y finalmente, la resurrección de los muertos.
@@ -394,7 +394,7 @@ Lo que aparece al final de este versículo es «La Regla de Plata»: «No hagas 
 [1, 3](#c1-v3) Compárese este y los siguentes 2 versículos con Mateo [5, 38]({{ "biblia-straubinger/mateo#c5-v38" | relative_url }})-48 y Lucas [6, 27]({{ "biblia-straubinger/lucas#c6-v27" | relative_url }})-36.
 {:#nt-c1-v3}
 
-[4, 5](#c4-v5) Cp. Eclesiástico [4, 31]({{ "biblia-straubinger/eclesiastico#c4-v31" | relative_url }}).
+[4, 5](#c4-v5) Cp. Eclesiástico [4, 31 (36)]({{ "biblia-straubinger/eclesiastico#c4-v36" | relative_url }}).
 {:#nt-c4-v5}
 
 [4, 14](#c4-v14) Este versículo se explica en todo el Capítulo [14](#c14).
@@ -421,7 +421,7 @@ Lo que aparece al final de este versículo es «La Regla de Plata»: «No hagas 
 [9, 5](#c9-v5) Cp. Mateo [7, 6]({{ "biblia-straubinger/mateo#c7-v6" | relative_url }}).
 {:#nt-c9-v5}
 
-[10, 6](#c10-v6) «Hosanna» es la transliteración de una expresión hebrea que significa «sálvanos ya». El Domingo de Ramos, cuando Jesús entra en Jerusalén, la multitud lo recibe tendiendo ramas en su camino, y aclamando: «¡*Hosanna* al Hijo de David! ¡Bendito el que viene en el nombre del Señor!» (Mateo [21, 8]({{ "biblia-straubinger/mateo#c21-v8" | relative_url }})-9), y unos muchachos lo aclaman *en el Templo* (Mateo [21, 15]({{ "biblia-straubinger/mateo#c21-v15" | relative_url }})). Todo eso da cumplimiento al Salmo [118, 25]({{ "biblia-straubinger/salmos#c117-v25" | relative_url }})-27:
+[10, 6](#c10-v6) «Hosanna» es la transliteración de una expresión hebrea que significa «sálvanos ya». El Domingo de Ramos, cuando Jesús entra en Jerusalén, la multitud lo recibe tendiendo ramas en su camino, y aclamando: «¡*Hosanna* al Hijo de David! ¡Bendito el que viene en el nombre del Señor!» (Mateo [21, 8]({{ "biblia-straubinger/mateo#c21-v8" | relative_url }})-9), y unos muchachos lo aclaman *en el Templo* (Mateo [21, 15]({{ "biblia-straubinger/mateo#c21-v15" | relative_url }})). Todo eso da cumplimiento al Salmo [118 (117), 25]({{ "biblia-straubinger/salmos#c117-v25" | relative_url }})-27:
 {:#nt-c10-v6}
 
 > 25 ¡Danos, oh Señor, la salvación; danos, oh Señor, la victoria!<br>
@@ -450,7 +450,7 @@ El cumplimiento de esa profecía se oscurece un poco en algunas traducciones bí
 [11, 7](#c11-v7) El pecado imperdonable es la blasfemia contra el Espíritu Santo, es decir: el endurecimiento contra Él, lo cual generalmente implica estorbar, con persecusión o calumnias, el apostolado de un profeta, a sabiendas de que viene de Dios; es el pecado imperdonable porque el endurecimiento es lo contrario del arrepentimiento (Mateo [12, 22]({{ "biblia-straubinger/mateo#c12-v22" | relative_url }})-37 y Marcos [3, 20]({{ "biblia-straubinger/marcos#c3-v20" | relative_url }})-30. Cp. 2 Timoteo [4, 14]({{ "biblia-straubinger/2-timoteo#c4-v14" | relative_url }})-16, donde Pablo pide a Dios que perdone a los que lo abandonaron pero no al que estorbó su apostolado).
 {:#nt-c11-v7}
 
-Este versículo manda que no se juzgue ni se ponga a prueba públicamente a un profeta mientras esté hablando inspirado por espíritu, para no correr el riesgo de estorbar al Espíritu Santo. En vez de eso, los siguientes versículos mandan observar cuidadosamente lo que enseña y cómo vive, para distinguir si es verdadero o falso profeta.
+Este versículo manda que no se juzgue ni se ponga a prueba públicamente a un profeta mientras esté hablando inspirado por espíritu, para no correr el riesgo de estorbar al Espíritu Santo. En vez de eso, los siguientes versículos mandan observar cuidadosamente qué enseña y cómo vive, para distinguir si es verdadero o falso profeta.
 {:#nt-c11-v7b}
 
 [11, 8](#c11-v8) Recordemos 2 cosas:
@@ -469,7 +469,7 @@ Este versículo manda que no se juzgue ni se ponga a prueba públicamente a un p
 [14, 3](#c14-v3) Esta cita es una paráfrasis de Malaquías [1, 11]({{ "biblia-straubinger/malaquias#c1-v11" | relative_url }}).
 {:#nt-c14-v3}
 
-[16, 5](#c16-v5) Sobre la «prueba de fuego», cp. 1 Corintios [3, 11]({{ "biblia-straubinger/1-corintios#c3-v11" | relative_url }})-17; y sobre el «Depósito de la Fé», véase 1 Timoteo [6, 20]({{ "biblia-straubinger/1-timoteo#c6-v20" | relative_url }}) y 2 Timoteo [1, 12]({{ "biblia-straubinger/2-timoteo#c1-v12" | relative_url }})-14.
+[16, 5](#c16-v5) Sobre la «prueba de fuego», cp. 1 Corintios [3, 11]({{ "biblia-straubinger/1-corintios#c3-v11" | relative_url }})-17; y sobre el «Depósito de la Fe», véase 1 Timoteo [6, 20]({{ "biblia-straubinger/1-timoteo#c6-v20" | relative_url }}) y 2 Timoteo [1, 12]({{ "biblia-straubinger/2-timoteo#c1-v12" | relative_url }})-14.
 {:#nt-c16-v5}
 
 [16, 7](#c16-v7) Esta cita es una paráfrasis de Zacarías [14, 5]({{ "biblia-straubinger/zacarias#c14-v5" | relative_url }}). Cp. 1 Tesalonicenses [3, 13]({{ "biblia-straubinger/1-tesalonicenses#c3-v13" | relative_url }}) y Judas [14]({{ "biblia-straubinger/judas#v14" | relative_url }})-15.

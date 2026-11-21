@@ -4,8 +4,6 @@ title: Introducción a los Libros de Crónicas
 
 {% include bible/toc-auto.html %}
 
-## Introducción
-
 Los dos Libros de los Paralipómenos formaron en su origen un solo libro. Fueron divididos en dos por los Setenta, probablemente por razones prácticas.
 
 «Paralipómenos», es decir «Suplementos», se llaman en griego estos libros porque traen cosas omitidas en los demás libros sagrados; pero además son un resumen de la historia del Antiguo Testamento. Los judíos los llamaban «las Palabras de los Días», y San Jerónimo, para señalar su importancia, les dio el nombre de «Crónica de las Crónicas». Pero no deben confundirse con el Libro de las Crónicas o Anales, tantas veces citados en los libros de los Reyes, y en estos mismos; aquel se perdió, pero es posible que estuviese resumido en estos.

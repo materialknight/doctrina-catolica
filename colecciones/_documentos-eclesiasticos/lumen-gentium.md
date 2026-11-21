@@ -805,7 +805,7 @@ N. B.— Sin la comunión jerárquica no puede ejercerse el ministerio sacrament
 
 [106] Cf. San Cipriano, Epist. 11, 3: PL 4, 242B: Hartel, II 2, p. 497.
 
-[107] Cf. Pontifical Romano, ordenación de los presbíteros , en la imposición de los ornamentos.
+[107] Cf. Pontifical Romano, ordenación de los presbíteros, en la imposición de los ornamentos.
 
 [108] Cf. Pontifical Romano, ordenación de los presbíteros, en el prefacio.
 
