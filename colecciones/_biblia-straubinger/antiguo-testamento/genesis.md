@@ -287,10 +287,10 @@ title: Génesis
 [4, 5](#c4-v5) pero no miró a Caín y su ofrenda, por lo cual se irritó Caín en gran manera, y decayó su semblante.
 {:#c4-v5}
 
-[4, 6](#c4-v6) Entonces dijo Yahvé a Caín: "¿Por qué andas irritado, y por qué ha decaído tu semblante?
+[4, 6](#c4-v6) Entonces dijo Yahvé a Caín: «¿Por qué andas irritado, y por qué ha decaído tu semblante?
 {:#c4-v6}
 
-[4, 7](#c4-v7) [[\*\*]](#nt-c4-v7) ¿No es cierto que si obras bien, podrás alzarlo? Mas si no obras bien, está asechando a la puerta el pecado que desea dominarte; pero tú debes dominarle a él."
+[4, 7](#c4-v7) [[\*\*]](#nt-c4-v7) ¿No es cierto que si obras bien, podrás alzarlo? Mas si no obras bien, está asechando a la puerta el pecado que desea dominarte; pero tú debes dominarle a él.»
 {:#c4-v7}
 
 [4, 8](#c4-v8) [[\*\*]](#nt-c4-v8) Dijo después Caín a su hermano Abel: «Vamos al campo.» Y cuando estuvieron en el campo, se levantó Caín contra su hermano Abel y lo mató.
@@ -301,19 +301,19 @@ title: Génesis
 [4, 9](#c4-v9) [[\*\*]](#nt-c4-v9) Preguntó Yahvé a Caín: «¿Dónde está Abel, tu hermano?» Contestó: «No sé. ¿Soy acaso el gurda de mi hermano?»
 {:#c4-v9}
 
-[4, 10](#c4-v10) [[\*\*]](#nt-c4-v10) Y dijo (Yahvé): "¿Qué has hecho? La voz de la sangre de tu hermano está clamando a Mí desde la tierra.
+[4, 10](#c4-v10) [[\*\*]](#nt-c4-v10) Y dijo (Yahvé): «¿Qué has hecho? La voz de la sangre de tu hermano está clamando a Mí desde la tierra.
 {:#c4-v10}
 
 [4, 11](#c4-v11) [[\*\*]](#nt-c4-v11) Por eso andarás maldito, lejos de esta tierra que abrió su boca para recibir de tu mano la sangre de tu hermano.
 {:#c4-v11}
 
-[4, 12](#c4-v12) Cuando labres la tierra, ella no te dará más su fruto; fugitivo y errante vivirás sobre la tierra."
+[4, 12](#c4-v12) Cuando labres la tierra, ella no te dará más su fruto; fugitivo y errante vivirás sobre la tierra.»
 {:#c4-v12}
 
-[4, 13](#c4-v13) [[\*\*]](#nt-c4-v13) Entonces dijo Caín a Yahvé: "Mi culpa es demasiado grande para soportarla.
+[4, 13](#c4-v13) [[\*\*]](#nt-c4-v13) Entonces dijo Caín a Yahvé: «Mi culpa es demasiado grande para soportarla.
 {:#c4-v13}
 
-[4, 14](#c4-v14) He aquí que hoy me echas de esta tierra y he de esconderme de tu presencia; andaré fugitivo y errante por la tierra, y cualquiera que me encuentre me matará."
+[4, 14](#c4-v14) He aquí que hoy me echas de esta tierra y he de esconderme de tu presencia; andaré fugitivo y errante por la tierra, y cualquiera que me encuentre me matará.»
 {:#c4-v14}
 
 [4, 15](#c4-v15) [[\*\*]](#nt-c4-v15) Yahvé le respondió: «Pues por eso, cualquiera que matare a Caín, lo pagará siete veces.» Y puso Yahvé una señal a Caín para que no lo matara quien lo hallase.
@@ -536,7 +536,7 @@ title: Génesis
 
 #### Noé entra en el arca
 
-[7, 1](#c7-v1) Y dijo Yahvé a Noé: "Entra en el arca, tú y toda tu casa, porque a ti te he visto justo delante de Mí en medio de esta generación.
+[7, 1](#c7-v1) Y dijo Yahvé a Noé: «Entra en el arca, tú y toda tu casa, porque a ti te he visto justo delante de Mí en medio de esta generación.
 {:#c7-v1}
 
 [7, 2](#c7-v2) De todos los animales puros te elegirás siete parejas, machos con sus hembras; y de todos los animales que no son puros, dos parejas, machos con sus hembras.
@@ -545,7 +545,7 @@ title: Génesis
 [7, 3](#c7-v3) Asimismo de las aves del cielo siete parejas, machos y hembras para que se conserve su descendencia sobre la faz de toda la tierra.
 {:#c7-v3}
 
-[7, 4](#c7-v4) Porque de aquí a siete días haré llover sobre la tierra cuarenta días y cuarenta noches y exterminaré de la tierra todo ser viviente que he hecho."
+[7, 4](#c7-v4) Porque de aquí a siete días haré llover sobre la tierra cuarenta días y cuarenta noches y exterminaré de la tierra todo ser viviente que he hecho.»
 {:#c7-v4}
 
 [7, 5](#c7-v5) [[\*\*]](#nt-c7-v5) E hizo Noé conforme a cuanto Yahvé le había mandado.
@@ -716,13 +716,13 @@ title: Génesis
 [9, 8](#c9-v8) Dijo Dios a Noé, y a sus hijos juntamente con él:
 {:#c9-v8}
 
-[9, 9](#c9-v9) "He aquí que Yo establezco mi pacto con vosotros, y con vuestra descendencia después de vosotros;
+[9, 9](#c9-v9) «He aquí que Yo establezco mi pacto con vosotros, y con vuestra descendencia después de vosotros;
 {:#c9-v9}
 
 [9, 10](#c9-v10) y con todo ser viviente que esté entre vosotros, aves, bestias domésticas y salvajes de la tierra que hay entre vosotros, con todo lo que sale del arca, hasta el último animal de la tierra.
 {:#c9-v10}
 
-[9, 11](#c9-v11) Hago mi pacto con vosotros: No será exterminada ya toda carne con aguas de diluvio, ni habrá más diluvio para destruir la tierra."
+[9, 11](#c9-v11) Hago mi pacto con vosotros: No será exterminada ya toda carne con aguas de diluvio, ni habrá más diluvio para destruir la tierra.»
 {:#c9-v11}
 
 [9, 12](#c9-v12) Y dijo Dios: «Esta es la señal del pacto que por generaciones perpetuas establezco entre Mí y vosotros y todo ser viviente que se halla entre vosotros:
@@ -2086,7 +2086,7 @@ title: Génesis
 [24, 45](#c24-v45) Y aun no había acabado de hablar en mi corazón, cuando he aquí que salía Rebeca, con su cántaro al hombro, y ella bajó a la fuente y sacó agua. Yo le dije: "Dame, te ruego, de beber",
 {:#c24-v45}
 
-[24, 46](#c24-v46) y al mismo instante ella bajó su cántaro de sobre su hombro, y dijo "Bebe, y también a tus camellos daré de beber". Bebí y ella abrevó también a los camellos.
+[24, 46](#c24-v46) y al mismo instante ella bajó su cántaro de sobre su hombro, y dijo: "Bebe, y también a tus camellos daré de beber". Bebí y ella abrevó también a los camellos.
 {:#c24-v46}
 
 [24, 47](#c24-v47) [[\*\*]](#nt-c24-v47) Entonces le pregunté, diciendo: "¿De quién eres hija?" Me respondió: "Soy hija de Batuel, el hijo de Nacor, para quién Milcá le dio a luz". Luego puse el anillo en su nariz, y los brazaletes en sus manos;
@@ -4449,7 +4449,7 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 [45, 9](#c45-v9) Apresuraos a subir donde mi padre, y decidle: Así dice tu hijo José: Dios me ha hecho señor de todo en Egipto; ven a mí sin tardar.
 {:#c45-v9}
 
-[45, 10](#c45-v10) [[\*\*]](#nt-c45-v10) Habitarás en el país de Gosen, y estarás cerca de mí, tú y tus hijos y los hijos de tus hijos, tus ovejas y tus vacadas y todo cuanto tienes.
+[45, 10](#c45-v10) [[\*\*]](#nt-c45-v10) Habitarás en el país de Gosén, y estarás cerca de mí, tú y tus hijos y los hijos de tus hijos, tus ovejas y tus vacadas y todo cuanto tienes.
 {:#c45-v10}
 
 [45, 11](#c45-v11) Y yo te sustentaré allí -pues vendrán todavía cinco años de hambre- no sea que perezcas tú y tu casa y todo lo tuyo.
@@ -4599,10 +4599,10 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 
 #### Llegada de Jacob a Egipto
 
-[46, 28](#c46-v28) Envió (Jacob) a Judá delante suyo adonde estaba José para que éste preparara su llegada a Gosen; y así llegaron a la tierra de Gosen.
+[46, 28](#c46-v28) Envió (Jacob) a Judá delante suyo adonde estaba José para que éste preparara su llegada a Gosén; y así llegaron a la tierra de Gosén.
 {:#c46-v28}
 
-[46, 29](#c46-v29) Entretanto, José había enganchado su carroza y subido a recibir a Israel, su padre, en Gosen; y cuando lo vio se arrojó a su cuello y lloró largo tiempo sobre su cuello.
+[46, 29](#c46-v29) Entretanto, José había enganchado su carroza y subido a recibir a Israel, su padre, en Gosén; y cuando lo vio se arrojó a su cuello y lloró largo tiempo sobre su cuello.
 {:#c46-v29}
 
 [46, 30](#c46-v30) Y dijo Israel a José: «Ahora puedo morir, ya que he visto tu rostro, pues tú vives todavía.»
@@ -4617,14 +4617,14 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 [46, 33](#c46-v33) Y cuando el Faraón os llamare y preguntare: ¿Cuál es vuestra ocupación?
 {:#c46-v33}
 
-[46, 34](#c46-v34) [[\*\*]](#nt-c46-v34) responderéis: Criadores de ganado han sido tus siervos desde nuestra infancia hasta ahora, tanto nosotros como nuestros padres. Así podréis habitar en la tierra de Gosen; porque los egipcios detestan a todo pastor de ovejas.»
+[46, 34](#c46-v34) [[\*\*]](#nt-c46-v34) responderéis: Criadores de ganado han sido tus siervos desde nuestra infancia hasta ahora, tanto nosotros como nuestros padres. Así podréis habitar en la tierra de Gosén; porque los egipcios detestan a todo pastor de ovejas.»
 {:#c46-v34}
 
 ### Génesis [47](#c47) {#c47}
 
 #### Jacob y sus hijos ante el Faraón
 
-[47, 1](#c47-v1) Fue, pues, José a dar parte al Faraón, diciendo: «Mi padre y mis hermanos han venido del país de Canaán, con sus ovejas y sus vacadas y todo lo que poseen, y he aquí que están en la tierra de Gosen.»
+[47, 1](#c47-v1) Fue, pues, José a dar parte al Faraón, diciendo: «Mi padre y mis hermanos han venido del país de Canaán, con sus ovejas y sus vacadas y todo lo que poseen, y he aquí que están en la tierra de Gosén.»
 {:#c47-v1}
 
 [47, 2](#c47-v2) Después tomó a cinco de sus hermanos y se los presentó al Faraón.
@@ -4633,13 +4633,13 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 [47, 3](#c47-v3) Y cuando el Faraón preguntó a sus hermanos: «¿Cuál es vuestra ocupación?», respondieron al Faraón: «Nosotros, tus siervos, somos pastores de ganado menor, tanto nosotros como nuestros padres.»
 {:#c47-v3}
 
-[47, 4](#c47-v4) Y dijeron además al Faraón: «Hemos venido para morar en esta tierra; porque no hay pastos para los rebaños que tienen tus siervos, por ser grande el hambre en el país de Canaán. Permite, pues, que habiten tus siervos en la tierra de Gosen.»
+[47, 4](#c47-v4) Y dijeron además al Faraón: «Hemos venido para morar en esta tierra; porque no hay pastos para los rebaños que tienen tus siervos, por ser grande el hambre en el país de Canaán. Permite, pues, que habiten tus siervos en la tierra de Gosén.»
 {:#c47-v4}
 
 [47, 5](#c47-v5) Dijo entonces el Faraón a José: «Tu padre y tus hermanos han venido a ti.
 {:#c47-v5}
 
-[47, 6](#c47-v6) La tierra de Egipto está a tu disposición. Da a tu padre y a tus hermanos morada en la mejor parte del país; habiten ellos en la tierra de Gosen; y si sabes que hay entre ellos hombres capaces, hazlos mayorales de mis ganados.»
+[47, 6](#c47-v6) La tierra de Egipto está a tu disposición. Da a tu padre y a tus hermanos morada en la mejor parte del país; habiten ellos en la tierra de Gosén; y si sabes que hay entre ellos hombres capaces, hazlos mayorales de mis ganados.»
 {:#c47-v6}
 
 [47, 7](#c47-v7) [[\*\*]](#nt-c47-v7) Luego José hizo venir a su padre Jacob y le presentó al Faraón; y Jacob bendijo al Faraón.
@@ -4706,7 +4706,7 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 
 #### Últimos años del Jacob
 
-[47, 27](#c47-v27) Habitó Israel en el país de Egipto, en la región de Gosen; allí adquirieron posesiones y crecieron y se multiplicaron mucho.
+[47, 27](#c47-v27) Habitó Israel en el país de Egipto, en la región de Gosén; allí adquirieron posesiones y crecieron y se multiplicaron mucho.
 {:#c47-v27}
 
 [47, 28](#c47-v28) Vivió Jacob diez y siete años en la tierra de Egipto, y fueron los días de Jacob, los años de su vida, ciento cuarenta y siete años.
@@ -4923,7 +4923,7 @@ Cuando José tenía diez y siete años, apacentaba con sus hermanos los rebaños
 [50, 7](#c50-v7) Subió, pues, José a enterrar a su padre; y subieron con él todos los servidores del Faraón, los ancianos de su casa, y todos los ancianos del país de Egipto;
 {:#c50-v7}
 
-[50, 8](#c50-v8) y toda la casa de José, sus hermanos, y la casa de su padre. Sólo a sus pequeñuelos, sus rebaños y sus vacadas dejaron en la tierra de Gosen.
+[50, 8](#c50-v8) y toda la casa de José, sus hermanos, y la casa de su padre. Sólo a sus pequeñuelos, sus rebaños y sus vacadas dejaron en la tierra de Gosén.
 {:#c50-v8}
 
 [50, 9](#c50-v9) Subieron también con él carros y gente de a caballo, de manera que el cortejo era muy grande.
@@ -6703,7 +6703,7 @@ Encontramos aquí el rasgo principal de la fisonomía espiritual del privilegiad
 [45, 8](#c45-v8) **Padre del Faraón**: Título que se daba al dignatario más alto del reino, como se ve por los documentos de la XIX dinastía de Egipto. Cf. Ester [13, 6](ester#c13-v6), donde el rey Asuero honra a Amán con ese mismo título. También en esto es José figura de José de Nazaret, padre adoptivo del gran Rey, nuestro Redentor, con la ilimitada influencia que tal dignidad representa. Cf. [41, 45](#c41-v45) y nota.
 {:#nt-c45-v8}
 
-[45, 10](#c45-v10) **Gosen** o **Gesen**: nombre de una región situada en la orilla occidental del actual canal de Suez, rica en pastizales.
+[45, 10](#c45-v10) **Gosén** o **Gesén**: nombre de una región situada en la orilla occidental del actual canal de Suez, rica en pastizales.
 {:#nt-c45-v10}
 
 [45, 19](#c45-v19) **Llevaos carros**: Siendo pastores nómadas los patriarcas no tenían carros ni caballos; tampoco se dedicaban a la agricultura. Por eso el Faraón los provee de carros.
@@ -6739,7 +6739,7 @@ Encontramos aquí el rasgo principal de la fisonomía espiritual del privilegiad
 [46, 27](#c46-v27) San Esteban (Hechos [7, 14](hechos#c7-v14)) habla de 75 almas, siguiendo la versión griega, la cual menciona, por anticipación, otros descendientes de la familia de José (cf. Números [26, 35](numeros#c26-v35) s.; 1 Crónicas [7, 20](1-cronicas#c7-v20) s.). A la cifra de 70 y 75 hay que añadir multitud de criados y esclavos con sus familias.
 {:#nt-c46-v27}
 
-[46, 34](#c46-v34) Por ser pastores, los israelitas no pudieron vivir en el valle del Nilo donde todo campo fértil estaba reservado a la agricultura y horticultura. No es, pues, de extrañar el que para Jacob quede reservada la región de Gosen, lindante con la península de Sinaí, que parecía más apropiada para pastores. La emigración de Jacob a Egipto se realizó 215 años después de salir Abrahán de su patria, cuando los Hyksos eran dueños del delta del Nilo. Los Hyksos, un pueblo asiático, o más bien un conglomerado de tribus nómadas, se sentían ellos mismo extranjeros en Egipto y simpatizaban sin duda con los inmigrantes que venían de Palestina. «Los egipcios detestan a todo pastor de ovejas», probablemente por razones nacionalistas, porque esos pastores eran semitas.
+[46, 34](#c46-v34) Por ser pastores, los israelitas no pudieron vivir en el valle del Nilo donde todo campo fértil estaba reservado a la agricultura y horticultura. No es, pues, de extrañar el que para Jacob quede reservada la región de Gosén, lindante con la península de Sinaí, que parecía más apropiada para pastores. La emigración de Jacob a Egipto se realizó 215 años después de salir Abrahán de su patria, cuando los Hyksos eran dueños del delta del Nilo. Los Hyksos, un pueblo asiático, o más bien un conglomerado de tribus nómadas, se sentían ellos mismo extranjeros en Egipto y simpatizaban sin duda con los inmigrantes que venían de Palestina. «Los egipcios detestan a todo pastor de ovejas», probablemente por razones nacionalistas, porque esos pastores eran semitas.
 {:#nt-c46-v34}
 
 > «Pero aun esta condición de apartados debía satisfacer al pequeño clan (de los hijos de Jacob) que se preparaba a ser pueblo: su conciencia nacional resultó al fin más compacta y sus tradiciones étnicas y religiosas se conservaron inmunes a toda infiltración.» (Ricciotti, Hist. de Israel, núm. 196)
@@ -6750,7 +6750,7 @@ Encontramos aquí el rasgo principal de la fisonomía espiritual del privilegiad
 [47, 9](#c47-v9) El patriarca se considera como peregrino en la tierra (Salmo [118, 54](salmos#c118-v54)). Su verdadera patria es el cielo. ¿Quién no recuerda las palabras del Apóstol: «No tenemos aquí ciudad fija sino que vamos en busca de la que está por venir» (Hebreos [13, 14](hebreos#c13-v14))?
 {:#nt-c47-v9}
 
-[47, 11](#c47-v11) **Ramesés**: Así se llamaba más tarde la región de Gosen, según el nombre de la ciudad de Ramesés, fundada o restaurada por el rey Ramesés II de Egipto.
+[47, 11](#c47-v11) **Ramesés**: Así se llamaba más tarde la región de Gosén, según el nombre de la ciudad de Ramesés, fundada o restaurada por el rey Ramesés II de Egipto.
 {:#nt-c47-v11}
 
 [47, 15](#c47-v15) **Danos pan**: Jesús incorporó esta petición al Padrenuestro, como una de las más fundamentales, dándole un sentido espiritual; danos hoy nuestro pan sobrenatural (Mateo [6, 11](mateo#c6-v11) y nota). Dadnos pan, dicen también hoy los pueblos devastados por la guerra y azotados por el hambre, y piden aun más: el pan supersubstancial que está en manos de sus pastores.
@@ -6906,7 +6906,7 @@ Cada desengaño que nos preparan los hombres nos acerca a Dios y nos invita a en
 [50, 26](#c50-v26) **Murió a la edad de ciento diez años**. El Génesis es el libro de los ancianos ¡Qué figuras de ancianos se hallan allí! Los patriarcas Noé, Abrahán, Isaac, Jacob, José, etc.
 {:#nt-c50-v26}
 
-> «Os preguntaré: ¿no querríais volver a ver en sus páginas a aquellos viejos y grandes amigos de vuestra infancia, y oírles deciros cómo hay que envejecer, de qué modo se debe morir? En cuanto a mí, ese libro me recuerda los días en que nuestra buena abuela nos leía al anochecer algún capítulo en la "Biblia de Royaumont". Hecha la lectura, ella cerraba el libro dejando en él sus lentes para señalar la página de la próxima lección, en tanto que los niñitos maravillados de aquellos nombres, enternecidos y asombrados de aquellos relatos, la preguntaban, viéndola tan viejecita: "Abuela, ¿y tú los viste?"» (Mons. Baunard, Le Vieillard, pág. 359)
+> «Os preguntaré: ¿no querríais volver a ver en sus páginas a aquellos viejos y grandes amigos de vuestra infancia, y oírles deciros cómo hay que envejecer, de qué modo se debe morir? En cuanto a mí, ese libro me recuerda los días en que nuestra buena abuela nos leía al anochecer algún capítulo en la "Biblia de Royaumont". Hecha la lectura, ella cerraba el libro dejando en él sus lentes para señalar la página de la próxima lección, en tanto que los niñitos maravillados de aquellos nombres, enternecidos y asombrados de aquellos relatos, la preguntaban, viéndola tan viejecita: "Abuela, ¿y tú los viste?"» (Mons. Baunard, *Le Vieillard*, pág. 359)
 
 <!-- Total de referencias: 437 -->
 <!-- Rango original de referencias: 1 - 437 -->

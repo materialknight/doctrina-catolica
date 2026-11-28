@@ -2872,10 +2872,10 @@ title: Éxodo
 [30, 29](#c30-v29) [[\*\*]](#nt-c30-v29) Así los santificarás y serán cosa santísima. Todo el que los toque quedará santificado.
 {:#c30-v29}
 
-[30, 30](#c30-v30) Ungirás también a Aarón y a sus hijos y los consagrarás, para que me sirvan de sacerdotes."
+[30, 30](#c30-v30) Ungirás también a Aarón y a sus hijos y los consagrarás, para que me sirvan de sacerdotes.
 {:#c30-v30}
 
-[30, 31](#c30-v31) Y hablarás a los hijos de Israel, diciendo: "Este será para Mí el óleo de la unción sagrada de generación en generación.
+[30, 31](#c30-v31) Y hablarás a los hijos de Israel, diciendo: Este será para Mí el óleo de la unción sagrada de generación en generación.
 {:#c30-v31}
 
 [30, 32](#c30-v32) No debe derramarse sobre ningún hombre, y en cuanto a su composición no haréis ninguno parecido a él. Santo es y lo tendréis por cosa sagrada.
@@ -3845,7 +3845,7 @@ title: Éxodo
 [40, 1](#c40-v1) Habló Yahvé a Moisés y dijo:
 {:#c40-v1}
 
-[40, 2](#c40-v2) [[\*\*]](#nt-c40-v2) "El día primero del primer mes erigirás la Morada del Tabernáculo de la Reunión.
+[40, 2](#c40-v2) [[\*\*]](#nt-c40-v2) «El día primero del primer mes erigirás la Morada del Tabernáculo de la Reunión.
 {:#c40-v2}
 
 [40, 3](#c40-v3) Pondrás allí el Arca del Testimonio y cubrirás el Arca con el velo.
@@ -3884,7 +3884,7 @@ title: Éxodo
 [40, 14](#c40-v14) Harás también que se presenten sus hijos; los vestirás con túnicas
 {:#c40-v14}
 
-[40, 15](#c40-v15) [[\*\*]](#nt-c40-v15) y los ungirás, como ungiste a su padre, para que me sirvan de sacerdotes. Su unción les conferirá el sacerdocio sempiterno entre sus descendientes."
+[40, 15](#c40-v15) [[\*\*]](#nt-c40-v15) y los ungirás, como ungiste a su padre, para que me sirvan de sacerdotes. Su unción les conferirá el sacerdocio sempiterno entre sus descendientes.»
 {:#c40-v15}
 
 [40, 16](#c40-v16) Hizo Moisés conforme a todo lo que Yahvé le había mandado. Así lo hizo.
@@ -4358,7 +4358,7 @@ Moisés, quien conduce a su pueblo por el mar y el desierto hacia la tierra prom
 [16, 13](#c16-v13) Las enormes bandadas de **codornices** no son cosa extraordinaria en aquella región. Todos los años, estas aves atraviesan la península de Sinaí para regresar al norte. Dios dirigió las bandadas de aves hacia el lugar donde acampaban los israelitas. Cf. Salmo [104, 40](salmos#c104-v40).
 {:#nt-c16-v13}
 
-[16, 15](#c16-v15) **¿Qué es esto?**: La Vulgata pone la palabra hebrea «*manhú*» y lo explica agregando: «Esto quiere decir "¿Qué es esto?"» De «*manhú*» se formó la palabra de «maná» (v. [31](#c16-v31)). Hasta ahora han fracasado todos los intentos de explicar el maná como fenómeno natural. Según el contexto se trata de un manjar milagroso. Esto es tan evidente, que lo reconocían aun los fariseos que hablaban con Jesús (Juan [6, 31](juan#c6-v31)). El tamarisco que algunos consideran como producente del maná, exuda, es verdad, una especie de resina o goma de color amarillento y blanco, mas no hubiera bastado para alimentar todo un pueblo durante tan largo tiempo.
+[16, 15](#c16-v15) **¿Qué es esto?**: La Vulgata pone la palabra hebrea «*manhú*» y lo explica agregando: «Esto quiere decir: "¿Qué es esto?"» De «*manhú*» se formó la palabra de «maná» (v. [31](#c16-v31)). Hasta ahora han fracasado todos los intentos de explicar el maná como fenómeno natural. Según el contexto se trata de un manjar milagroso. Esto es tan evidente, que lo reconocían aun los fariseos que hablaban con Jesús (Juan [6, 31](juan#c6-v31)). El tamarisco que algunos consideran como producente del maná, exuda, es verdad, una especie de resina o goma de color amarillento y blanco, mas no hubiera bastado para alimentar todo un pueblo durante tan largo tiempo.
 {:#nt-c16-v15}
 
 [16, 16](#c16-v16) **Un gomor**: la décima parte del *efa*, o sea 3.6 litros (v. [36](#c16-v36)). El hebreo dice: «un *ómer*».
