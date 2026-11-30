@@ -3114,7 +3114,7 @@ El arqueólogo judío doctor F. Lachmann hace notar que durante muchos siglos en
 [5, 15](#c5-v15) Se refiere en sentido propio a los hombres para que se contenten con su mujer; en sentido alegórico, agua de tu aljibe simboliza la sabiduría. Así se puede tomar también la expresión «la esposa de tu mocedad» (v. [18](#c5-v18)). Véase Eclesiástico [9, 9](eclesiastico#c9-v9) y nota.
 {:#nt-c5-v15}
 
-[5, 19](#c5-v19) ¡Precioso augurio y consejo para un esposo! Es un antídoto contra el dicho moderno: La mujer es una promesa que no se cumple.
+[5, 19](#c5-v19) ¡Precioso augurio y consejo para un esposo! Es un antídoto contra el dicho moderno: «La mujer es una promesa que no se cumple».
 {:#nt-c5-v19}
 
 [5, 21](#c5-v21) Es el misterio de la Providencia. Véase Job [11, 4](job#c11-v4); [34, 21](job#c34-v21); Salmo [138, 1](salmos#c138-v1); Jeremías [16, 17](jeremias#c16-v17) y notas. Jesús dice más aún: hasta nuestros cabellos están contados por el Padre.

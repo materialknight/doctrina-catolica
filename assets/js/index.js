@@ -1,43 +1,40 @@
 "use strict"
 
-// THE CODE BELOW ERRORS OUT BECAUSE THE BASEURL IS WRONG, AND IT'S NOT CATCHED BECAUSE REGISTRATION IMMEDIATELY RETURNS A PROMISE THAT IS NOT AWAITED BY THE CATCH BLOCK. CORRECT AND MOVE sw.js INTO assets/js/
-
 if ("serviceWorker" in navigator)
 {
-   try
-   {
-      navigator.serviceWorker.register("/doctrina-catholica/sw.js")
-   } catch (error)
-   {
-      console.error(`Your browser seems to support service workers, but the registration of this app's worker failed with error: ${error}`)
-   }
-} else
+   navigator.serviceWorker
+      .register("/doctrina-catolica/sw.js")
+      .then(registration => console.log(`Service worker registered successfully at: ${registration.scope}`))
+      .catch(err => console.error(err))
+}
+else
 {
    console.error("This app's service worker couldn't be installed because you're in Private Mode or your browser doesn't support service workers!")
 }
 
-document.addEventListener("keydown", function (ev) {
+document.addEventListener("keydown", key_Shortcuts)
 
-   if (!ev.altKey) return
+function key_Shortcuts(keydown_Ev) {
 
-   if (ev.key === "b" || ev.key === "B")
+   if (!keydown_Ev.altKey) return
+
+   if (keydown_Ev.key === "b" || keydown_Ev.key === "B")
    {
       document.querySelector("[popovertarget=bible-toc]")?.click()
    }
 
-   if (ev.key === "c" || ev.key === "C")
+   if (keydown_Ev.key === "c" || keydown_Ev.key === "C")
    {
       document.querySelector("[popovertarget=toc]")?.click()
    }
 
-   if (ev.key === "i" || ev.key === "I")
+   if (keydown_Ev.key === "i" || keydown_Ev.key === "I")
    {
       document.querySelector("[popovertarget=subject-index]")?.click()
    }
 
-   if (ev.key === "l" || ev.key === "L")
+   if (keydown_Ev.key === "l" || keydown_Ev.key === "L")
    {
       document.querySelector("[popovertarget=font-options]")?.click()
-
    }
-})
+}
