@@ -9528,7 +9528,7 @@ Esta reunión, que no fue plena en los tiempos apostólicos a causa de la defecc
 [47, 8](#c47-v8) **Las naves de Tarsis**: región situada en el Mediterráneo occidental (probablemente España; según otros, el norte de África). Cf. Isaías [2, 16](isaias#c2-v16); [33, 21](isaias#c33-v21); Ezequiel [27, 25](ezequiel#c27-v25).
 {:#nt-c47-v8}
 
-[47, 9](#c47-v9) Como lo habíamos oído por boca de los profetas. Cf. v. [15](#c47-v15) y nota; Deuteronomio [4, 30](deuteronomio#c4-v30); Salmo [43, 2](#c43-v2); Isaías [59, 20](isaias#c59-v20), citado en Romanos [11, 26](romanos#c11-v26) s., etc.
+[47, 9](#c47-v9) **Como lo habíamos oído** por boca de los profetas. Cf. v. [15](#c47-v15) y nota; Deuteronomio [4, 30](deuteronomio#c4-v30); Salmo [43, 2](#c43-v2); Isaías [59, 20](isaias#c59-v20), citado en Romanos [11, 26](romanos#c11-v26) s., etc.
 {:#nt-c47-v9}
 
 [47, 13](#c47-v13) s. Reparad en la ciudad santa, examinad la insuficiencia de sus escasos medios de defensa y veréis que solo Dios nos ha salvado (cf. Salmo [32, 17](#c32-v17) y nota). Pensamiento que los Salmos no se cansan de repetir, porque los hombres no creen en esto. Aun los que nos llamamos creyentes no siempre vivimos de esa fe. Si lo hiciéramos, todos seríamos felices y santos (Hebreos [10, 38](hebreos#c10-v38); Mateo [6, 33](mateo#c6-v33); 1 Corintios [1, 27](1-corintios#c1-v27) ss.).
@@ -10848,7 +10848,7 @@ Joüon hace notar que esta designación que Cristo se da en Mateo [26, 64](mateo
 
 > «Que venga a ejercer la justicia, pues que los jueces de la tierra lo hacen tan mal.» (Fillion)
 
-Páramo ve igualmente aquí a Cristo como Rey y Dueño de las naciones, a las que juzgará en su día. Cf. Salmos [79, 16](#c79-v16); 95-98, etc. Los reyes y altos personajes llevarán la peor parte en aquel juicio supremo (Salmo [109, 5](#c109-v5); Apocalipsis [19, 18](apocalipsis#c19-v18)), y los pobres la mejor (v. [3](#c81-v3) s.; Salmo [71, 2](#c71-v2) y nota).
+Páramo ve igualmente aquí a Cristo como Rey y Dueño de las naciones, a las que juzgará en su día. Cf. Salmos [79, 16](#c79-v16); [95](#c95)-[98](#c98), etc. Los reyes y altos personajes llevarán la peor parte en aquel juicio supremo (Salmo [109, 5](#c109-v5); Apocalipsis [19, 18](apocalipsis#c19-v18)), y los pobres la mejor (v. [3](#c81-v3) s.; Salmo [71, 2](#c71-v2) y nota).
 
 [82, 1](#c82-v1) ss. Una confederación de pueblos que intentan borrar el nombre del pueblo de Dios y que llevan los nombres de los circunvecinos de Israel, con Asiria a la cabeza, es el objeto de este Salmo, que recuerda por su asunto el Salmo [2](#c2) y cuyo contenido se ha tratado en vano de ubicar históricamente, volviendo los autores a discutir entre los tiempos de los Macabeos (1 Macabeos [5](1-macabeos#c5)), los de Nehemías (Nehemías [4](nehemias#c4)), etc. Calès hace notar, sobre los primeros, que ya no existían entonces tales pueblos, y sobre los últimos, que se trata de situaciones muy distintas de las que contempla el Salmo, observando que «Edom, Moab, los filisteos, los asirios, aparecen ya a los profetas como el tipo y el símbolo de esos enemigos por venir del futuro reino mesiánico».
 {:#nt-c82-v1}

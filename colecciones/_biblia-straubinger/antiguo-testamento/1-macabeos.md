@@ -3056,12 +3056,12 @@ title: 1 Macabeos
 [1, 1](#c1-v1) **Cetim** (o «Kitim»): significa aquí las islas griegas y las riberas del Mar Egeo en general. Antiguamente solo llevaba este nombre la isla de Chipre (Génesis [10, 4](genesis#c10-v4); Números [24, 24](numeros#c24-v24) y nota; Isaías [23, 12](isaias#c23-v12); Daniel [11, 30](daniel#c11-v30)).
 {:#nt-c1-v1}
 
-**Darío**: Darío III Codomano (336-331 a. C.), que fue vencido por Alejandro Magno en la batalla de Iso 333).
+**Darío**: Darío III Codomano (336-331 a. C.), que fue vencido por Alejandro Magno en la batalla de Iso (333 a. C.).
 
-[1, 8](#c1-v8) **Alejandro Magno** murió en Babilonia, el año 323, después de haber repartido su imperio entre sus generales, de los cuales salió Ptolomeo como rey de Egipto, y Seleuco, general de Ptolomeo, como rey de Mesopotamia y Siria. El primero dio su nombre a la dinastía egipcia de los Ptolomeos, el segundo a la dinastía siria de los Seléucidas.
+[1, 8](#c1-v8) **Alejandro Magno** murió en Babilonia, el año 323 a. C., después de haber repartido su imperio entre sus generales, de los cuales salió Ptolomeo como rey de Egipto, y Seleuco, general de Ptolomeo, como rey de Mesopotamia y Siria. El primero dio su nombre a la dinastía egipcia de los Ptolomeos, el segundo a la dinastía siria de los Seléucidas.
 {:#nt-c1-v8}
 
-[1, 11](#c1-v11) **Antíoco IV Epífanes**, que reinó de 175 a 164 a. C. Su padre era Antíoco III el Grande. El año 137 del imperio de los griegos equivale al año 175-174 a. C. La cronología que siguen los libros de los Macabeos, es la era de los Seléucidas que comienza el primero de octubre de 312, fecha de la victoria de Seleuco I Nicator sobre su rival Antígono.
+[1, 11](#c1-v11) **Antíoco IV Epífanes**, que reinó de 175 a 164 a. C. Su padre era Antíoco III el Grande. El año 137 del imperio de los griegos equivale al año 175-174 a. C. La cronología que siguen los libros de los Macabeos es la era de los Seléucidas, que comienza el primero de octubre de 312 a. C., fecha de la victoria de Seleuco I Nicator sobre su rival Antígono.
 {:#nt-c1-v11}
 
 [1, 12](#c1-v12) La falsedad de esta afirmación puede verse reconocida por uno de los mismos paganos en el discurso de Aquior (Judit [5, 5](judit#c5-v5) ss.).

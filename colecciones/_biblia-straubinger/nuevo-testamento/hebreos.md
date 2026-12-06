@@ -754,10 +754,10 @@ title: Carta del apóstol san Pablo a los Hebreos
 [11, 13](#c11-v13) En la fe murieron todos estos sin recibir las cosas prometidas, pero las vieron y las saludaron de lejos, confesando que eran extranjeros y peregrinos sobre la tierra [[\*\*]](#nt-c11-v13).
 {:#c11-v13}
 
-[11, 14](#c11-v14) Porque los que así hablan dan a entender que van buscando una patria.
+[11, 14](#c11-v14) Porque los que así hablan dan a entender que van buscando una patria;
 {:#c11-v14}
 
-[11, 15](#c11-v15) Que si se acordaran de aquella de donde salieron, habrían tenido oportunidad para volverse.
+[11, 15](#c11-v15) que si se acordaran de aquella de donde salieron, habrían tenido oportunidad para volverse.
 {:#c11-v15}
 
 [11, 16](#c11-v16) Mas ahora anhelan otra mejor, es decir, la celestial. Por esto Dios no se avergüenza de ellos para llamarse su Dios, como que les tenía preparada una ciudad.
@@ -766,10 +766,10 @@ title: Carta del apóstol san Pablo a los Hebreos
 [11, 17](#c11-v17) Por la fe, Abrahán, al ser probado, ofreció a Isaac. El que había recibido las promesas ofrecía a su unigénito,
 {:#c11-v17}
 
-[11, 18](#c11-v18) respecto del cual se había dicho: «En Isaac será llamada tu descendencia» [[\*\*]](#nt-c11-v18).
+[11, 18](#c11-v18) respecto del cual se había dicho: «En Isaac será llamada tu descendencia».
 {:#c11-v18}
 
-[11, 19](#c11-v19) Pensaba él que aun de entre los muertos podía Dios resucitarlo, de donde realmente lo recobró como figura.
+[11, 19](#c11-v19) Pensaba él que aun de entre los muertos podía Dios resucitarlo, de donde realmente lo recobró como figura [[\*\*]](#nt-c11-v19).
 {:#c11-v19}
 
 [11, 20](#c11-v20) Por la fe, Isaac dio a Jacob y a Esaú bendiciones de cosas venideras.
