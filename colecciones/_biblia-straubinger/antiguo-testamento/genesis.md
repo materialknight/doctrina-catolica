@@ -6369,7 +6369,7 @@ San Ireneo refiere esta bendición al Reino que ha de venir, diciendo:
 
 «**Masfá**» o «**Mizpá**» (v. [49](#c31-v49)) tiene el significado de «atalaya», y quiere expresar la idea de que Dios vela sobre la alianza que acaban de pactar.
 
-[32, 2](#c32-v2) El nombre de la ciudad de **Mahanaim** (campamentos) recuerda el dicho de Jacob: «Este es el campamento de Dios», lo que quiere decir: aquí se halla el ejército de los ángeles de Dios que van a luchar en mi favor y me procurarán la victoria sobre mis enemigos. La ciudad está situada en Transjordania, en los confines de Gad y Manasés, al norte del río Yaboc y a no grande distancia del río, y además no muy adentro den la montaña, y por consiguiente no muy lejos del Jordán (Fernández).
+[32, 2](#c32-v2) El nombre de la ciudad de **Mahanaim** (campamentos) recuerda el dicho de Jacob: «Este es el campamento de Dios», lo que quiere decir: «Aquí se halla el ejército de los ángeles de Dios que van a luchar en mi favor y me procurarán la victoria sobre mis enemigos». La ciudad está situada en Transjordania, en los confines de Gad y Manasés, al norte del río Yaboc y a no grande distancia del río, y además no muy adentro de la montaña, y por consiguiente no muy lejos del Jordán (Fernández).
 {:#nt-c32-v2}
 
 [32, 3](#c32-v3) **Seír**: región entre el extremo sur de Palestina y el golfo de Akaba (Mar Rojo), idéntica en gran parte con el país de Edom o Idumea.

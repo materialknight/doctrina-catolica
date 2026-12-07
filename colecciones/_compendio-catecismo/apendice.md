@@ -15,7 +15,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 <span class="hemistich">y del Espíritu Santo. Amén.</span>
 {:.stanza}
 
-### [Signum Crucis](https://www.youtube.com/shorts/PqKLYiuTDVk)
+### Signum Crucis
 
 <span class="hemistich">In nómine Patris,</span>
 <span class="hemistich">et Fílii,</span>
@@ -37,7 +37,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 <span class="hemistich">por los siglos de los siglos. Amén.</span>
 {:.stanza}
 
-### [Gloria Patri](https://www.youtube.com/shorts/XCzuYhDBAqM)
+### Gloria Patri
 
 <span class="hemistich">Glória Patri,</span>
 <span class="hemistich">et Fílio,</span>
@@ -51,7 +51,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 
 <div class="one-stanza-two-cols" markdown="1">
 
-### Padre nuestro
+### Padre nuestro (Mt [6, 9]({{ "biblia-straubinger/mateo#c6-v9" | relative_url }})-13)
 {:#or3}
 
 <span class="hemistich">Padre nuestro, que estás en el cielo,</span>
@@ -68,7 +68,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 <span class="hemistich">y líbranos del maligno. Amén.</span>
 {:.stanza}
 
-### [Pater noster](https://www.youtube.com/shorts/lMdHwHGxano)
+### Pater noster
 
 <span class="hemistich">Pater noster qui es in caelis:</span>
 <span class="hemistich">sanctificetur Nomen Tuum;</span>
@@ -88,7 +88,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 
 <div class="one-stanza-two-cols" markdown="1">
 
-### Ave, María
+### Ave, María (Lc [1, 28]({{ "biblia-straubinger/lucas#c1-v28" | relative_url }}). [42]({{ "biblia-straubinger/lucas#c1-v42" | relative_url }}))
 {:#or4}
 
 <span class="hemistich">Dios te salve, María,</span>
@@ -102,7 +102,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 <span class="hemistich">ahora y en la hora de nuestra muerte. Amén.</span>
 {:.stanza}
 
-### [Ave, Maríæ](https://www.youtube.com/shorts/8p4xuNnMdBs)
+### Ave, Maríæ
 
 <span class="hemistich">Ave, María,</span>
 <span class="hemistich">grátia plena,</span>
@@ -154,7 +154,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 <span class="hemistich">Descanse en paz. Amén.</span>
 {:.stanza}
 
-### [Requiem Æternam](https://www.youtube.com/shorts/dbCSVxqsnt4)
+### Requiem Æternam
 
 <span class="hemistich">Réquiem aetérnam dona eis, Dómine,</span>
 <span class="hemistich">et lux perpétua lúceat eis.</span>
@@ -165,7 +165,7 @@ title: "Apéndice: Oraciones comunes y fórmulas de doctrina católica"
 
 <div class="eleven-stanzas-two-cols" markdown="1">
 
-### Ángelus
+### Ángelus (Lc [1, 28]({{ "biblia-straubinger/lucas#c1-v28" | relative_url }}). [42]({{ "biblia-straubinger/lucas#c1-v42" | relative_url }}); Jn [1, 14]({{ "biblia-straubinger/juan#c1-v14" | relative_url }}))
 {:#or7}
 
 El ángel del Señor anunció a María.
@@ -334,7 +334,7 @@ Orémus:
 <span class="hemistich">oh dulce Virgen María!</span>
 {:.stanza}
 
-### [Salve, Regina](https://www.youtube.com/shorts/cm_66vddxNg)
+### Salve, Regina
 
 <span class="hemistich">Salve, Regina,</span>
 <span class="hemistich">Mater misericórdiae,</span>
@@ -360,7 +360,7 @@ Orémus:
 
 <div class="five-stanzas-two-cols" markdown="1">
 
-### Magníficat
+### Magníficat (Lc [1, 46]({{ "biblia-straubinger/lucas#c1-v46" | relative_url }})-55)
 {:#or10}
 
 <span class="hemistich">Proclama mi alma</span>
@@ -403,7 +403,7 @@ Orémus:
 <span class="hemistich">Amén.</span>
 {:.stanza}
 
-### [Magníficat](https://www.youtube.com/shorts/P5ZGFBaF8MI)
+### Magníficat
 
 <span class="hemistich">Magníficat</span>
 <span class="hemistich">ánima mea Dóminum,</span>
@@ -478,7 +478,7 @@ Orémus:
 
 <div class="six-stanzas-two-cols" markdown="1">
 
-### Benedictus
+### Benedictus (Lc [1, 68]({{ "biblia-straubinger/lucas#c1-v68" | relative_url }})-79)
 {:#or12}
 
 <span class="hemistich">Bendito sea el Señor, Dios de Israel,</span>
@@ -1187,7 +1187,7 @@ Orémus:
 <span class="hemistich">promissiónibus Christi.</span>
 {:.stanza}
 
-#### [*Orémus*](https://www.youtube.com/shorts/U4qsO49zN2g):
+#### *Orémus*:
 
 <span class="hemistich">Deus,</span>
 <span class="hemistich">cuius Unigénitus per vitam,</span>
