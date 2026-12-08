@@ -38,7 +38,11 @@ IX) [39, 16](#c39-v16)-[43, 37](#c43-v37): Loa de la Divina Providencia. La vida
 
 X) [44, 1](#c44-v1)-[50, 23](#c50-v23): Elogio de los Padres.
 
-Sigue un apéndice que comprende dos partes: a) la oración de gratitud del autor ([51, 1](#c51-v1)-17); b) un poema alfabético de invitación a la busca de la sabiduría ([51, 18](#c51-v18)-38).
+Sigue un apéndice que comprende dos partes:
+
+a) la oración de gratitud del autor ([51, 1](#c51-v1)-17);
+
+b) un poema alfabético de invitación a la busca de la sabiduría ([51, 18](#c51-v18)-38).
 
 No hay palabras con qué expresar el bien que pueden hacernos, para la prosperidad de nuestra vida, estas enseñanzas cuya inspirada omnisciencia prevé todos los casos y resuelve todas las dificultades que nos puedan ocurrir.
 
@@ -58,7 +62,8 @@ Siendo el Eclesiástico uno de los libros deuterocanónicos, nos hemos servido d
 
 ### Prólogo del traductor griego
 
-[[1]](#n-1){:#rn-1} Muchas y grandes cosas se nos han enseñado en la Ley, y por medio de los Profetas, y de otros que vinieron después de ellos; de donde con razón merecen ser alabados los israelitas por su erudición y doctrina; puesto que no solamente los mismos que escribieron estos discursos hubieron de ser muy instruidos, sino que también los extranjeros pueden, asimismo, llegar a ser muy hábiles, tanto para hablar como para escribir. De aquí es que mi abuelo Jesús, después de haberse aplicado con el mayor empeño a la lectura de la Ley y de los Profetas, y de otros Libros que nos dejaron nuestros padres, quiso él también escribir algo de estas cosas tocantes a la doctrina y a la sabiduría, a fin de que los deseosos de aprender, bien instruidos en ellas, atiendan más y más a su deber, y se mantengan firmes en vivir conforme a la Ley.
+[[\*\*]](#nt-prologo-p1) Muchas y grandes cosas se nos han enseñado en la Ley, y por medio de los Profetas, y de otros que vinieron después de ellos; de donde con razón merecen ser alabados los israelitas por su erudición y doctrina; puesto que no solamente los mismos que escribieron estos discursos hubieron de ser muy instruidos, sino que también los extranjeros pueden, asimismo, llegar a ser muy hábiles, tanto para hablar como para escribir. De aquí es que mi abuelo Jesús, después de haberse aplicado con el mayor empeño a la lectura de la Ley y de los Profetas, y de otros Libros que nos dejaron nuestros padres, quiso él también escribir algo de estas cosas tocantes a la doctrina y a la sabiduría, a fin de que los deseosos de aprender, bien instruidos en ellas, atiendan más y más a su deber, y se mantengan firmes en vivir conforme a la Ley.
+{:#prologo-p1}
 
 Os exhorto, pues, a que acudáis con benevolencia, y con el más atento estudio, a emprender esta lectura, y que nos perdonéis si algunas veces os pareciere que al copiar este retrato de la sabiduría, flaqueamos en la composición de las palabras; porque las palabras hebreas pierden mucho de su fuerza trasladadas a otra lengua. Ni es solo este libro, sino que la misma Ley y los Profetas, y el contexto de los demás Libros son no poco diferentes de cuando se anuncian en su lengua original.
 
@@ -3699,5 +3704,1403 @@ Después que yo llegué a Egipto en el año treinta y ocho del reinado del rey P
 
 ## Comentarios de Mons. Straubinger
 
+[++](#prologo-p1) El prólogo no forma parte del libro inspirado, sino que fue compuesto y añadido por el traductor. Es de notar la observación de este sobre lo difícil que es traducir con exactitud los libros santos. De ahí la gran conveniencia de recurrir a los textos originales, según lo señala Pío XII en la magistral Encíclica "Divino Afflante Spiritu" del 30 de setiembre de 1944. El rey Ptolomeo Evergetes es el segundo de este nombre que reinó de 145 a 117 a. C. (con su padre ya desde 170).
+{:#nt-prologo-p1}
+
+[[2]](#rn-2){:#n-2} [1, 1](#c1-v1) Existe antes de los siglos: es decir, se identifica con la segunda de las divinas Personas, el Verbo eterno (v. [5](#c1-v5)) que siempre estuvo "apud Deum", exactamente como lo dice Juan [1, 1](juan#c1-v1). El Eclesiástico nos da así la misma doctrina que el Libro de la Sabiduría y los otros Libros Sapienciales (Proverbios [8, 22](proverbios#c8-v22); Sabiduría [7, 26](sabiduria#c7-v26), etc.), y confirma aquí terminantemente que no puede existir la sabiduría creada en el hombre (v. [4](#c1-v4)), si no procede de su única fuente, que es aquella sabiduría increada de Dios. Lección fundamental contra todo orgullo humano. Comparadas con la sabiduría divina, todas las ciencias son "cisternas rotas" (Jeremías [2, 13](jeremias#c2-v13)). Por eso San Ambrosio recomienda "beber grandes sorbos en las fuentes del Antiguo y Nuevo Testamento, porque en cada Testamento se bebe a Cristo" Cf. v. [5](#c1-v5) y nota.
+
+[[3]](#rn-3){:#n-3} [1, 5](#c1-v5) Falta en los mejores códices griegos (lo mismo que los vv. [7](#c1-v7), 14, 17-19, 23 [segunda parte], 26 y 27). Pero el Salmo 118 que es todo un himno a la Ley de Dios, confirma este concepto de que los mandamientos no son órdenes despóticas sino corrientes de sabiduría, esto es, enseñanzas de felicidad.
+
+[[4]](#rn-4){:#n-4} [1, 9](#c1-v9) Es la respuesta a las preguntas de los vv. [2](#c1-v2) y [3](#c1-v3). Véase caps. [42, 15](book#c42-v15) ss. y [43](book#c42-v43); el discurso de Dios en Job 38 ss. y el Salmo 103. La numeró y la midió: Véase Proverbios [16, 11](proverbios#c16-v11); Sabiduría [11, 21](sabiduria#c11-v21).
+
+[[5]](#rn-5){:#n-5} [1, 10](#c1-v10) La comunicó a los que le aman. El amor lee entre líneas. Imaginemos que un extraño lee en una carta ajena este párrafo: "Cuida tu salud, porque si no, voy a castigarte." El extraño pone los ojos en la idea de este castigo y halla dura la carta. Mas vino luego el destinatario de ella, que era el hijo del remitente de la carta, y al leer esa amenaza de su padre, de castigarle si no se cuidaba, se puso a llorar de ternura viendo que el alma de aquella carta no era la amenaza sino el amor siempre despierto que le tenía su padre, pues si le hubiera sido indiferente no tendría ese deseo apasionado de que estuviera bien de salud. La carta que Dios nos escribió es la Sagrada Escritura (San Gregorio). Contiene también amenazas pero son amenazas paternales escritas para nuestra salud, y el que ama al Padre Celestial las lee como aquel hijo que se puso a llorar al ver la tierna preocupación de su padre.
+
+[[6]](#rn-6){:#n-6} [1, 15](#c1-v15) La aman luego que la ven: La miel no puede parecer amarga al que la prueba. He aquí la gran luz que nos da toda la Escritura: conocer para poder amar, y amar para poder servir (Gálatas [5, 14](galatas#c5-v14); Romanos [13, 10](romanos#c13-v10); I Corintios 13). El conocimiento es el camino hacia el amor (Juan [17, 3](juan#c17-v3), [6, 17](book#c6-v17) y [26](book#c6-v26)). Se trata, claro está, del conocimiento espiritual o sabiduría, que viene de la Palabra divina, y no de un conocimiento puramente exterior y superficial.
+
+[[7]](#rn-7){:#n-7} [1, 16](#c1-v16) Véase Proverbios [1, 7](proverbios#c1-v7); [9, 10](proverbios#c9-v10); Eclesiástico [12, 13](eclesiastico#c12-v13); Salmo [110, 10](salmos#c110-v10) y notas. En el seno materno: ha de entenderse esto de aquellos dones especiales que Dios concede a algunos desde el seno de su madre o desde la cuna, con los que desde luego muestran inclinación a la piedad (Job [31, 18](job#c31-v18)): así como, por el contrario, en el Salmo [57, 4](salmos#c57-v4) se dice de otros que han sido enajenados y embotados desde el seno de su madre. Otros lo aplican a la predestinación, así como Jeremías fue santificado (Jeremías [1, 5](jeremias#c1-v5)) y San Pablo separado (Gálatas [1, 15](galatas#c1-v15)) desde el seno de su madre (Scío). Sobre la predestinación véase lo que dice San Pablo en Romanos [8, 29](romanos#c8-v29) s.
+
+[[8]](#rn-8){:#n-8} [1, 26](#c1-v26) Falta en el griego. Girotti lo considera una compilación de los vv. [17](#c1-v17), [21](#c1-v21) y [24](#c1-v24).
+
+[[9]](#rn-9){:#n-9} [1, 28](#c1-v28) En hebreo: Al impetuoso fuera de razón no faltará castigo, porque el empuje de su ímpetu lo hará precipitarse. Vaccari deduce de aquí la diferencia entre el moralista ligero, que a todos quiere imponer su pretendida sabiduría, y el verdadero sabio que espera el tiempo oportuno para insinuar su doctrina.
+
+[[10]](#rn-10){:#n-10} [1, 30](#c1-v30) Retendrá sus palabras. Otra traducción esconderá su palabra. Un proverbio árabe manda girar tres veces la lengua antes de hablar.
+
+[[11]](#rn-11){:#n-11} [1, 31](#c1-v31) Las máximas de la buena conducta; de modo que María sabrá ser buena Marta cuando llegue la ocasión.
+
+[[12]](#rn-12){:#n-12} [1, 34](#c1-v34) s. Lo que le agrada: Véase Sabiduría [9, 10](sabiduria#c9-v10) y nota. No olvidemos que en saber lo que agrada a Dios, consiste todo. La fe y la mansedumbre: Dios colma de bendiciones al que confía en Él (cf. Salmo [32, 22](salmos#c32-v22) y nota) y es manso (Salmo [36, 11](salmos#c36-v11)).
+
+[[13]](#rn-13){:#n-13} [1, 36](#c1-v36) ss. Sobre el corazón doble, tan abominable ante Dios, véase Juan [1, 47](juan#c1-v47); Santiago [1, 6](santiago#c1-v6)-8; [4, 8](santiago#c4-v8); Sabiduría [1, 2](sabiduria#c1-v2) y [5](sabiduria#c1-v5) y notas; Mateo [5, 23](mateo#c5-v23) s.
+
+[[14]](#rn-14){:#n-14} [1, 39](#c1-v39) Revelando, etc.: Véase lo que dice Jesús en Lucas [12, 2](lucas#c12-v2) s.: "Nada hay oculto que no haya de ser descubierto, nada secreto que no haya de ser conocido. En consecuencia, lo que hayáis dicho en tinieblas, será oído en plena luz, y lo que hayáis dicho al oído en los sótanos, será pregonado sobre los techos."
+
+[[15]](#rn-15){:#n-15} [2, 1](#c2-v1) Desde el Antiguo Testamento se nos enseña que las luchas y tentaciones son pruebas de la fe. Si las llevamos con paciencia nos purifican y nos unen más fuertemente con Dios. Si el alma, dice, San Gregorio, se une vigorosamente a Dios, las amarguras se convierten en dulzura, y toda aflicción es para ella un descanso (Lib. V. Moral.). Cf. Ester [13, 18](ester#c13-v18); Proverbios [3, 12](proverbios#c3-v12); Sabiduría [3, 5](sabiduria#c3-v5); [11, 11](sabiduria#c11-v11); Santiago [1, 2](santiago#c1-v2) ss.
+
+[[16]](#rn-16){:#n-16} [2, 2](#c2-v2) Ten paciencia: Scío vierte: sufre; Bover-Cantera: muéstrate firme; Nácar-Colunga: soporta con paciencia. La Vulgata expresa todo esto con la sola palabra lapidaria: ¡sústine!, que debería estar en el escudo de todos los que luchan bajo la bandera de Cristo. ¡No agites tu espíritu! Suavísima norma que nos muestra con qué caridad nos ama Dios. La sabiduría está en la serenidad confiada, que sabe aguardar la salud que viene de Dios (Lamentaciones. 3, 22-26) y orar (Santiago [5, 13](santiago#c5-v13)), esperando que Él obre (Salmo [36, 5](salmos#c36-v5) y nota), sin entregarse a los escrúpulos e inquietudes con que Satanás quiere llevarnos a la desesperación. Esa difícil pasividad es mayor acto de fe que cualquier actividad insensata y febril. Cf. Tobías [2, 12](tobias#c2-v12) y nota.
+
+[[17]](#rn-17){:#n-17} [2, 3](#c2-v3) Este versículo ha sufrido muy diversas versiones. Scío: Aguarda si tarda Dios, únete con Dios y sufre para que a lo postrero crezca tu vida. Nácar-Colunga: Adhiérete a Él y no te separes, para que tengas buen éxito en tus postrimerías. Bover-Cantera: Pégate a Él y no te alejes, para que crezcas en tus últimos momentos. Todas las versiones hacen pensar en la suerte final y la vida eterna.
+
+[[18]](#rn-18){:#n-18} [2, 5](#c2-v5) Véase [4, 18](#c4-v18) ss.; Sabiduría [3, 6](sabiduria#c3-v6); 1 Corintios [3, 13](1-corintios#c3-v13); 1 Pedro [1, 7](1-pedro#c1-v7). Los hombres aceptos, es decir, los hombres gratos a Dios.
+
+[[19]](#rn-19){:#n-19} [2, 9](#c2-v9) s. Esperad en Él, etc.: Hebreo y griego: esperad bienes y gozo y misericordia. El v. [10](#c2-v10) no figura en los originales y parece puesto para añadir la caridad a la fe (v. [8](#c2-v8)) y a la esperanza (v. [9](#c2-v9)). Nótese la impresionante repetición del comienzo de estos versos y de los versos 18 ss.: los que teméis al Señor.
+
+[[20]](#rn-20){:#n-20} [2, 11](#c2-v11) Los antiguos decían: "Historia discimus": la Historia es Maestra en enseñarnos lo que aguarda a quienes no obedecen a Dios. Véase Salmo [36, 25](salmos#c36-v25); 62, 7 y notas.
+
+[[21]](#rn-21){:#n-21} [2, 12](#c2-v12) "Al que viene a Mí no le echaré fuera" (Juan [6, 37](juan#c6-v37)).
+
+[[22]](#rn-22){:#n-22} [2, 14](#c2-v14) Por dos senderos: Es lo mismo que: "Ninguno puede servir a dos señores", dice el Señor único (Mateo [6, 24](mateo#c6-v24)).
+
+[[23]](#rn-23){:#n-23} [2, 18](#c2-v18) Es la gran promesa de Juan [14, 23](juan#c14-v23). El que no ama no tiene fuerza (ibíd. v. [24](juan#c14-v24)). El amor consiste principalmente en soportar las penalidades de la vida. "Los que llegan a la perfección, nunca piden al Señor que los libre de tribulaciones y pruebas, sino que las ansían y aprecian tanto como los hijos del siglo aprecian las riquezas, el oro y las piedras preciosas. Saben que especialmente en tiempos de tribulación y tentaciones es fácil enriquecerse" (Santa Teresa de Jesús).
+
+[[24]](#rn-24){:#n-24} [2, 19](#c2-v19) Lo que es agradable: No todo es cuestión de obligación cuando se trata de un Padre ([1, 34](book#c1-v34)). Véase [7, 40](#c7-v40) y nota.
+
+[[25]](#rn-25){:#n-25} [2, 20](#c2-v20) Santificarán sus almas: en griego: se humillarán delante de Él. "La primera de las gracias, dice San Bernardo, es el temor de Dios. El que lo recibe y obedece a sus inspiraciones, detesta toda iniquidad... Sin aquella gracia, que es el principio de la piedad, ningún bien se desarrolla ni se multiplica. Como la falsa seguridad es el manantial de todas las iniquidades, así el temor del Señor es el principio, la base y la custodia de todos los bienes" ('Los Dones del Espíritu Santo', c. 1).
+
+[[26]](#rn-26){:#n-26} [2, 22](#c2-v22) s. En hebreo sigue al v. [20](#c2-v20) y dice, al revés: Arrojémonos en las manos de Dios y no en las de los hombres, porque cuanto Él es, etc. Las palabras si no hacemos penitencia, parecen añadidas y "cambian todo el sentido, en contraste con el v. [23](#c2-v23)" (Bonacorsi). David expresó igual confianza en la suavidad de Dios (2 Samuel [24, 14](2-samuel#c24-v14)), y nos reveló que su misericordia es tan alta como el cielo (Salmo [102, 11](salmos#c102-v11)).
+
+[[27]](#rn-27){:#n-27} [3, 3](#c3-v3) Dios quiso honrar al padre, hasta el punto de hacerlo objeto del cuarto mandamiento. El que lo violare perecerá. Véase Mateo [15, 4](mateo#c15-v4); Éxodo [20, 12](exodo#c20-v12); [21, 17](exodo#c21-v17); Deuteronomio [5, 16](deuteronomio#c5-v16); Levítico [20, 9](levitico#c20-v9); Proverbios [20, 20](proverbios#c20-v20).
+
+[[28]](#rn-28){:#n-28} [3, 7](#c3-v7) Larga vida: Esta es la promesa especial de qué habla San Pablo en Efesios [6, 2](efesios#c6-v2) s. Es que se trata de algo especialmente agradable a Dios según vemos en Colosenses [3, 20](colosenses#c3-v20). La sociedad humana, tal cual Él la quiso en el pueblo escogido, era esencialmente patriarcal. La dignidad paternal no solo se funda en el sumo derecho natural de haber dado gratis a los hijos la vida y su subsistencia, sino que también es una imagen y representación de la Paternidad divina (Efesios [3, 15](efesios#c3-v15)), creadora, conservadora, amante y misericordiosa (Salmo [102, 13](salmos#c102-v13)). Jesús, salvación dada por el mismo Padre, se nos ofrece a cada paso de su Evangelio, como modelo de Hijo de ese Padre, al que se complace en estar sometido (Juan [4, 34](juan#c4-v34); [12, 49](juan#c12-v49); [14, 28](juan#c14-v28); 1 Corintios [15, 28](1-corintios#c15-v28)). Luego nos lo da por Padre nuestro (Juan [1, 12](juan#c1-v12) s.; [20, 17](juan#c20-v17)); y entonces el Padre nos da el mismo Espíritu de Jesús para que podamos amarlo como Él lo amó (Gálatas [4, 6](galatas#c4-v6)).
+
+[[29]](#rn-29){:#n-29} [3, 9](#c3-v9) "Oh, hijos, dice San Ambrosio, alimentad a vuestro padre, alimentad a vuestra madre. Aunque hayáis alimentado a vuestra madre, no le habéis podido pagar todavía los dolores y las angustias que por vosotros ha sufrido; no le habéis dado alimentos que compensen los que, por un tierno afecto, os ha ofrecido cuando os criaba... Se ha privado de alimentos que tal vez le gustaban; por vosotros ha aceptado manjares que le repugnaban; ha velado y llorado por vosotros. ¿Podríais abandonarla en la necesidad? ¡Oh, hijos! ¡qué terrible juicio se os prepara, si no cuidáis a vuestra madre!"
+
+[[30]](#rn-30){:#n-30} [3, 11](#c3-v11) Afirma las casas. Les da prosperidad. En Israel esta bendición paterna era cosa primordial, y confirmada por Dios (cf. Génesis [27, 7](genesis#c27-v7) y [28](genesis#c27-v28) s.; 49, 2 ss. y notas). En hebreo: La bendición del padre hace firme la raíz, y la maldición de la madre arranca la planta.
+
+[[31]](#rn-31){:#n-31} [3, 12](#c3-v12) No es gloria tuya; porque es tu misma sangre. Bella lección de honor, aplicada por Corneille en "El Cid". Muestra cuan necia es la vanidad del joven que quiere superar a su padre como si se tratase de un rival. Es lo contrario de lo que hizo Jesús. Cf. v. [7](#c3-v7) y nota.
+
+[[32]](#rn-32){:#n-32} [3, 13](#c3-v13) Padre sin honra: en la versión griega se lee madre.
+
+[[33]](#rn-33){:#n-33} [3, 16](#c3-v16) Los defectos de la madre: la vejez, las enfermedades, los defectos psíquicos.
+
+[[34]](#rn-34){:#n-34} [3, 19](#c3-v19) El segundo hemistiquio se traduce en hebreo así: serás más amado que el hombre que trae presentes.
+
+[[35]](#rn-35){:#n-35} [3, 20](#c3-v20) ¡Cuánto más grande! Jesús puso a esto un comentario vivo cuando dijo: "Yo estoy entre vosotros como un sirviente" (Lucas [22, 27](lucas#c22-v27)), y nos lavó los pies para que lo imitáramos (Juan [13, 14](juan#c13-v14)), y se aniquiló, como olvidándose de su divinidad (Filipenses [2, 3](filipenses#c2-v3)) para que la gloria fuese del Padre (v. [7](#c3-v7) y nota). María igualmente, se dice "esclava" (Lucas [1, 38](lucas#c1-v38)) y proclama su nada propia (ibíd. 48) precisamente cuando se ve elevada a una grandeza por la cual todas las generaciones la llamarán dichosa. ¡Ay de los que se creen dignos de honores por hallarse colocados en alta posición! Véase [7, 4](#c7-v4) y nota.
+
+[[36]](#rn-36){:#n-36} [3, 24](#c3-v24) No escudriñes las cosas superfluas: Queremos saber lo que Dios quiere que ignoremos, y queremos ignorar lo que Él quiere que sepamos. La curiosidad imprudente induce al error, máxime cuando se trata de cosas que son superiores a nuestros sentidos y a nuestra inteligencia. Creemos comprender lo que comprendemos mal, o lo que no comprendemos. Así sucede con la mayor parte de los filósofos modernos que, a pesar de tenerse por maestros del género humano, no tienen otra suerte que la de ser refutados por sus propios discípulos. Son sepultureros que entierran a otros sepultureros.
+
+[[37]](#rn-37){:#n-37} [3, 27](#c3-v27) Cf. Proverbios [5, 8](proverbios#c5-v8) y nota. El corazón empedernido desprecia las riquezas de la bondad de Dios. Conforme a su dureza se atesora "ira para el día de la cólera y de la revelación del justo juicio de Dios" (Romanos [2, 5](romanos#c2-v5)), es decir, para el día del juicio.
+
+[[38]](#rn-38){:#n-38} [3, 28](#c3-v28) Sigue dos caminos: Cf. [2, 14](#c2-v14).
+
+[[39]](#rn-39){:#n-39} [3, 33](#c3-v33) Dios sostendrá al que hace limosna para que no caiga o le levantará de su caída (San Juan Crisóstomo). Véase (Mateo [5, 7](mateo#c5-v7); Tobías [4, 11](tobias#c4-v11) s.; [12, 8](tobias#c12-v8) s. y notas.
+
+[[40]](#rn-40){:#n-40} [3, 34](#c3-v34) Todos somos mendigos de Dios; pero para que Dios reconozca a los suyos, reconozcamos a los nuestros. ¿Con qué cara os atreveréis a pedir a Dios, si no queréis socorrer a vuestro semejante? (San Agustín). Sin misericordia para los pobres es imposible conseguir misericordia (San Cipriano).
+
+[[41]](#rn-41){:#n-41} [4, 1](#c4-v1) No defraudes al pobre de su limosna; en griego: de su sustento. De aquí se ve que el pobre no ha de ser considerado como un hombre molesto, sino que tiene para ser socorrido un verdadero derecho. "Por esto cometemos una especie de robo si les negamos lo que para ellos es necesario y a nosotros nos sobra. Los Padres de la Iglesia jamás han dado otra explicación a este texto" (Vigouroux. Polyglotte). Esto no es solo consecuencia del derecho a la vida en el orden natural, sino que también es correlativo del mandamiento del amor, síntesis de toda Ley divina (Mateo [22, 36](mateo#c22-v36)-40; Romanos [13, 8](romanos#c13-v8)-10). Por pobres han de entenderse todos los que no tienen lo necesario para sí y para su familia. La Sagrada Escritura no cesa de recomendar la limosna y la misericordia con el pobre (Mateo [5, 7](mateo#c5-v7); [23, 23](mateo#c23-v23); Lucas [6, 36](lucas#c6-v36); Romanos [12, 8](romanos#c12-v8); Colosenses [3, 12](colosenses#c3-v12); Santiago [2, 13](santiago#c2-v13); Salmo [36, 26](salmos#c36-v26); Tobías [4, 7](tobias#c4-v7); Isaías [58, 10](isaias#c58-v10); Daniel [4, 24](daniel#c4-v24); Oseas [12, 6](oseas#c12-v6); Zacarías [7, 9](zacarias#c7-v9), etc.).
+
+[[42]](#rn-42){:#n-42} [4, 8](#c4-v8) Paga tu deuda: Esto es más que dar limosna. Hay gentes que no se niegan a dar una limosna, pero no se acuerdan de las deudas que han contraído con otros, o dan limosna con dinero ajeno. Esto no es sino otra forma de defraudación y robo.
+
+[[43]](#rn-43){:#n-43} [4, 12](#c4-v12) Infunde vida: en griego: ensalza. En hebreo: instruye. Va delante de ellos. Véase Sabiduría [6, 14](sabiduria#c6-v14) ss.
+
+[[44]](#rn-44){:#n-44} [4, 15](#c4-v15) El Santo es Dios (o su Hijo Jesús a quien la Iglesia llama "Tu solus Sanctus"). Véase Lucas [18, 19](lucas#c18-v19). Dios ama a los que la aman: He aquí el secreto para ser predilecto del Padre: amar la sabiduría, lo cual es lo mismo que amar al Hijo (Juan [16, 27](juan#c16-v27)), pues Jesús es la Sabiduría en persona. Véase [1, 1](#c1-v1) y nota.
+
+[[45]](#rn-45){:#n-45} [4, 16](#c4-v16) Los santos juzgarán el mundo. Véase Lucas [22, 29](lucas#c22-v29) s.; Apocalipsis [2, 26](apocalipsis#c2-v26) ss.; [20, 4](apocalipsis#c20-v4). Cf. 1 Corintios [6, 2](1-corintios#c6-v2) s.
+
+[[46]](#rn-46){:#n-46} [4, 17](#c4-v17) Los hijos, imitando a sus padres, heredarán la sabiduría de ellos, y con eso queda confirmada la posteridad.
+
+[[47]](#rn-47){:#n-47} [4, 18](#c4-v18) ss. Vemos aquí el maravilloso proceso de Dios con el alma para elevarla en la vida espiritual. El Nuevo Testamento nos muestra que para avanzar en este proceso, hay que superar el escándalo que al principio nos produce Cristo con su doctrina, tan opuesta a la sabiduría humana (Marcos [14, 27](marcos#c14-v27); Mateo [11, 6](mateo#c11-v6); [13, 21](mateo#c13-v21); 1 Corintios [1, 23](1-corintios#c1-v23); Salmo [118, 38](salmos#c118-v38)-40 y nota). Conseguimos esto cuando renunciamos a juzgar a Dios (2 Corintios [10, 5](2-corintios#c10-v5)) y nos entregamos totalmente a Él recibiendo su Palabra con la docilidad de un niñito (Marcos [10, 15](marcos#c10-v15)).
+
+[[48]](#rn-48){:#n-48} [4, 22](#c4-v22) Si se desviare: Véase la doctrina de Jesús en Lucas [9, 62](lucas#c9-v62).
+
+[[49]](#rn-49){:#n-49} [4, 25](#c4-v25) s. El Eclesiástico piensa en los israelitas que, por vivir entre paganos, estaban expuestos a temer las burlas. La mala vergüenza es el respeto humano (v. [31](#c4-v31)). La buena y la gloriosa es la que todo lo desafía con la fe confiada y el amor puesto en Cristo.
+
+[[50]](#rn-50){:#n-50} [4, 27](#c4-v27) Texto depravado; falta en el original. O es tal vez glosa.
+
+[[51]](#rn-51){:#n-51} [4, 28](#c4-v28) Pocas veces nos mueve Dios a hablar, porque la sabiduría suele estar en retirarse (v. [34](#c4-v34); Santiago [3, 2](santiago#c3-v2); Proverbios [17, 27](proverbios#c17-v27)). Pero ¡ay de los que tienen cargos de responsabilidad y callan por consideración a las personas, a los intereses o a la prudencia humana! Véase Romanos [1, 16](romanos#c1-v16); 2 Timoteo [4, 2](2-timoteo#c4-v2); Isaías [58, 1](isaias#c58-v1); Jeremías [3, 12](jeremias#c3-v12); Ezequiel [13, 5](ezequiel#c13-v5) ss.; [34, 1](ezequiel#c34-v1) ss.
+
+[[52]](#rn-52){:#n-52} [4, 31](#c4-v31) s. No te rindas a nadie para pecar, etc.: en griego: no te sujetes a hombre insensato, ni resistas al poderoso (al Todopoderoso). Esto sería como tener vergüenza de que el médico viera nuestra enfermedad (véase Mateo [9, 12](mateo#c9-v12); Salmo [31, 1](salmos#c31-v1)-5 y notas). Pero, como dice en el primer hemistiquio, no manifiestes los asuntos de tu conciencia a cualquier hombre.
+
+[[53]](#rn-53){:#n-53} [4, 34](#c4-v34) Cf. [32, 9](#c32-v9); Proverbios [29, 20](proverbios#c29-v20); Santiago [1, 19](santiago#c1-v19). Precipitado... remiso: "Penoso contraste: pronto en el hablar, remiso en el obrar. El autor sagrado pone frente a frente dos vicios que en hecho de verdad suelen ir por lo común emparejados: palabrería y holgazanería. A quien anda bien ocupado en trabajar no le sobra tiempo para charlar. Ni suele ir nunca sola la palabrería: la acompaña la murmuración, la estima de sí mismo, el desprecio de los demás. Hay quien, sentando cátedra de oratoria, deja correr su lengua en magníficos, ampulosos períodos, criticando a unos, descabezando a otros, rechazando sistemas, proponiendo reformas, mostrando a gobernantes y a gobernados el camino que han de seguir si quieren salvar la nación, fuera del cual irán a dar consigo al profundo abismo. Risum teneatis, amici!" (Fernández, Flor. Bibl. IX, p. 37).
+
+[[54]](#rn-54){:#n-54} [4, 35](#c4-v35) La caridad cristiana encuentra su primer campo de actividad en la propia casa, en el trato diario con nuestros familiares y servidores. Prójimo es ante todo el que nos está próximo.
+
+[[55]](#rn-55){:#n-55} [5, 1](#c5-v1) Véase [40, 1](#c40-v1); Proverbios [10, 2](proverbios#c10-v2). A los que ponen su confianza en las riquezas, dice el Señor: "¡Insensato! esta misma noche han de exigir de ti la entrega de tu alma" (Lucas [12, 20](lucas#c12-v20)). Riquezas inicuas: adquiridas injustamente. Tal vez de este pasaje provengan las palabras "riquezas de iniquidad" en Lucas [16, 9](lucas#c16-v9) (véase Proverbios [10, 2](proverbios#c10-v2)). Al tiempo de la venganza: en el día del juicio. Véase [12, 4](#c12-v4); Proverbios [11, 4](proverbios#c11-v4); Isaías [34, 8](isaias#c34-v8); Jeremías [46, 10](jeremias#c46-v10); [51, 6](jeremias#c51-v6); Ezequiel [7, 19](ezequiel#c7-v19); Sofonías [1, 18](sofonias#c1-v18); Romanos [2, 5](romanos#c2-v5).
+
+[[56]](#rn-56){:#n-56} [5, 5](#c5-v5) No se trata de dudar del perdón (Salmo [102, 12](salmos#c102-v12)). Si la conciencia nos da testimonio de estar contrita (1 Juan [3, 21](1-juan#c3-v21); Eclesiastés [9, 1](eclesiastes#c9-v1) y nota), dudar de la misericordia sería impedirla, pues el Padre celestial la concede solamente cuando confiamos en ella (Salmo [32, 22](salmos#c32-v22) y nota; Lucas [15, 20](lucas#c15-v20)). El sentido es, pues: teme recaer después del perdón. En efecto, Jesús enseña que tal situación es peor que la de antes. Véase [26, 27](#c26-v27); Mateo [12, 45](mateo#c12-v45); Hebreos [4, 6](hebreos#c4-v6); [10, 26](hebreos#c10-v26); 2 Pedro [2, 20](2-pedro#c2-v20). Sin embargo, "no quieras estar sin temor", como aquí insinúa el Eclesiástico al pecador, "y esto por tres razones: la primera, para tener siempre ocasión de no presumir; la segunda, para tener materia de siempre agradecer; la tercera, para que le sirva de más confiar para más recibir" (San Juan de la Cruz. Cantico Espiritual XXXIII).
+
+[[57]](#rn-57){:#n-57} [5, 6](#c5-v6) Importa mucho no entender mal este pasaje, pues nada podría ser peor que dudar de la misericordia divina, cuyo carácter infinito —como observa Fillion— es lo más real que existe (véase Salmo [32, 22](salmos#c32-v22); 76, 10 y notas). Se trata aquí de la burla (especie de sacrilegio, dice el mismo Fillion) que pretexta la misericordia pero que no cree en ella, pues si creyera en el amor de Dios lo amaría, como enseña San Juan y explican San Agustín y Santo Tomás. Nótese que el texto no dice "no creas", sino "no digas", esto es, no pretendas hipócritamente. Lo mismo ocurre con la célebre expresión: "Peca fuertemente y cree más fuertemente", la cual, si alguna vez fue dicha, encerraría una contradicción in terminis, puesto que, según la misma doctrina paulina de la justificación por la fe, esta, si es viva, obra por la caridad (Gálatas [5, 6](galatas#c5-v6)) en la cual está la plenitud de la Ley (Romanos [13, 10](romanos#c13-v10)) o sea todo lo contrario del pecado.
+
+[[58]](#rn-58){:#n-58} [5, 7](#c5-v7) Misericordia... indignación: Dios habla siempre en este lenguaje, que no es el de los jueces de la tierra, sino el de un Padre que ama (Juan [5, 22](juan#c5-v22); [3, 17](juan#c3-v17); [8, 15](juan#c8-v15); 12, 47; Lucas [12, 10](lucas#c12-v10)). Él desea siempre perdonar, y cuando castiga, lo hace como una venganza (v. [9](#c5-v9)) del amor despreciado (Ezequiel [33, 11](ezequiel#c33-v11); Proverbios [1, 26](proverbios#c1-v26) y nota).
+
+[[59]](#rn-59){:#n-59} [5, 11](#c5-v11) Se convence reo: griego: así hace el pecador de lengua doble, o sea, que unas veces afirma lo que otras niega. San Pablo nos previene contra esta versatilidad, de la cual solo puede librarse el que ha unificado su pensamiento identificándolo con el que Cristo nos da a conocer en todas sus palabras (Efesios [4, 14](efesios#c4-v14)).
+
+[[60]](#rn-60){:#n-60} [5, 12](#c5-v12) En griego: Sé firme en tu convicción y tu palabra sea la misma.
+
+[[61]](#rn-61){:#n-61} [5, 16](#c5-v16) En griego: No seas (llamado) chismoso y no armes lasos con tu lengua.
+
+[[62]](#rn-62){:#n-62} [5, 18](#c5-v18) A los pequeños y a los grandes: El griego y el hebreo: no peques ni en lo chico ni en lo grande. Jesús da sobre esto una luz inmensa, asegurándonos que el que es fiel en lo poco, lo será en lo mucho. Esto nos despeja incalculablemente la vida espiritual, atrayéndonos al encanto de las pequeñas virtudes. No dijo Él: ¡sed gigantes!, sino ¡sed niños! Véase [19, 1](#c19-v1) y nota; Lucas [16, 10](lucas#c16-v10); Mateo [25, 23](mateo#c25-v23).
+
+[[63]](#rn-63){:#n-63} [6, 2](#c6-v2) Véase Romanos [12, 16](romanos#c12-v16); Filipenses [2, 3](filipenses#c2-v3). El número de los que se dejan llevar por la altivez es infinito, y no sin razón el Eclesiástico la llama "locura". ¡Qué cosa más detestable y más digna de castigo que el orgullo del hombre que se levanta ante un Dios que se hizo hombre! San Crisóstomo compara el orgullo con las tempestades del mar. "Este crimen ciega el espíritu; no hay mal que le iguale; hace del hombre un demonio, un insultador, un blasfemo y un perjuro" (Homilía ad populum).
+
+[[64]](#rn-64){:#n-64} [6, 3](#c6-v3) Tus frutos: tus buenas obras. El árbol seco es figura del hombre que no produce obras de amor (Juan [15, 1](juan#c15-v1) ss.; I Corintios 13).
+
+[[65]](#rn-65){:#n-65} [6, 5](#c6-v5) La lengua graciosa, etc. En griego: la lengua suave es rica en amabilidades (Crampón). El texto hebreo dice: los labios graciosos (multiplican) a los que nos saludan. Jesús es modelo de suavidad (Mateo [11, 28](mateo#c11-v28)) y San Pablo recomienda toda amabilidad (Filipenses [4, 8](filipenses#c4-v8); Efesios [6, 4](efesios#c6-v4), etc. Cf. Proverbios [15, 1](proverbios#c15-v1)). Claro está que esta ha de ser fruto de la caridad (Gálatas [5, 22](galatas#c5-v22)) y no simple cortesía mundana por conquistar simpatías para si mismo. "Más que amable ser amante." Cf. [4, 28](#c4-v28); Proverbios [22, 1](proverbios#c22-v1) y notas.
+
+[[66]](#rn-66){:#n-66} [6, 7](#c6-v7) He aquí una regla bien fundamentada en la Sagrada Escritura: no confiar en los hombres, sino solamente en Dios; pues el amigo puede trocarse en traidor y enemigo. En Juan [2, 24](juan#c2-v24) s. nos dice el Evangelista que Jesús no se fiaba de los hombres, "porque a todos los conocía, y no necesitaba de informes acerca del hombre, porque conocía por si mismo lo que hay en el hombre".
+
+[[67]](#rn-67){:#n-67} [6, 11](#c6-v11) ss. El sentido del texto griego y hebreo es: Parecerá constante, pero si llegas a ser humillado, él estará contra ti y se retirará de tu presencia. Cf. Ovidio: Elegía X.
+
+[[68]](#rn-68){:#n-68} [6, 16](#c6-v16) s. He aquí la única unión durable entre los hombres: la comunidad del espíritu, mediante la caridad que es el vínculo perfecto (Colosenses [3, 14](colosenses#c3-v14)). Sin ella no duran ni los lazos de la sangre, ni los del afecto sentimental. Véase [13, 19](#c13-v19); [25, 2](#c25-v2); [37, 15](book#c37-v15); [40, 23](book#c40-v23) y notas.
+
+[[69]](#rn-69){:#n-69} [6, 18](#c6-v18) s. Doctrina: es aquí sinónimo de sabiduría, como las palabras disciplina, ciencia, inteligencia, prudencia. Véase la Introducción a este Libro. Acerquémonos a la sabiduría desde la juventud, porque la juventud está más cerca de la inocencia y es más apta para servir a Dios. Es la edad más querida de Dios. El que sirve a Dios en la juventud difícilmente lo deja en la edad avanzada. Los que llegan a una buena vejez, pueden cosechar lo que han sembrado en la juventud (v. [19](#c6-v19)). Esperemos con paciencia, como el labrador que, cuando siembra, no sabe si comerá de los frutos. Cf. Santiago [5, 7](santiago#c5-v7).
+
+[[70]](#rn-70){:#n-70} [6, 21](#c6-v21) s. Jesús explica el por qué en Juan [3, 19](juan#c3-v19). Cf. Proverbios [1, 7](proverbios#c1-v7) y [29](proverbios#c1-v29); 9, 7 y notas.
+
+[[71]](#rn-71){:#n-71} [6, 23](#c6-v23) Como su nombre: sinónimo de oscuridad o misterio (1 Corintios [2, 7](1-corintios#c2-v7)). Según otros: disciplina (hebreo: musar).
+
+[[72]](#rn-72){:#n-72} [6, 25](#c6-v25) Véase v. [30](#c6-v30). Hay que entregarse a la sabiduría como un prisionero que ya no goza de libertad. La humillación de sí mismo, la sumisión y perfecta entrega a la sabiduría es la condición indispensable para alcanzarla. Véase la palabra del Señor en Mateo [11, 25](mateo#c11-v25) y [2](mateo#c11-v2) Corintios 10, 5. Esto es lo que más cuesta al hombre y lo que hace que sea poco leída la divina Escritura. "Libremos nuestro cuerpo del pecado, y se abrirá nuestra alma a la sabiduría. Cultivemos nuestra inteligencia mediante la lectura de los Libros santos, que nuestra alma encuentre allí su alimento de cada día" (San Jerónimo).
+
+[[73]](#rn-73){:#n-73} [6, 26](#c6-v26) Véase Proverbios [2, 10](proverbios#c2-v10); [3, 17](proverbios#c3-v17); [22, 18](proverbios#c22-v18) y nota.
+
+[[74]](#rn-74){:#n-74} [6, 31](#c6-v31) Versículo diversamente traducido: La Vulgata dice literalmente: porque en ella está la belleza de la vida y sus prisiones son ligaduras de salud. Nácar-Colunga: Es ornamento de oro, y sus ataduras son cordón de jacinto. Bover-Cantera: Follaje de oro será su yugo; y sus lazos, hilados de púrpura violeta. Los judíos llevaban cordones de jacinto en sus mantos para recordar la Ley del Señor (Números [15, 18](numeros#c15-v18)).
+
+[[75]](#rn-75){:#n-75} [6, 35](#c6-v35) s. "Frecuenta la reunión, de los ancianos, dice San Buenaventura, porque no es cosa muy segura emprender la lucha uno solo contra Satanás" (Sermón del Domingo III de Cuaresma). Véase [8, 9](#c8-v9); [9, 21](#c9-v21); 27, 13. Israel nos da el ejemplo de este amor a las enseñanzas de los ancianos, de los cuales huye la frívola juventud de hoy (v. [21](#c6-v21) y nota). Los proverbios de alabanza: en griego: las máximas de la Sabiduría. Este texto forma el aleluya de la misa de San Ireneo, que recogió para la tradición católica esas enseñanzas de los ancianos que estos habían oído a los Apóstoles. Véase [24, 44](#c24-v44) y nota.
+
+[[76]](#rn-76){:#n-76} [6, 37](#c6-v37) Estudiemos el Salmo 118, que íntegramente trata el mismo tema. "La Ley de Dios, dice San Gregorio, es un espejo en el cual se miran constantemente las almas santas descubriendo las manchas que en ellas puedan existir."
+
+[[77]](#rn-77){:#n-77} [7, 2](#c7-v2) Previene contra las malas compañías. Véase Proverbios [1, 15](proverbios#c1-v15) y nota.
+
+[[78]](#rn-78){:#n-78} [7, 3](#c7-v3) Siete veces más: Cifra redonda, que significa multitud. Torres Amat vierte multiplicadas. El sentido es: "No siembres en el campo de tu corazón malos deseos, después de haber echado en él los surcos de los malos hábitos (Gálatas [6, 8](galatas#c6-v8)), porque la mala semilla de los vicios arroja frutos muy copiosos de pecados, y de penas que les corresponden" (Scío).
+
+[[79]](#rn-79){:#n-79} [7, 4](#c7-v4) ss. El sabio teme la tremenda responsabilidad de las alturas (Sabiduría [6, 6](sabiduria#c6-v6) y nota). San Agustín, comentando 1 Timoteo [3, 1](1-timoteo#c3-v1), donde se trata de la dignidad episcopal, hace notar que San Pablo dice obra, y no honra. Véase [3, 20](#c3-v20) y nota.
+
+[[80]](#rn-80){:#n-80} [7, 5](#c7-v5) Véase Job [9, 20](job#c9-v20); Salmo [342, 2](salmos#c342-v2); Eclesiastés [7, 17](eclesiastes#c7-v17); Lucas [18, 11](lucas#c18-v11).
+
+[[81]](#rn-81){:#n-81} [7, 8](#c7-v8) Literalmente: no ates dos pecados: el sacrificio expiatorio sea sincero y no resulte un nuevo pecado (cf. Salmo [108, 7](salmos#c108-v7)). En la Nueva Ley hemos de aprovechar dignamente el Sacramento de la Confesión, la contrición perfecta (véase Salmo 50 y notas), y los sacramentales, comprendidos en el verso latino: "orans, tinctus, edens, confessus, dans, benedicens", o sea: a) oración (principalmente el Padrenuestro); b) agua bendita, ceniza, unciones; c) pan u otros alimentos benditos (1 Timoteo [4, 5](1-timoteo#c4-v5)); d) confíteor; e) limosnas u otras obras de misericordia; f) bendiciones y exorcismos.
+
+[[82]](#rn-82){:#n-82} [7, 11](#c7-v11) Dios no mira a la muchedumbre de los dones y ofrendas sino al corazón. El amor a Dios con todo corazón vale más que todos los holocaustos (Salmo [50, 18](salmos#c50-v18); Marcos [12, 13](marcos#c12-v13)). Véase Sabiduría [9, 10](sabiduria#c9-v10) y nota.
+
+[[83]](#rn-83){:#n-83} [7, 15](#c7-v15) Ante el maestro, el discípulo ha de escuchar y no disertar. La misma regla de conducta han de observar los jóvenes en presencia de un anciano. Ni repitas en tu oración las palabras: Es la misma regla que nos dio Jesús: "Cuando oráis no abundéis en palabras, como los paganos, que se figuran que por mucho hablar serán oídos. Por lo tanto no los imitéis, porque vuestro Padre sabe qué cosas necesitáis, antes de que vosotros le pidáis" (Mateo [6, 7](mateo#c6-v7)-8). En vez de hacer muchas palabras, escuchemos las palabras que Dios nos dice, especialmente en los Salmos. Y cuando adoramos a Jesús, oculto en el Sagrario, podemos hacer que Él nos hable desde las páginas de su Evangelio. Véase Salmo [84, 9](salmos#c84-v9); Proverbios [1, 23](proverbios#c1-v23) y notas.
+
+[[84]](#rn-84){:#n-84} [7, 16](#c7-v16) Vemos aquí que el desprecio de los trabajos rurales, que hoy recarga miserablemente las ciudades, es contrario al plan de Dios (Génesis [2, 15](genesis#c2-v15)). "En la ciudad hay violencia y discordia", dice el Salmista (Salmo [54, 10](salmos#c54-v10)). No olvidemos que el primero que fundó una ciudad fue Caín (Génesis [4, 17](genesis#c4-v17)).
+
+[[85]](#rn-85){:#n-85} [7, 19](#c7-v19) El fuego y el gusano: el infierno eterno según Marcos [9, 47](marcos#c9-v47); Judit [16, 21](judit#c16-v21).
+
+[[86]](#rn-86){:#n-86} [7, 21](#c7-v21) Véase Malaquías [2, 14](malaquias#c2-v14) ss. Previene a los judíos contra el divorcio (Deuteronomio [24, 1](deuteronomio#c24-v1); Mateo [19, 7](mateo#c19-v7)-9). Sobre la esposa, cf. v. [28](#c7-v28); [25, 11](book#c25-v11); [26, 1](book#c26-v1)-3 y 19; Proverbios [12, 4](proverbios#c12-v4); [18, 22](proverbios#c18-v22); [31, 10](proverbios#c31-v10) ss. y notas.
+
+[[87]](#rn-87){:#n-87} [7, 22](#c7-v22) Véase Levítico [19, 13](levitico#c19-v13).
+
+[[88]](#rn-88){:#n-88} [??, 23](#c??-v23) Todo esclavo hebreo recibía la libertad en el año sabático y no se le despachaba con las manos vacías. Cf. Deuteronomio [15, 12](deuteronomio#c15-v12) ss.
+
+[[89]](#rn-89){:#n-89} [??, 26](#c??-v26) Su honestidad: literalmente: su cuerpo. No les muestres, etc. Es decir no seas tolerante poniendo buena cara a todas las licencias que quieran tomarse. ¡Qué lección para los padres modernos! "No son padres, exclama San Bernardo, sino asesinos". Véase por ejemplo en Deuteronomio [22, 5](deuteronomio#c22-v5), algo que Dios declara abominable y que hoy ya es cosa corriente.
+
+[[90]](#rn-90){:#n-90} [??, 28](#c??-v28) Véase Deuteronomio [24, 1](deuteronomio#c24-v1) y nota.
+
+[[91]](#rn-91){:#n-91} [??, 33](#c??-v33) ss. Ofreciendo la espaldilla: Se refiere a aquella parte de la víctima que correspondía a los sacerdotes (Levítico [7, 32](levitico#c7-v32)). Lo mismo en el v. [35](#c??-v35). El griego dice: Teme al Señor, honra al sacerdote y dale su parte como esta mandado desde el principio: los sacrificios por el delito con la ofrenda del espaldar, el sacrificio de la oblación y las primicias (v. [33](#c??-v33)-35). Y purifícate, etc.: no figura en el griego ni hebreo. Con lo poco: Había ofrendas menores de los pobres. Véase p. ej. Lucas [2, 24](lucas#c2-v24) y Levítico [12, 8](levitico#c12-v8). María Santísima ofreció estas.
+
+[[92]](#rn-92){:#n-92} [??, 37](#c??-v37) Véase el ejemplo de Tobías (Tobías [2, 3](tobias#c2-v3)-7) y el elogio del Ángel (Tobías [12, 12](tobias#c12-v12)).
+
+[[93]](#rn-93){:#n-93} [??, 38](#c??-v38) No dejes de consolar a los que lloran (Romanos [12, 15](romanos#c12-v15)). Véase también Mateo [5, 5](mateo#c5-v5).
+
+[[94]](#rn-94){:#n-94} [??, 39](#c??-v39) Véase Mateo [25, 36](mateo#c25-v36), donde Jesús considera todo esto como hecho a Él. En la segunda parte el hebreo dice: serás amado de él (del enfermo). El griego: serás amado de Dios. Esto parece lo más exacto según la Doctrina.
+
+[[95]](#rn-95){:#n-95} [??, 40](#c??-v40) Postrimerías, o novísimos: el hebreo y el griego dicen: el fin (Deuteronomio [32, 29](deuteronomio#c32-v29)). El Profeta Jeremías ([12, 11](book#c12-v11)) señala como causa de la desolación de la tierra, el que nadie recapacite en su corazón (Sabiduría [4, 12](sabiduria#c4-v12)). El Evangelio, a cuya luz debemos interpretar esta sabia norma nos enseña que el fin puede presentarse cuando menos pensamos, con la Parusía de Cristo, que será súbita como el relámpago (Mateo [24, 27](mateo#c24-v27)), imprevista como un ladrón en la noche (1 Tesalonicenses [5, 2](1-tesalonicenses#c5-v2); 2 Pedro [3, 10](2-pedro#c3-v10); Apocalipsis [3, 3](apocalipsis#c3-v3) y [15, 15](apocalipsis#c15-v15)), y objeto de burla por parte de muchos (2 Pedro [3, 3](2-pedro#c3-v3) ss.; Lucas [17, 26](lucas#c17-v26) ss.), por lo cual hemos de esperarlo despiertos (Marcos [13, 35](marcos#c13-v35) ss.) y atentos a las señales (Lucas [21, 28](lucas#c21-v28)), y entonces no nos tomará de sorpresa (Lucas [21, 36](lucas#c21-v36); 1 Tesalonicenses [5, 4](1-tesalonicenses#c5-v4); Apocalipsis [3, 10](apocalipsis#c3-v10)). También el Evangelio al prevenirnos para ese fin por la parábola de las Vírgenes (Mateo [25, 1](mateo#c25-v1) ss.), nos enseña que en aquellas la lámpara de la fe no pudo mantenerse encendida sin el óleo de la caridad (Gálatas [5, 6](galatas#c5-v6)), por lo cual no se trata aquí del "temor servil, que es fruto de la fe informe" (Santo Tomás). Jesús señala claramente la necesidad del amor para cumplir los mandamientos (Juan [14, 24](juan#c14-v24)) ya que "el primero y el mayor" de entre ellos es precisamente el de amar (Mateo [22, 38](mateo#c22-v38)). Véase [2, 18](#c2-v18) y nota.
+
+[[96]](#rn-96){:#n-96} [??, 2](#c??-v2) No sea que te mueva una querella. En griego: para que no te oponga su peso, o sea su oro con el cual podrá sobornar a los jueces (v. [3](#c??-v3)).
+
+[[97]](#rn-97){:#n-97} [??, 4](#c??-v4) Leña en su fuego: el locuaz aprovechará cada palabra tuya para seguir hablando.
+
+[[98]](#rn-98){:#n-98} [??, 5](#c??-v5) Cada día oímos por la calle cómo se habla contra la dignidad de la madre.
+
+[[99]](#rn-99){:#n-99} [??, 6](#c??-v6) Véase 2 Corintios [2, 7](2-corintios#c2-v7); Gálatas [6, 1](galatas#c6-v1). Esto es fundamental según el Evangelio. Nuestra caridad tiene por modelo, dice Jesús, la misericordia del Padre que perdona (Lucas [6, 36](lucas#c6-v36)). Si no obramos como Él, no seremos perdonados (Mateo [6, 14](mateo#c6-v14) s.; Santiago [2, 13](santiago#c2-v13)), pues nadie puede justificarse por sí mismo ante Dios (Salmo [129, 3](salmos#c129-v3) y nota). ¡Ay de aquel que rechaza a un arrepentido! Véase [28, 1](#c28-v1) ss.
+
+[[100]](#rn-100){:#n-100} [??, 7](#c??-v7) Cf. Levítico [19, 32](levitico#c19-v32); Tobías [4, 16](tobias#c4-v16); Sabiduría [4, 8](sabiduria#c4-v8) s.; Proverbios [16, 31](proverbios#c16-v31). De nosotros se hacen viejos, y seremos tratados del mismo modo como nosotros tratamos a los viejos. Hay una ley de talión en este sentido, que se cumple automáticamente, sin juez y sin alguacil. Nuestros hijos nos darán el mismo honor que nos ven tributar a nuestros padres. "A propósito de esto, ¿no convendría desde ahora ir labrando las coronas de la virtud y de la sabiduría que han de coronar una dichosa ancianidad? No se labran estas coronas en el invierno de la vida. Al borde de la sepultura solo se tejen coronas fúnebres" (Gentilini).
+
+[[101]](#rn-101){:#n-101} [??, 9](#c??-v9) ss. Véase [6, 35](#c6-v35); [9, 21](#c9-v21); [37, 15](book#c37-v15); [39, 2](book#c39-v2) s. Una de las virtudes características de los ancianos es, sin duda, su sabiduría práctica. No se dejan llevar por las ilusiones de la juventud, son más discretos en las palabras y más prudentes en sus consejos. "La vejez, dice San Isidoro, lleva consigo muchas ventajas, porque nos libra de poderosos y crueles tiranos, pone un freno a los deleites, rompe la impetuosidad de la concupiscencia, aumenta la sabiduría y da maduros y prudentes consejos" (Lib. I in Hexam. c. VII). De ahí la institución del "senado" (de "senex" = anciano) en los pueblos antiguos y también en el pueblo hebreo (cf. Números [11, 21](numeros#c11-v21) ss.). Roboam perdió el reino de Israel por haber seguido el consejo de los jóvenes y no el de los viejos (III Reyes cap. 12).
+
+[[102]](#rn-102){:#n-102} [??, 13](#c??-v13) Reprender a un pecador obstinado es a veces lo mismo que irritarlo e instigarlo a pecar más. En general, el hombre malo se vuelve contra los que lo corrigen, como enseña Jesús en Mateo [7, 6](mateo#c7-v6). Demos a esas almas, cuando es posible, el conocimiento espiritual de Dios, que puede transformar su corazón (Juan [17, 3](juan#c17-v3); Colosenses [1, 6](colosenses#c1-v6); [2, 2](colosenses#c2-v2); Efesios [4, 23](efesios#c4-v23)) más que reconvenciones morales, pues bien saben ya ellos que pecan. Nadie deja el amor al pecado si no halla otro amor mayor que lo atraiga (Mateo [13, 44](mateo#c13-v44) y [46](mateo#c13-v46); Lucas [12, 34](lucas#c12-v34)).
+
+[[103]](#rn-103){:#n-103} [??, 15](#c??-v15) Véase [29, 4](#c29-v4) y [9](#c29-v9) s. El poderoso no pensará en devolvértelo porque no te teme.
+
+[[104]](#rn-104){:#n-104} [??, 17](#c??-v17) Lo que cree justo: hebreo: a su placer. El griego dice: porque fallarán a favor de él.
+
+[[105]](#rn-105){:#n-105} [??, 20](#c??-v20) El secundo hemistiquio en griego: porque él no puede guardar palabra (no puede callarse).
+
+[[106]](#rn-106){:#n-106} [??, 21](#c??-v21) El texto griego dice: delante de un extraño no hagas nada secreto.
+
+[[107]](#rn-107){:#n-107} [??, 1](#c??-v1) Véase [26, 8](#c26-v8). Admirable psicología de los celos, que a veces provocan lo que pretendían evitar. El marido enseñe la continencia con su ejemplo (Lactancio). Véase Números [5, 11](numeros#c5-v11) ss.
+
+[[108]](#rn-108){:#n-108} [??, 4](#c??-v4) ss. Véase Proverbios cap. [7](proverbios#c7) y notas. Hoy hay que huir hasta de los periódicos, que reservan hojas enteras para representar a mujeres de poca virtud.
+
+[[109]](#rn-109){:#n-109} [??, 5](#c??-v5) Véase Job [31, 1](job#c31-v1).
+
+[[110]](#rn-110){:#n-110} [??, 8](#c??-v8) Los vestidos de lujo y los vanos adornos no convienen más que a las prostitutas y a las mujeres impúdicas, dice San Cipriano (De Habitu Virgine). San Pedro, en su primera encíclica, exhorta a las mujeres a llevar una vida casta y llena de reverencia y les dice: "Vuestro adorno no sea de afuera; no consista en rizaros los cabellos, ornaros de joyas de oro o ataviaros de vestidos, sino que sea un adorno interior del corazón, que consiste en la incorrupción de un espíritu manso y suave, precioso a los ojos de Dios" (1 Pedro [3, 3](1-pedro#c3-v3) s.).
+
+[[111]](#rn-111){:#n-111} [??, 10](#c??-v10) s. Los vv. [10](#c??-v10) y [11](#c??-v11) faltan en la versión griega.
+
+[[112]](#rn-112){:#n-112} [??, 13](#c??-v13) Bover-Cantera vierte: No sea que inclines hacia ella tu corazón y que, perdiendo la vida, resbales hacia la tumba. Nácar-Colunga: no se incline hacia ella tu corazón y seas arrastrado a la perdición.
+
+[[113]](#rn-113){:#n-113} [??, 16](#c??-v16) Véase los Salmos 36; 48; [72, 2](book#c72-v2) y [19](book#c72-v19). Cf. Jueces [9, 45](jueces#c9-v45); 2 Samuel [15, 10](2-samuel#c15-v10).
+
+[[114]](#rn-114){:#n-114} [??, 17](#c??-v17) En griego: no te complazcas con el placer de los impíos porque no permanecerán inmunes hasta la muerte. Véase Proverbios [11, 21](proverbios#c11-v21).
+
+[[115]](#rn-115){:#n-115} [??, 20](#c??-v20) Conversas con la muerte; esto es, arriesgas la vida en el trato con los poderosos del mundo. Basta y sobra con los peligros de Satanás. Véase 1 Pedro [5, 8](1-pedro#c5-v8); 2 Corintios [2, 11](2-corintios#c2-v11); Efesios [6, 12](efesios#c6-v12). San Jerónimo comenta este pasaje en sentido ascético, y advierte a Santa Eustoquia: "Más vale ignorar alguna cosa con seguridad que aprenderla con peligro. Considerad que andáis en medio de muchos lazos tendidos para haceros caer, y muchas vírgenes probadas, de una castidad insospechada, perdieron la corona de sus manos casi en el umbral de la muerte... Si acaso hallareis a alguna doncella algo débil en la fe, acogedla, brindadle vuestro cariño, y su castidad sea vuestra recompensa. Si, por el contrario, alguna, simula deseos de virginidad para huir de la servidumbre (del matrimonio), a esa tal leed con franqueza lo del Apóstol: "Más vale casarse que abrasarse." Pero como de una pestilencia huid de aquellas jóvenes y viudas que, ociosas y curiosas, andan por las casas de las matronas, y las cuales, perdido el pudor de sus frentes, superan hasta a los parásitos del teatro... No tienen otro cuidado que comer y beber y lo que es anexo a esto. Esta clase de mujeres suele dar consejos como este: *Mi cachorrita, gozad de vuestros bienes, y vivid mientras viváis...* Pero luego de haber llevado una vida viciosa quieren casarse en Cristo, siendo condenadas por haber violado su fe primera."
+
+[[116]](#rn-116){:#n-116} [??, 23](#c??-v23) Toda tu conversación: Meditemos esto. Desgraciadamente, ¡cuán pocos son los que se entretienen comentando las Palabras de Dios, que son lo más interesante, bello y dulce que existe! Véase Sabiduría [8, 16](sabiduria#c8-v16); Salmo [1, 2](salmos#c1-v2); 118, 97 y notas; Colosenses [3, 16](colosenses#c3-v16); Efesios [5, 19](efesios#c5-v19), etc.
+
+[[117]](#rn-117){:#n-117} [??, 24](#c??-v24) Versículo diversamente traducido. El final falta en griego y hebreo.
+
+[[118]](#rn-118){:#n-118} [??, 1](#c??-v1) Juez, en sentido de rey, jefe, gobernante de un pueblo. Véase Salmo [71, 2](salmos#c71-v2) y nota.
+
+[[119]](#rn-119){:#n-119} [??, 2](#c??-v2) s. Sabios principios que se aplican a lo político y a lo religioso. Cf. Job [34, 30](job#c34-v30) y nota.
+
+[[120]](#rn-120){:#n-120} [??, 4](#c??-v4) Grande motivo de consuelo y de esperanza para orar por la patria.
+
+[[121]](#rn-121){:#n-121} [??, 5](#c??-v5) Al escriba: Otros; al legislador. Torres Amat: al que enseña a otros su ley. Scío traduce escriba y pone esta nota: "ministro, sabio en la ley, haciendo que gobierne o que asista a su príncipe con sus buenos consejos y sea en el pueblo como un oráculo".
+
+[[122]](#rn-122){:#n-122} [??, 6](#c??-v6) Nótese una vez más, en pleno Antiguo Testamento, la ley del perdón, que es básica de toda caridad. Véase cap. 28; Proverbios [20, 22](proverbios#c20-v22) y nota.
+
+[[123]](#rn-123){:#n-123} [??, 7](#c??-v7) El segundo hemistiquio en griego y hebreo; la injusticia peca contra ambos (Dios y el hombre). Cf. Proverbios [16, 5](proverbios#c16-v5).
+
+[[124]](#rn-124){:#n-124} [??, 8](#c??-v8) He aquí otra luz de enorme interés para la filosofía de la historia. La caída de Roma, dice Lucano en la Farsalia, fue obra de la lujuria, que más terrible que las armas, venció al mundo.
+
+[[125]](#rn-125){:#n-125} [??, 10](#c??-v10) El avaro es un idólatra. "Sabed, dice San Pablo a los Efesios, que ningún fornicador, o impúdico, o avariento, lo cual viene a ser una idolatría, será heredero del reino de Cristo y de Dios" (Efesios [5, 5](efesios#c5-v5)). "Que aunque es verdad que los bienes temporales de suyo necesariamente no hacen pecar, pero porque ordinariamente con flaqueza de afición se ase el corazón del hombre a ellos y falta a Dios (lo cual es pecado), porque pecado es faltar a Dios, por eso dice el sabio: Que no estarás libre de pecado. Que por eso Jesucristo Nuestro Señor llamó a las riquezas, en el Evangelio, espinas, para dar a entender que el que las manoseare con la voluntad, quedará herido de algún modo (Mateo [13, 22](mateo#c13-v22) y Lucas [8, 14](lucas#c8-v14))" (San Juan de la Cruz, Subida al monte Carmelo, III, 17).
+
+[[126]](#rn-126){:#n-126} [??, 14](#c??-v14) s. Alude al pecado de Eva y Adán, que procedió de la soberbia de querer ser como Dios, según le prometía la mentira de Satanás (Génesis 3). A esta soberbia precedió (v. [22](#c??-v22)) el apartarse de Dios (v. [14](#c??-v14)) o sea el pensar mal de Él por falta de fe y confianza (cf. Sabiduría [1, 1](sabiduria#c1-v1) y nota), prefiriendo creer a una víbora que acusaba calumniosamente al Creador, y admitiendo la posibilidad de que Él, a quien todo le debían, fuese capaz de engañarlos. San Pedro confirma esto enseñándonos que a Satanás solo resistimos si estamos "fuertes en la fe" (1 Pedro [5, 8](1-pedro#c5-v8) s.). En cuanto a los pecados actuales de concupiscencia, no nacen ordinariamente de la soberbia, la cual es más grave que ellos. La prueba está en la benignidad con que Jesús los perdonaba, en tanto que era implacable con los fariseos, pues sabemos que "Dios resiste a los soberbios" (Santiago [4, 6](santiago#c4-v6); 1 Pedro [5, 5](1-pedro#c5-v5)). El texto griego del v. [15](#c??-v15) dice, a la inversa, que los pecados son el principio de la soberbia, sin duda porque el alma empedernida en ellos, no queriendo ni pensar en convertirse (Salmo [35, 4](salmos#c35-v4)), rechaza la luz, según lo enseña Nuestro Señor en Juan [3, 19](juan#c3-v19), y termina defendiendo su conducta. Cf. Salmo [140, 4](salmos#c140-v4) y nota.
+
+[[127]](#rn-127){:#n-127} [??, 17](#c??-v17) s. Lo repite la Virgen (Lucas [1, 52](lucas#c1-v52)), aunque Ella parece haberse inspirado en el cántico de Ana (I Reyes 2), y no en este pasaje, lo cual sería interesante por tratarse de un libro deuterocanónico. Véase [1, 1](#c1-v1); [5, 1](#c5-v1); Sabiduría [7, 26](sabiduria#c7-v26) y nota.
+
+[[128]](#rn-128){:#n-128} [??, 22](#c??-v22) "Ni la soberbia ni la ira provienen de la naturaleza del hombre según salió de las manos del Creador; son vicios que ocasionó el pecado original. Otros lo traducen del modo siguiente, a lo cual da margen la expresión griega: No cae bien al hombre la soberbia, sino a las bestias fieras e irracionales, ni la cólera es propia del hombre nacido de mujer, la cual es débil, mansa y pacífica" (Páramo).
+
+[[129]](#rn-129){:#n-129} [??, 23](#c??-v23) El griego: ¿Cuál es el linaje honroso? El linaje del hombre. ¿Cuál es el linaje honroso? El linaje de los que temen al Señor. ¿Cuál es el linaje sin honra? El linaje del hombre. ¿Cuál es el linaje sin honra? El linaje de los que traspasan los mandamientos. Quiere decir que, de suyo, la humanidad no es ni honorable ni despreciable. Todo depende de su actitud para con Dios. Las profecías sobre esto no son halagüeñas, sino todo lo contrario. Cf. Mateo [24, 12](mateo#c24-v12); Lucas [18, 8](lucas#c18-v8); 2 Tesalonicenses [2, 3](2-tesalonicenses#c2-v3); Apocalipsis [13, 4](apocalipsis#c13-v4); [19, 19](apocalipsis#c19-v19); [20, 7](apocalipsis#c20-v7).
+
+[[130]](#rn-130){:#n-130} [??, 28](#c??-v28) Véase Proverbios [29, 21](proverbios#c29-v21) y nota.
+
+[[131]](#rn-131){:#n-131} [??, 29](#c??-v29) ¡Gran lección! El que es presumido en el éxito y se atribuye el mérito, que solo a Dios pertenece (Isaías [26, 12](isaias#c26-v12)), es siempre el más cobarde en la angustia cuando le falta el estímulo de su amor propio satisfecho. Ténganlo presente los padres y educadores que creen formar caracteres a base de estimular el orgullo. Sin la humildad cristiana no hay hombre que valga nada (v. [23](#c??-v23)). "La serpiente, observa el Santo Doctor de Hipona, sabe que, perdidos por el orgullo, solamente podemos volver, a Dios por la humildad."
+
+[[132]](#rn-132){:#n-132} [??, 34](#c??-v34) Véase [25, 4](#c25-v4) y nota, y como contraste Tobías [4, 23](tobias#c4-v23). El segundo hemistiquio dice en griego: El que es sin honra en la riqueza, ¡cuánto más lo será en la pobreza!
+
+[[133]](#rn-133){:#n-133} [??, 1](#c??-v1) Ejemplos: José en Egipto; David pastor y rey; Daniel y sus compañeros en Babilonia, etc. (Génesis [41, 40](genesis#c41-v40); Daniel [6, 3](daniel#c6-v3)).
+
+[[134]](#rn-134){:#n-134} [??, 2](#c??-v2) No alabes: El don de simpatía que derrochan algunas personas debe ponernos en guardia para no caer en sus redes. Véase [9, 4](#c9-v4); 6, S; Proverbios [31, 30](proverbios#c31-v30); [5, 8](proverbios#c5-v8).
+
+[[135]](#rn-135){:#n-135} [??, 4](#c??-v4) No te gloríes: el hebreo dice a la inversa: no desprecies el vestido de un mísero, etc. Véase 1 Samuel [16, 7](1-samuel#c16-v7); Hechos [12, 21](hechos#c12-v21) s.; 2 Corintios [10, 10](2-corintios#c10-v10); Santiago [2, 1](santiago#c2-v1) ss. Solo las obras del Altísimo son admirables, así como solo Él es bueno (Lucas [18, 19](lucas#c18-v19)), solo Él es sabio (Romanos [16, 27](romanos#c16-v27)) y solo su nombre debe ser glorificado. Quien medita esto, adquirirá una fuerte y saludable aversión a recibir los homenajes y alabanzas que tanto se prodigan los hombres entre sí.
+
+[[136]](#rn-136){:#n-136} [??, 5](#c??-v5) Véase 1 Samuel [15, 28](1-samuel#c15-v28); [17, 1](1-samuel#c17-v1) ss.; 2 Reyes [18, 13](2-reyes#c18-v13) ss.; Salmo [48, 7](salmos#c48-v7); 51, 3; Proverbios [25, 14](proverbios#c25-v14); [27, 1](proverbios#c27-v1); Isaías [10, 15](isaias#c10-v15) etc.
+
+[[137]](#rn-137){:#n-137} [??, 7](#c??-v7) La más dolorosa de nuestras humillaciones es la de ver que nos habíamos equivocado reprendiendo a otro —quizás un sirviente, quizás la propia esposa— por cosas que no había cometido, ¡Cuánto dolor podemos causar por nuestra ligereza si no tenemos la obsesión de la caridad!
+
+[[138]](#rn-138){:#n-138} [??, 10](#c??-v10) Si te hicieres rico. En griego: si te embarazas con muchas cosas. San Pablo lo explaya admirablemente en 1 Timoteo [6, 9](1-timoteo#c6-v9) s.; véase [27, 1](#c27-v1); [31, 1](#c31-v1)-11; Salmo [61, 11](salmos#c61-v11), etc. El sabio huye de los "grandes negocios" y no amontona riquezas, porque sabe que el mucho dinero es un tirano que oprime a su propio dueño. Por mucho que corras, no te escaparás. Texto oscuro. Puede significar: no te librarás de las consecuencias de tu locura (Bover-Cantera). Otra versión: si no buscas, no hallarás. Nácar-Colunga: por mucho que corras no llegarás.
+
+[[139]](#rn-139){:#n-139} [??, 13](#c??-v13) Véase Lucas [1, 53](lucas#c1-v53); Salmo [39, 4](salmos#c39-v4) (segundo hemistiquio).
+
+[[140]](#rn-140){:#n-140} [??, 14](#c??-v14) Véase Job [1, 21](job#c1-v21); [2, 10](job#c2-v10). Los males: es decir, las pruebas que luego se vuelven bienes (Romanos [8, 28](romanos#c8-v28)). Dios no puede ser autor del mal (Santiago [1, 17](santiago#c1-v17)). Pobreza y riqueza: El sabio rectifica aquí muchos juicios que todo lo atribuyen al esfuerzo del hombre. Véase Mateo [6, 25](mateo#c6-v25)-34.
+
+[[141]](#rn-141){:#n-141} [??, 15](#c??-v15) s. Faltan en el griego, pero no en el hebreo, el cual en vez de ciencia dice más exactamente conocimiento (cf. Salmo [118, 34](salmos#c118-v34) y nota). Pasaje de gran importancia para mostrar que si todo lo debemos a Dios en nuestra naturaleza y en los bienes materiales (v. [14](#c??-v14) y 23), mucho más aún hace Él por nosotros en el orden de la gracia. Véase Salmo [36, 5](salmos#c36-v5); Proverbios [2, 8](proverbios#c2-v8); [20, 12](proverbios#c20-v12) y 24; 21, 1 y notas; Isaías [26, 12](isaias#c26-v12); Hechos [15, 12](hechos#c15-v12); Romanos [7, 18](romanos#c7-v18); Filipenses [2, 13](filipenses#c2-v13); 2 Corintios [9, 8](2-corintios#c9-v8); Colosenses [1, 29](colosenses#c1-v29) 1 Tesalonicenses [2, 13](1-tesalonicenses#c2-v13); [5, 24](1-tesalonicenses#c5-v24); 2 Tesalonicenses [3, 5](2-tesalonicenses#c3-v5); Hebreos [13, 21](hebreos#c13-v21).
+
+[[142]](#rn-142){:#n-142} [??, 17](#c??-v17) Permanece: Véase Romanos [11, 29](romanos#c11-v29). Irá creciendo: porque la fe es planta viva (Mateo [13, 1](mateo#c13-v1) ss.). Estancarse sería morir (Efesios [4, 15](efesios#c4-v15); Colosenses [1, 10](colosenses#c1-v10); [2, 19](colosenses#c2-v19); 1 Pedro [2, 2](1-pedro#c2-v2); 2 Pedro [3, 18](2-pedro#c3-v18)). Continuamente: literalmente: eternamente. "La gracia es la semilla de la gloria."
+
+[[143]](#rn-143){:#n-143} [??, 18](#c??-v18) ss. Véase la parábola del rico insensato en Lucas [12, 16](lucas#c12-v16)-20. "Así ocurre con todo aquel que atesora para sí mismo y no es rico ante Dios" (ibíd. v. [21](#c??-v21)). Cf. Salmo [38, 7](salmos#c38-v7); Eclesiastés [4, 8](eclesiastes#c4-v8) y notas.
+
+[[144]](#rn-144){:#n-144} [??, 21](#c??-v21) En tu pacto: en tu condición y vocación, sin inquietarte por las novedades. Jesús vivió treinta años en el taller de Nazaret. Otros traducen: en tu alianza (con Dios). Véase Salmo [1, 2](salmos#c1-v2) y nota.
+
+[[145]](#rn-145){:#n-145} [??, 22](#c??-v22) Confía en Dios: es el tema predilecto del Rey Profeta. Véase sobre todo los Salmos 22 y 36 con sus notas.
+
+[[146]](#rn-146){:#n-146} [??, 26](#c??-v26) Véase 17 y nota. Ejemplos de presunción: el Faraón, Aman (Ester [3, 5](ester#c3-v5) ss.), Nabucodonosor (Daniel [4, 30](daniel#c4-v30)), Baltasar (Daniel [5, 20](daniel#c5-v20)).
+
+[[147]](#rn-147){:#n-147} [??, 30](#c??-v30) ¡Valiosa lección! Véase Juan [5, 44](juan#c5-v44); Salmo [148, 13](salmos#c148-v13) y nota. "Como el marino no puede hablar de la felicidad de un viaje hasta llegar al puerto, así no puede juzgarse de la prosperidad de la vida de un hombre hasta que Dios no descubra con su juicio qué aprecio hace de ella" (Nácar-Colunga).
+
+[[148]](#rn-148){:#n-148} [??, 31](#c??-v31) Véase [12, 1](#c12-v1) y nota.
+
+[[149]](#rn-149){:#n-149} [??, 1](#c??-v1) ss. Capítulo fundamental, cómo todo lo que se refiere a la caridad. Coincide con el Salmo [40, 2](salmos#c40-v2) y contrasta con el "Haz bien y no mires a quién", máxima mundana que muchos creen evangélica. Notemos cuan admirable es la Biblia en su sabiduría que nos libra de escrúpulos. Después de inculcarnos mil veces la excelencia de la limosna, la hospitalidad, etc., nos previene contra los engaños de la maldad humana. Cf. Gálatas [6, 10](galatas#c6-v10) y nota.
+
+[[150]](#rn-150){:#n-150} [??, 2](#c??-v2) Gran recompensa: El amor al prójimo solo vale y merece en cuanto viene del amor a Dios (I Corintios 13), y este amor nos mueve evidentemente a preferir a los verdaderos amigos de Él. Esto es lo que Cristo mira como hecho a Él mismo. Cf. Mateo [10, 40](mateo#c10-v40); [25, 40](mateo#c25-v40); Lucas [6, 32](lucas#c6-v32).
+
+[[151]](#rn-151){:#n-151} [??, 4](#c??-v4) Él dará su merecido, etc. Esto nos libra de la presunción de creer que somos los llamados a suprimir de la tierra todos los dolores, los cuales suelen ser permitidos por Dios para prueba y provecho del que sufre. La caridad es espiritual y no sentimental, porque cuenta con la actividad de Dios, que alimenta aun a los pájaros y lo da todo por añadidura al que busca su Reino (Mateo [6, 33](mateo#c6-v33)). Claro está que puede haber excepciones, como el caso de Job. Por eso decimos que la caridad es espiritual y no puede encerrarse en reglas fijas porque "el espíritu sopla donde quiere" (Juan [3, 8](juan#c3-v8)). El que ama, sabe cómo debe obrar (Gálatas [5, 18](galatas#c5-v18)). De ahí la norma de San Agustín: "Ama y haz lo que quieras." Porque el que es movido por el amor siempre desea dar mientras pueda.
+
+[[152]](#rn-152){:#n-152} [??, 6](#c??-v6) s. Al humilde: Dios odia al pobre soberbio (véase [25, 4](#c25-v4) y nota). Impide que se le dé de comer: en hebreo: no le des armas de guerra, no sea que te combata con ellas (véase lo que Jesús enseña en Mateo [7, 6](mateo#c7-v6)). El Sermón de la Montaña nos manda amar a nuestros enemigos. Aquí se trata de los enemigos de Dios. Véase Apocalipsis [2, 6](apocalipsis#c2-v6); Salmo [118, 113](salmos#c118-v113); 138, 22. Claro está que esto no significa juzgar la persona del prójimo (Mateo [7, 1](mateo#c7-v1); Lucas [6, 37](lucas#c6-v37)) sino examinar los espíritus (1 Juan [4, 1](1-juan#c4-v1); 1 Tesalonicenses [5, 21](1-tesalonicenses#c5-v21); 2 Juan [10](2-juan#v10); 1 Corintios [5, 9](1-corintios#c5-v9); 2 Tesalonicenses [3, 6](2-tesalonicenses#c3-v6) y [14](2-tesalonicenses#c3-v14)).
+
+[[153]](#rn-153){:#n-153} [??, 10](#c??-v10) Véase [19, 24](#c19-v24); [27, 14](#c27-v14); [27, 25](book#c27-v25) ss. y [36, 21](book#c36-v21). Hay que estar alerta para no ser sorprendido. Por el orín se conoce la corrupción de un vaso de metal. Así podremos siempre descubrir con certeza la falsa amistad: es aquella que tiene apariencias de mansedumbre. "Más blando que manteca es su rostro, dice David, pero su corazón es feroz; sus palabras, más untuosas que el aceite, son espadas desnudas" (Salmo [54, 22](salmos#c54-v22)).
+
+[[154]](#rn-154){:#n-154} [??, 13](#c??-v13) La misma naturaleza nos muestra que la manzana picada pudre la buena, y no es esta la que sana a aquella. Es el sentido que en la Sagrada Biblia tiene la levadura, de la cual basta un poco para corromper toda la masa. Véase 1 Corintios [5, 6](1-corintios#c5-v6) ss.; Gálatas [5, 9](galatas#c5-v9); Lucas [12, 1](lucas#c12-v1); Mateo [24, 33](mateo#c24-v33); Números [9, 1](numeros#c9-v1); IV Rey 23, 9, etc.
+
+[[155]](#rn-155){:#n-155} [??, 19](#c??-v19) Véase [13, 31](#c13-v31). Meneará su cabeza, etc., burlándose de tu infortunio. Es lo que hicieron con Jesús. Véase Salmo [21, 8](salmos#c21-v8); Jeremías [18, 16](jeremias#c18-v16); Lamentaciones [2, 15](lamentaciones#c2-v15); Mateo [27, 39](mateo#c27-v39); Marcos [15, 29](marcos#c15-v29).
+
+[[156]](#rn-156){:#n-156} [??, 1](#c??-v1) Los ejemplos del vicio se apoderan del alma, la impulsan y la transforman. Sería un prodigio estar en medio de las llamas y no ser consumido por ellas o no sentir siquiera el ardor del fuego (San Cipriano). "Mientras tratamos las cosas del siglo y nuestra alma está atada con el cuidado y la solicitud de nuestras pasiones y rentas, no podemos libremente pensar en Dios" (San Jerónimo a Lucino).
+
+[[157]](#rn-157){:#n-157} [??, 3](#c??-v3) La olla de barro (el pobre) se rompe cuando choca con el caldero de hierro (el poderoso),
+
+[[158]](#rn-158){:#n-158} [??, 4](#c??-v4) Bramará: hebreo: se jactará. Callar: hebreo: pedir perdón. Es clásico el caso de la pobre doncella que, por obtener un empleo de un poderoso cede a sus atropellos. Él se alabará entre los amigos por su conquista, y ella quedará deshonrada. Tal es la moral que el mundo llama "del honor".
+
+[[159]](#rn-159){:#n-159} [??, 8](#c??-v8) El rico te instiga a que le retribuyas la invitación al banquete, lo cual te cuesta todos tus bienes.
+
+[[160]](#rn-160){:#n-160} [??, 9](#c??-v9) "Osa, y luego espera", dice el lema de la casa de Saboya para expresar que el triunfo es de los audaces y de los que saben esperar. ¡Cuánto más confiada no ha de ser nuestra espera, que no se apoya en nuestra pobre siembra sino en la generosidad paternal de un Dios! Véase Salmo [36, 5](salmos#c36-v5) y nota.
+
+[[161]](#rn-161){:#n-161} [??, 10](#c??-v10) s. Hermosísimo concepto. El verdadero humilde ante Dios (v. [9](#c??-v9)) no es servil ante los hombres. Véase la conducta de San Pablo en Hechos [16, 37](hechos#c16-v37) s.; [25, 10](hechos#c25-v10) s.
+
+[[162]](#rn-162){:#n-162} [??, 19](#c??-v19) Los animales nos dan ejemplo (Isaías [1, 3](isaias#c1-v3); Jeremías [8, 7](jeremias#c8-v7)). Así como la creatura ama a lo que se le parece, Dios creador nos ama también a nosotros, porque participamos de la naturaleza divina (2 Pedro [1, 4](2-pedro#c1-v4)).
+
+[[163]](#rn-163){:#n-163} [??, 20](#c??-v20) Con su semejante: es decir, nuestro amigo será aquel que tiene algo de común con nosotros. Véase [6, 16](#c6-v16); [25, 2](#c25-v2) y notas.
+
+[[164]](#rn-164){:#n-164} [??, 21](#c??-v21) s. Véase 2 Corintios [6, 14](2-corintios#c6-v14) ss.; 2 Tesalonicenses [3, 6](2-tesalonicenses#c3-v6) y [14](2-tesalonicenses#c3-v14); Romanos [16, 17](romanos#c16-v17); 2 Juan [10](2-juan#v10). Así se explica que los amigos de Dios sientan el deseo de huir del mundo. Véase Salmo [54, 7](salmos#c54-v7)-12; 1 Juan [2, 16](1-juan#c2-v16); [5, 19](1-juan#c5-v19); Gálatas [1, 4](galatas#c1-v4). Perro (v. [22](#c??-v22)) parece tener el mismo sentido que en Deuteronomio [24, 18](deuteronomio#c24-v18) y Apocalipsis [22, 15](apocalipsis#c22-v15), es decir, impúdico, fornicario. El griego dice entre la hiena y el can.
+
+[[165]](#rn-165){:#n-165} [??, 26](#c??-v26) El segundo hemistiquio es oscuro y no corresponde a la ley del paralelismo que se observa en la poesía hebrea. Bover-Cantera vierte: y sus palabras torpes son halladas hermosas; Nácar-Colunga: aunque diga necedades le dan la razón.
+
+[[166]](#rn-166){:#n-166} [??, 30](#c??-v30) Buenas son las riquezas en manos del que no tiene pecado: "Restricción muy legítima; para mostrar que las riquezas de ninguna manera son condenadas en sí mismas y que no basta ser pobre para ser perfecto" (Fillion). Cf. [31, 8](#c31-v8) y nota.
+
+[[167]](#rn-167){:#n-167} [??, 31](#c??-v31) Véase [26, 4](#c26-v4); Proverbios [15, 13](proverbios#c15-v13). Dios nos enseña aquí un modo de conocer a los hombres. Pero en otros pasajes nos previene también sobre el disimulo. Véase [12, 10](#c12-v10); [19, 26](#c19-v26) y notas.
+
+[[168]](#rn-168){:#n-168} [??, 32](#c??-v32) El segundo miembro del verso dice en griego: y el hallazgo de parábolas (sentencias) cuesta mucha reflexión (cf. Eclesiastés [12, 12](eclesiastes#c12-v12)); en hebreo: y el hablar entre dientes es señal de pensamientos trabajosos (Vaccari), o sea, de doblez.
+
+[[169]](#rn-169){:#n-169} [??, 1](#c??-v1) ¡Difícil cosa! Véase Santiago [3, 2](santiago#c3-v2) ss. Sobre el segundo miembro, véase Salmo [1, 1](salmos#c1-v1) ss. El que no posea esta rara bienaventuranza, podrá gozar siempre otra igual, que es la de ser perdonado. Véase Salmo [31, 1](salmos#c31-v1) ss.; Romanos [4, 7](romanos#c4-v7); Lucas [7, 47](lucas#c7-v47).
+
+[[170]](#rn-170){:#n-170} [??, 2](#c??-v2) Se refiere a la tristeza que proviene de la culpa. En griego: o quien su alma no condena. Véase [19, 17](#c19-v17); [25, 11](#c25-v11).
+
+[[171]](#rn-171){:#n-171} [??, 3](#c??-v3) ss. Nadie más pobre que el avaro, pues queriendo ser muy rico vive tan miserablemente como si nada tuviera. Véase vv. [6](#c??-v6) y [15](#c??-v15); 11, 20; Proverbios [13, 22](proverbios#c13-v22); [22, 16](proverbios#c22-v16); [28, 8](proverbios#c28-v8) y 10; Eclesiástico [5, 12](eclesiastico#c5-v12) ss. Para otros amontona: ¡Qué ironía! ¡Oh, si los multimillonarios de hoy supieran en qué manos van a parar sus riquezas! ¡Y si las monedas de oro encerradas en las cajas fuertes de los bancos pudiesen contar la historia y el destino de los que fueron sus dueños! ¿No tendrían acaso envidia al centavo de la viuda si supieran su aparición en el Evangelio? (Marcos [12, 41](marcos#c12-v41) ss.).
+
+[[172]](#rn-172){:#n-172} [??, 6](#c??-v6) ss. Notemos el espíritu de generosidad que reina siempre en la Sagrada Escritura. Véase Nehemías [5, 14](nehemias#c5-v14) ss.; [8, 10](nehemias#c8-v10); Mateo [6, 25](mateo#c6-v25) ss.
+
+[[173]](#rn-173){:#n-173} [??, 8](#c??-v8) ss. Estas sabias reflexiones se refieren a la avidez con que el avaro mira envidiosamente hacia los bienes de otro, como codiciables, mientras desprecia los propios que tiene delante.
+
+[[174]](#rn-174){:#n-174} [??, 11](#c??-v11) Véase Eclesiastés [5, 17](eclesiastes#c5-v17); Proverbios [3, 9](proverbios#c3-v9).
+
+[[175]](#rn-175){:#n-175} [??, 12](#c??-v12) El tercer miembro falta en griego y hebreo. Ir al sepulcro: No hables con el avaro de la muerte. "Eres dueño de muchas tierras, le dice San Basilio. ¿Qué adquirirás después? Cinco pies de tierra." ¡Qué desilusión prepara la muerte a los que atesoran sin pensar en el fin! La Bruyère que algo conocía el mundo, describe la suerte de ellos con estas palabras: "A los treinta años se piensa en hacer fortuna, y a los cincuenta comienza a hacerse; en la vejez se echan los cimientos del edificio, y la muerte sorprende cuando entran en acción los pintores y vidrieros."
+
+[[176]](#rn-176){:#n-176} [??, 13](#c??-v13) Alarga tu mano hacia el pobre: He aquí el lema para la contaduría de todo hombre rico: Haz bien al pobre, y el Padre de los pobres te recompensará. "Dios reconoce la imagen de su bondad allí donde encuentra el cuidado de los pobres" (San León). Véase Salmo [9, 10](salmos#c9-v10) y 13; 10, 14; Romanos [12, 8](romanos#c12-v8); 2 Corintios [9, 7](2-corintios#c9-v7).
+
+[[177]](#rn-177){:#n-177} [??, 14](#c??-v14) Véase Proverbios [14, 24](proverbios#c14-v24) y nota; Filipenses [3, 1](filipenses#c3-v1): "Alegraos en el Señor."
+
+[[178]](#rn-178){:#n-178} [??, 16](#c??-v16) ss. Sobre estos conceptos, véase Eclesiastés [9, 7](eclesiastes#c9-v7)-10.
+
+[[179]](#rn-179){:#n-179} [??, 18](#c??-v18) Véase Isaías [40, 6](isaias#c40-v6); Santiago [1, 10](santiago#c1-v10); 1 Pedro [1, 24](1-pedro#c1-v24).
+
+[[180]](#rn-180){:#n-180} [??, 19](#c??-v19) Homero expresa esta misma imagen: "La generación de los hombres es como la de las hojas."
+
+[[181]](#rn-181){:#n-181} [??, 22](#c??-v22) Sobre las bienaventuranzas de la sabiduría, véase Sabiduría [7, 11](sabiduria#c7-v11) y nota. El texto de este versículo Difiere bastante en las versiones. Bover-Cantera vierte: Dichoso el varón que medita sobre la sabiduría y se ocupa en la ciencia. Nácar-Colunga: Dichoso el hombre que medita la sabiduría y atiende a la inteligencia. Sabiduría, ciencia e inteligencia son sinónimos y se refieren al conocimiento de la Ley de Dios. Sobre justicia véase [15, 1](#c15-v1) y nota.
+
+[[182]](#rn-182){:#n-182} [??, 24](#c??-v24) s. "La casa de la Sabiduría es el Reino de los Cielos; sus ventanas son las divinas Escrituras" (Scío). La puerta es Cristo, como Él mismo nos lo enseña en la parábola del Buen Pastor (Juan 10).
+
+[[183]](#rn-183){:#n-183} [??, 1](#c??-v1) La justicia, en el lenguaje bíblico es: a) la rectitud según la voluntad divina (Salmo [4, 6](salmos#c4-v6) y nota); b) la justificación que nos viene de Dios por Cristo (Romanos [3, 21](romanos#c3-v21) ss.; Filipenses [3, 9](filipenses#c3-v9)); c) la limosna p. ej. [7, 10](book#c7-v10); [12, 3](book#c12-v3). Los vv. [1](#c??-v1)-6 se emplean en la Epístola de la fiesta del Apóstol San Juan, cuyo Evangelio es el de la Sabiduría Encarnada.
+
+[[184]](#rn-184){:#n-184} [??, 2](#c??-v2) Le saldrá al encuentro: Véase Sabiduría [6, 14](sabiduria#c6-v14)-17.
+
+[[185]](#rn-185){:#n-185} [??, 3](#c??-v3) Véase Juan [6, 27](juan#c6-v27). Como el pan y el agua son lo más necesario para la vida del cuerpo, así el alma se alimenta con los dones de la sabiduría, la que le comunica la verdadera vida.
+
+[[186]](#rn-186){:#n-186} [??, 5](#c??-v5) Es el Introito de la misa "In medio Ecclesiæ aperuit", de los santos Doctores. No significa que ellos abrieron su boca sino que la sabiduría se la abrió. Véase [21, 20](#c21-v20). Llenándole... de gloria. Falta en el texto griego. El manto de gloria simboliza la belleza espiritual de que Dios reviste a los justos. Véase Salmo [20, 6](salmos#c20-v6) y nota.
+
+[[187]](#rn-187){:#n-187} [??, 9](#c??-v9) s. Hay una falsa religiosidad que alaba a Dios solamente con la boca, pero no cumple sus mandamientos. Cf. Isaías [29, 13](isaias#c29-v13); Jeremías [9, 8](jeremias#c9-v8); [12, 2](jeremias#c12-v2). ¡Qué repugnancia sentimos nosotros cuando nos alaban personas de cuya falta de sinceridad tenemos pruebas ciertas! ¡Cuánto menos le gustará al Altísimo la alabanza hipócrita!
+
+[[188]](#rn-188){:#n-188} [??, 11](#c??-v11) Me falta (la sabiduría): Griego y hebreo: falto, es decir, peco. No hagas: Hebreo: No hace Él lo que detesta. Profunda explicación: Dios no puede hacer lo que Él mismo odia. Cf. Santiago [1, 13](santiago#c1-v13) s.
+
+[[189]](#rn-189){:#n-189} [??, 12](#c??-v12) Impíos: Vaccari traduce con buen humor: Gente bribona.
+
+[[190]](#rn-190){:#n-190} [??, 13](#c??-v13) No puede ser amada: Hebreo: No deja Él que suceda esto a los que le temen. El Padrenuestro nos confirma que es Dios quien nos libra de caer en la tentación. Véase Romanos [14, 4](romanos#c14-v4); [16, 25](romanos#c16-v25); Judas [24](judas#v24).
+
+[[191]](#rn-191){:#n-191} [??, 14](#c??-v14) En manos de su consejo, lo cual supone que el hombre tiene la libertad de elegir entre el bien y el mal, entre la vida y la muerte (v. [17](#c??-v17) y 18). Adán escogió la muerte (Sabiduría [2, 24](sabiduria#c2-v24) y nota). Desde entonces la voluntad del hombre está debilitada y no es capaz de ninguna obra buena en el orden sobrenatural ni de cumplir los mandamientos sino mediante la gracia del Espíritu Santo que nos viene por el Redentor (Juan [1, 16](juan#c1-v16) s.; [15, 5](juan#c15-v5)). "Haciendo lo que quería, dice San Agustín, llegaba adonde no quería llegar."
+
+[[192]](#rn-192){:#n-192} [??, 15](#c??-v15) s. Sobre los mandamientos, véase Salmo [24, 8](salmos#c24-v8) y nota. El v. [15](#c??-v15) falta en los originales.
+
+[[193]](#rn-193){:#n-193} [??, 17](#c??-v17) Véase Deuteronomio [30, 15](deuteronomio#c30-v15) y [19](deuteronomio#c30-v19); Jeremías [21, 8](jeremias#c21-v8). De ahí la necesidad de formar la voluntad y la inteligencia para que sepan elegir y seguir lo bueno. Los mismos paganos han comprendido ya la importancia del libre albedrío. "Nada hay, dice Séneca, tan difícil y arduo que no pueda ser vencido por el espíritu humano, y que no se haga familiar por una meditación sostenida" (De ira, II, 12). El filósofo pagano no conocía la gracia, que no nos deja nunca. "Dios, dice San Gregorio, nos da por medio de su gracia los buenos deseos; pero nosotros, con los esfuerzos de nuestro libre albedrío, nos valemos de los dones de la gracia para hacer reinar en nuestra alma las virtudes" (Moral.). La libertad depende de la gracia.
+
+[[194]](#rn-194){:#n-194} [??, 20](#c??-v20) Véase Salmo [33, 16](salmos#c33-v16) y 19 y notas.
+
+[[195]](#rn-195){:#n-195} [??, 22](#c??-v22) Falta en el original. Se ve que ha sido agregado como una bella meditación sobre el versículo siguiente ([16, 1](book#c16-v1)): Así como el hombre no ha de alegrarse en los muchos hijos si son malos, tampoco a Él le es grato eso.
+
+[[196]](#rn-196){:#n-196} [??, 1](#c??-v1) Nótese el contraste con el Salmo 127 donde se pinta la felicidad del padre que tiene buenos hijos, retoños de su casa, sentados a su mesa, porque "así será bendecido el hombre que teme a Yahvé" (ibíd. v. [3](#c??-v3) y 4).
+
+[[197]](#rn-197){:#n-197} [??, 5](#c??-v5) Ejemplos: Jacob y sus hijos que pueblan todo un país mientras los cananeos son destruidos. Hallamos aquí una lección de buena política demográfica, y una tremenda amenaza al neomaltusianismo, que socava la existencia de los pueblos cristianos, por lo cual los paganos, a pesar de las muchas conversiones al cristianismo aumentan proporcionalmente más que los cristianos. (Cf. Génesis [38, 9](genesis#c38-v9) s.).
+
+[[198]](#rn-198){:#n-198} [??, 7](#c??-v7) Véase [21, 10](#c21-v10). La ira de Dios se enciende especialmente cuando la rebeldía de los pecadores asume un carácter colectivo. El predominio de los malos suele entonces arrastrar a muchos otros, según está anunciado para los últimos tiempos (Mateo [24, 10](mateo#c24-v10)-25). De ahí cuan tremendo será el juicio de las naciones. Véase Salmo [109, 5](salmos#c109-v5) s.; Joel [3, 1](joel#c3-v1) ss.; Sofonías [3, 8](sofonias#c3-v8); Apocalipsis [11, 18](apocalipsis#c11-v18); [16, 9](apocalipsis#c16-v9); [17, 15](apocalipsis#c17-v15); 19, 15 ss. y notas.
+
+[[199]](#rn-199){:#n-199} [??, 8](#c??-v8) ss. Se refiere a los gigantes del Génesis ([6, 4](book#c6-v4)) que murieron en el diluvio; a la catástrofe que sobrevino a Sodoma, la ciudad de Lot (Génesis 19); a los egipcios, cuyo ejército quedó anegado en el mar Rojo; a los cananeos que fueron destruidos, y a los seiscientos mil israelitas rebeldes en el desierto (Números [14, 23](numeros#c14-v23)).
+
+[[200]](#rn-200){:#n-200} [??, 15](#c??-v15) Véase Mateo [10, 42](mateo#c10-v42); Romanos [2, 6](romanos#c2-v6). La recompensa de la misericordia llegará pronto (v. [14](#c??-v14)). Decía San Juan Bosco que, como los pobres son los dueños del Reino, según lo enseñó Jesús (Lucas [6, 20](lucas#c6-v20)), tenemos que comprarles un lugar en él mediante las obras de misericordia. Véase [4, 1](#c4-v1) y nota. El griego se refiere a la misericordia con que Dios nos recompensa. Cf. Denz. 1.014.
+
+[[201]](#rn-201){:#n-201} [??, 16](#c??-v16) Véase [23, 25](#c23-v25) s.; Salmo [93, 7](salmos#c93-v7); [18, 3](book#c18-v3) y [7](book#c18-v7); Isaías [29, 15](isaias#c29-v15) s.; Jeremías [23, 23](jeremias#c23-v23); Ezequiel [9, 9](ezequiel#c9-v9); Daniel [13, 20](daniel#c13-v20).
+
+[[202]](#rn-202){:#n-202} [??, 20](#c??-v20) En medio... el corazón: esto es; no reflexiona en todas estas grandes verdades. Véase [7, 40](#c7-v40); Salmo [106, 43](salmos#c106-v43) y notas.
+
+[[203]](#rn-203){:#n-203} [??, 21](#c??-v21) Aquella tormenta: Véase v. [7](#c??-v7) y nota; Apocalipsis [16, 18](apocalipsis#c16-v18)-21; Mateo [24, 29](mateo#c24-v29); Isaías [13, 10](isaias#c13-v10); Ezequiel [32, 7](ezequiel#c32-v7); Joel [2, 10](joel#c2-v10); [3, 15](joel#c3-v15); Marcos [13, 24](marcos#c13-v24); Lucas [21, 25](lucas#c21-v25).
+
+[[204]](#rn-204){:#n-204} [??, 22](#c??-v22) Sobre el primer miembro, véase Job [38, 4](job#c38-v4) y nota. A todos se ha de pedir cuenta finalmente. Sobre el juicio de los muertos véase Apocalipsis [20, 12](apocalipsis#c20-v12) ss.; Juan [5, 28](juan#c5-v28) s. Nácar-Colunga vierte; Si miento a escondidas, ¿lo sabrá? ¿Conocerá también mis obras de justicia? ¿Qué puedo esperar por vivir atado por la Ley?
+
+[[205]](#rn-205){:#n-205} [??, 25](#c??-v25) Véase Salmo [50, 8](salmos#c50-v8) y nota.
+
+[[206]](#rn-206){:#n-206} [??, 27](#c??-v27) Ni se hayan: Hebreo: Ni se haya (Dios). Véase Juan [5, 17](juan#c5-v17). Las creaturas nos dan ejemplo de fidelidad a su misión. Solo el hombre es nota discordante en el concierto de la naturaleza.
+
+[[207]](#rn-207){:#n-207} [??, 29](#c??-v29) En griego: Jamás desobedecerán su palabra: sigue hablando de las cosas creadas.
+
+[[208]](#rn-208){:#n-208} [??, 30](#c??-v30) Véase Salmo [64, 10](salmos#c64-v10); 103, 1 ss. y notas.
+
+[[209]](#rn-209){:#n-209} [??, 1](#c??-v1) Después de destacar la Sabiduría de Dios en la naturaleza, pasa a la descripción del hombre, rey de la creación. Véase Génesis [1, 27](genesis#c1-v27); [2, 7](genesis#c2-v7).
+
+[[210]](#rn-210){:#n-210} [??, 4](#c??-v4) Véase Génesis [1, 28](genesis#c1-v28); [9, 2](genesis#c9-v2); Salmo [8, 6](salmos#c8-v6)-8 y notas.
+
+[[211]](#rn-211){:#n-211} [??, 5](#c??-v5) Una ayuda: Eva (Génesis [2, 18](genesis#c2-v18)). Esto falta en griego y en hebreo.
+
+[[212]](#rn-212){:#n-212} [??, 6](#c??-v6) Los bienes y los males, o sea, el bien y el mal: es decir que Adán podía pecar aun sin el árbol de la ciencia del bien y del mal (Génesis [2, 17](genesis#c2-v17)), pues que Dios le había infundido ese conocimiento. Su orgullo consistió precisamente en querer juzgar por sí mismo, esto es, en desconocer que nada es bueno o malo sino en cuanto agrada o desagrada al Divino Hacedor.
+
+[[213]](#rn-213){:#n-213} [??, 7](#c??-v7) Su ojo: la luz del entendimiento humano. Otros traducen: dirigió su ojo (su favor) sobre los corazones de ellos.
+
+[[214]](#rn-214){:#n-214} [??, 9](#c??-v9) La ley de vida: cuyo cumplimiento les garantizaba una vida feliz y sin muerte (Sabiduría [1, 13](sabiduria#c1-v13) y nota). Sobre los mandamientos, que son ante todo instrucciones para nuestra felicidad, véase [15, 16](#c15-v16); Salmo [80, 12](salmos#c80-v12) ss.; [102, 7](book#c102-v7); [142, 8](book#c142-v8); etc.
+
+[[215]](#rn-215){:#n-215} [??, 12](#c??-v12) El amor a su prójimo, porque así como el cuerpo se disuelve cuando sale el alma, de la misma manera las virtudes abandonan el alma cuando falta la caridad. Sin amor al prójimo no hay amor a Dios, y sin amor a Dios no hay salvación. Cf. Éxodo [20, 12](exodo#c20-v12)-17; Levítico [19, 18](levitico#c19-v18); Mateo [22, 39](mateo#c22-v39); 1 Juan [3, 10](1-juan#c3-v10) y [14](1-juan#c3-v14) y notas.
+
+[[216]](#rn-216){:#n-216} [??, 15](#c??-v15) Sobre esta extraordinaria predilección del amor de Dios, véase Éxodo [19, 5](exodo#c19-v5); Deuteronomio [7, 6](deuteronomio#c7-v6); [32, 9](deuteronomio#c32-v9); Isaías [19, 25](isaias#c19-v25); Jeremías [10, 16](jeremias#c10-v16); 2 Macabeos [1, 26](2-macabeos#c1-v26), y los Salmos 77; 104-106, etc.
+
+[[217]](#rn-217){:#n-217} [??, 16](#c??-v16) s. Sigue hablando de Israel (Vaccari). Los vv. [17](#c??-v17) y [18](#c??-v18) están repetidos en 29, 17 s. (véase nota).
+
+[[218]](#rn-218){:#n-218} [??, 18](#c??-v18) No se puede hacer de la limosna un elogio más alto. Jesús lo ratificará en Mateo [25, 40](mateo#c25-v40). Véase [29, 15](#c29-v15); Tobías [4, 7](tobias#c4-v7); Isaías [28, 12](isaias#c28-v12). Cf. [49, 13](#c49-v13). "La limosna es la amiga de Dios, siempre está en su presencia", dice San Crisóstomo.
+
+[[219]](#rn-219){:#n-219} [??, 19](#c??-v19) s. Se levantará para juzgar y dar a cada uno según sus méritos y precipitar a los impíos en lo más profundo del infierno. Los enviará al profundo de la tierra falta en el texto original. El premio de la verdad (v. [20](#c??-v20)): el cumplimiento de las divinas promesas según la fidelidad de Dios. Verdad, en la Escritura, significa también fidelidad. Sobre la contrición véase Salmo 50 y notas. Sobre Israel (v. [15](#c??-v15) ss.) cf. Ezequiel [37, 21](ezequiel#c37-v21) ss.; Romanos [11, 25](romanos#c11-v25).
+
+[[220]](#rn-220){:#n-220} [??, 23](#c??-v23) Abominable: según Dios; lo cual no coincide con el mezquino criterio humano. Véase por ejemplo Deuteronomio [22, 5](deuteronomio#c22-v5); Lucas [16, 15](lucas#c16-v15); cf. Salmo [96, 10](salmos#c96-v10).
+
+[[221]](#rn-221){:#n-221} [??, 25](#c??-v25) s. Entra en la compañía del siglo santo: Algunos entienden por "siglo santo" la eterna bienaventuranza. El texto original se refiere más bien al lugar de todos los muertos, en hebreo scheol, en griego Hades (cf. Job [19, 25](job#c19-v25) s. y nota). Bover-Cantera vierte: ¿Quién loará al Altísimo en el scheol, en lugar de los vivos y de aquellos que pueden tributarle homenaje? El Eclesiástico no conocía todavía las verdades del Evangelio que arrojan plena luz sobre el más allá; creía que los difuntos esperaban en un lugar oscuro (scheol) la resurrección sin poder alabar a Dios (cf. Salmo [29, 10](salmos#c29-v10); [87, 12](book#c87-v12); [173, 17](book#c173-v17); [114, 9](book#c114-v9); [145, 4](book#c145-v4)). De ahí la exhortación a alabar a Dios antes de morir (v. [26](#c??-v26) s.).
+
+[[222]](#rn-222){:#n-222} [??, 28](#c??-v28) Este sublime elogio, que es nuestro máximo consuelo, resuena en cada página de la Biblia. Cf. Salmo [85, 11](salmos#c85-v11) y nota; 135, etc. ¿Qué es el pecado ante la misericordia de Dios? pregunta San Crisóstomo. Una telaraña que desaparece para siempre al soplo del viento.
+
+[[223]](#rn-223){:#n-223} [??, 30](#c??-v30) La segunda parte en hebreo: ¿Y el hombre, que es compuesto de carne y sangre? Esto es: ¿Cuánto más se eclipsará?
+
+[[224]](#rn-224){:#n-224} [??, 31](#c??-v31) Aquel: En hebreo parece aludir a Dios. En griego, al sol (v. [30](#c??-v30)). Polvo y ceniza: Véase Génesis [3, 19](genesis#c3-v19).
+
+[[225]](#rn-225){:#n-225} [??, 3](#c??-v3) s. Cf. el himno a la eterna sabiduría de Dios en Romanos [11, 33](romanos#c11-v33)-36.
+
+[[226]](#rn-226){:#n-226} [??, 5](#c??-v5) Véase [39, 26](#c39-v26). Bueno es recordar esto para no caer en la frecuente tentación de dar a Dios lecciones. El que halla en Él algo que enmendar, está mostrando que no tiene fe, pues no es concebible un Dios sometido a nuestro juicio. Amemos todo cuanto Él hace: frío, calor, lluvia, nada sucede sin su voluntad amante y sapientísima. Vale más esta obediencia que los sacrificios. Cf. Eclesiastés [4, 17](eclesiastes#c4-v17); Proverbios [30, 6](proverbios#c30-v6) y notas.
+
+[[227]](#rn-227){:#n-227} [??, 6](#c??-v6) Absorto, En griego: perplejo, es decir, incapaz de juzgar tanta maravilla que nos sobrepuja y nos aplasta, porque sentimos el abismo de nuestra propia nada frente al trono inconmovible de Aquel que habita en las alturas. Cf. [24, 32](#c24-v32)-39; Proverbios [25, 27](proverbios#c25-v27); 1 Timoteo [1, 17](1-timoteo#c1-v17) y notas.
+
+[[228]](#rn-228){:#n-228} [??, 7](#c??-v7) El sentido es: ¿Para qué sirve? Dios no lo necesita (Salmo [15, 2](salmos#c15-v2); Job [22, 3](job#c22-v3); [35, 6](job#c35-v6) s. y notas). El hombre bueno no aumenta la santidad de Dios, ni el malo le quita gloria. Véase Job [7, 17](job#c7-v17).
+
+[[229]](#rn-229){:#n-229} [??, 8](#c??-v8) Sobre la duración de la vida, véase Salmo [89, 4](salmos#c89-v4) y 10; 2 Samuel [19, 32](2-samuel#c19-v32) ss. Al patriarca Jacob le parecen sus 130 años "pocos y trabajosos" (Génesis [47, 9](genesis#c47-v9)).
+
+[[230]](#rn-230){:#n-230} [??, 9](#c??-v9) Dios aguanta: Meditemos esta asombrosa doctrina, que es fundamental para la espiritualidad: Dios juzgará, sí, un día por medio de su Hijo Jesucristo "constituido Juez de vivos y de muertos" (Hechos [10, 42](hechos#c10-v42); Romanos [14, 9](romanos#c14-v9)). Juzgará, pues, a los vivos y juzgará a los muertos también, como enseña San Pedro (1 Pedro [4, 5](1-pedro#c4-v5)-6). Pero, entretanto, Jesús nos dice que "ni el Padre juzga a nadie" (Juan [5, 22](juan#c5-v22)), ni el Hijo tampoco (Juan [8, 15](juan#c8-v15)), y que Él no vino a juzgar sino a salvar (Juan [3, 17](juan#c3-v17); [12, 47](juan#c12-v47)). La divina revelación está llena de textos concordantes. Si Dios juzgase desde ahora, no subsistiría un solo hombre (Salmo [129, 3](salmos#c129-v3)) y todos estaríamos ya en el infierno, porque todos hemos pecado (1 Reyes [8, 46](1-reyes#c8-v46)) y nadie puede aparecer justo ante Él (Salmo [142, 2](salmos#c142-v2)). Esta doctrina de la paciencia de Dios (Sabiduría [11, 24](sabiduria#c11-v24)), que ahora no hace justicia sino misericordia, es el objeto principal de muchos Salmos, tanto los que muestran la actual prosperidad de los pecadores (Salmo 36; 38; 72; etc.) cuanto los que nos recuerdan, como el Miserere (Salmo 50), la misericordia inagotable que, lejos de juzgar como juez, prodiga el perdón a todo el que lo quiere. Véase Sabiduría [11, 25](sabiduria#c11-v25) y nota.
+
+[[231]](#rn-231){:#n-231} [??, 10](#c??-v10) ss. Aquí, como en el v. [9](#c??-v9), vemos que la causa de la predilección con que Dios nos prodiga sus bondades, no está en nuestras excelencias, según parecería lógico, sino a la inversa: en nuestras miserias. "Tal es el misterio de la misericordia, que en vano pretenderíamos entender si no estudiamos el Corazón amabilísimo de Dios, tal como Él mismo nos lo descubre en sus palabras." Véase Génesis [3, 21](genesis#c3-v21); Salmo [102, 13](salmos#c102-v13) y notas; Lucas [5, 31](lucas#c5-v31); [15, 1](lucas#c15-v1) ss.; [19, 10](lucas#c19-v10); Efesios [2, 4](efesios#c2-v4), etc.
+
+[[232]](#rn-232){:#n-232} [??, 15](#c??-v15) Notemos la divina delicadeza de esta máxima. "Cuán grande sea la tentación de ser maestro y juez nos muestra la conducta de los amigos de Job" (cf. Job [4, 5](job#c4-v5) ss. y nota). Santiago nos advierte: "No queráis hacer de maestros" (Santiago [3, 1](santiago#c3-v1)). Cf. Mateo [7, 1](mateo#c7-v1) s.; Romanos [14, 4](romanos#c14-v4) y [10](romanos#c14-v10); 1 Corintios [4, 5](1-corintios#c4-v5).
+
+[[233]](#rn-233){:#n-233} [??, 17](#c??-v17) La palabra vale más que el don: He aquí una limosna que todos podemos dar.
+
+[[234]](#rn-234){:#n-234} [??, 19](#c??-v19) Véase Mateo [5, 25](mateo#c5-v25). El sentido, según el hebreo, es: antes de juzgar y reprender a otros (v. [18](#c??-v18)) mírate a ti mismo. Jesús enseña que cuando pretendemos ver una paja en el ojo ajeno, hay en el nuestro una viga que nos impide ver (Lucas [6, 42](lucas#c6-v42)).
+
+[[235]](#rn-235){:#n-235} [??, 20](#c??-v20) Es la norma a que ha llegado la medicina moderna: vale más prevenir que curar. Aplicada a la vida espiritual esta regla quiere decir: evita la ocasión de pecado y examínate todos los días para que estés preparado cuando venga el Juez. No postergues tu conversión de un día a otro.
+
+[[236]](#rn-236){:#n-236} [??, 22](#c??-v22) En griego y hebreo estos dos versículos se refieren al voto no a la oración. Justificarte: vivir como hombre justo. En el griego cumplir el voto.
+
+[[237]](#rn-237){:#n-237} [??, 24](#c??-v24) Apremiante llamado a contemplar los misterios de los últimos tiempos. Véase [7, 40](#c7-v40); [51, 9](#c51-v9) y notas.
+
+[[238]](#rn-238){:#n-238} [??, 27](#c??-v27) El que ama la palabra de Dios no caerá en escándalo (Salmo [118, 165](salmos#c118-v165)) porque vive en la desconfianza de sí mismo. Meditemos la magnitud de esta enseñanza frente a los tiempos pavorosos que Jesús anuncia en Mateo [24, 24](mateo#c24-v24).
+
+[[239]](#rn-239){:#n-239} [??, 29](#c??-v29) Más claro en griego y hebreo: Los que captan las sabias palabras, se hacen sabios ellos mismos y derraman como lluvia las máximas perfectas. ¡Gran razón para movernos a la lectura de los Sagrados Libros! Véase 2 Timoteo [3, 16](2-timoteo#c3-v16).
+
+[[240]](#rn-240){:#n-240} [??, 30](#c??-v30) Apártate de tu propia voluntad, puesto que, como escribe Santa Teresa de Jesús, "en pocas cosas quiere nuestro Señor que haga mi voluntad" (Cartas DXXXI).
+
+[[241]](#rn-241){:#n-241} [??, 33](#c??-v33) En griego: no te empobrezcas, haciendo banquetes con dinero prestado y si nada tienes en tu bolsillo. Bover-Cantera vierte: No seas glotón ni ebrio, sin tener nada en la bolsa.
+
+[[242]](#rn-242){:#n-242} [??, 1](#c??-v1) Poco a poco se arruinará: "Y así una imperfección basta para traer otra, y aquella otras. Y así casi nunca se verá un alma que sea negligente en vencer un apetito, que no tenga otros muchos, que salen de la misma flaqueza e imperfección que tiene en aquel" (San Juan de la Cruz. Subida del Monte Carmelo, I, 11). Sobre la suma importancia de lo pequeño en el plan de Dios, véase [5, 18](#c5-v18) y nota; Mateo [13, 32](mateo#c13-v32). Cf. Proverbios [9, 4](proverbios#c9-v4) y nota.
+
+[[243]](#rn-243){:#n-243} [??, 2](#c??-v2) Así cayeron David, Salomón, Sansón y tantos otros (9, 9; Proverbios [20, 1](proverbios#c20-v1); [31, 3](proverbios#c31-v3) ss.). Aunque fueseis de hierro, dice San Isidoro, os derretiríais si os hallaseis en medio del fuego. Si os exponéis al peligro de las malas compañías, no estaréis mucho tiempo seguros.
+
+[[244]](#rn-244){:#n-244} [??, 4](#c??-v4) El que cree de ligero: Nótese que la Biblia, que tanto nos lleva a la sencillez de corazón, en manera alguna enseña la ingenuidad que se deja engañar. En Mateo [10, 16](mateo#c10-v16) Jesús nos enseña el contraste entre la confianza que hemos de tener en Dios y nuestra desconfianza en los hombres (6, 7; Proverbios [26, 25](proverbios#c26-v25); Salmo [115, 2](salmos#c115-v2); Denz. 174 ss.). Contra su propia alma: es decir: el que peca, contra sí mismo peca. Véase Salmo [7, 14](salmos#c7-v14); Proverbios [1, 18](proverbios#c1-v18) y notas. El pecado se hiere a sí mismo, dice San Juan Crisóstomo.
+
+[[245]](#rn-245){:#n-245} [??, 5](#c??-v5) Sofoca la malicia: Concuerda con lo enseñado por Jesús: el que tiene ansia por hablar no está —movido por el buen Espíritu. Véase Mateo [5, 37](mateo#c5-v37); Proverbios [10, 19](proverbios#c10-v19) y nota. "Encadenad vuestra lengua, dice San Bernardo, si queréis ser buenos cristianos, porque sin este freno en la lengua, la religión es vana."
+
+[[246]](#rn-246){:#n-246} [??, 7](#c??-v7) ss. Según el griego y hebreo, se refiere a los chismes y díceres de la gente. Véase [20, 1](#c20-v1) ss.; Salmo [33, 14](salmos#c33-v14); Proverbios [17, 9](proverbios#c17-v9); Santiago cap. [3](santiago#c3). Hay aquí involucrado un grandísimo problema de caridad cuando se trata, no ya solo de la indiscreción, sino de la murmuración. Si has pecado no lo propales (v. [8](#c??-v8)): En hebreo: a menos que hayas pecado (en callar), no lo propales (lo que oíste). La versión de la Vulgata encierra también una provechosa instrucción contra la falsa humildad. Nuestras miserias se han de confesar a Dios, a su ministro o a algún consejero sabio, pero no al mundo, que carece de toda caridad y se valdría de nuestra confesión para dañarnos.
+
+[[247]](#rn-247){:#n-247} [??, 10](#c??-v10) "¿Qué significa sepúltala en tu pecho?", pregunta San Crisóstomo, y contesta: "Apágala, entiérrala, no consientas que salga ni que se mueva; pero sobre todo cuida y no toleres que otros hablen mal... Si los delatores aprendieren que los rechazamos más que a los acusados, al fin desistirán de esa su mala costumbre y se convertirán del pecado; después alabarán y pregonarán que hemos sido sus curadores y bienhechores... Huyamos de la murmuración, sabedores de que todo esto es un abismo del diablo y una cueva de intrigas" (Homilía III de las Estatuas).
+
+[[248]](#rn-248){:#n-248} [??, 13](#c??-v13) ss. Corrige: Otros: reprende; Nácar-Colunga: habla. Esto es para aclarar antes de juzgar y sobre todo de condenar. Véase [20, 1](#c20-v1); Levítico [19, 17](levitico#c19-v17); Mateo [18, 15](mateo#c18-v15); Lucas [17, 3](lucas#c17-v3); Gálatas [6, 1](galatas#c6-v1).
+
+[[249]](#rn-249){:#n-249} [??, 18](#c??-v18) Véase sobre esto [1, 11](book#c1-v11); [1, 16](book#c1-v16) s.; Salmo [110, 10](salmos#c110-v10); Proverbios [1, 7](proverbios#c1-v7); [9, 10](proverbios#c9-v10); Eclesiastés [12, 13](eclesiastes#c12-v13) y notas. Nótese la identificación de la sabiduría con el temor de Dios.
+
+[[250]](#rn-250){:#n-250} [??, 22](#c??-v22) s. Dios aborrece la astucia, que contiene doblez de corazón (cf. Sabiduría [1, 5](sabiduria#c1-v5); Proverbios [11, 1](proverbios#c11-v1)-3 y notas). Véase Mateo [6, 16](mateo#c6-v16).
+
+[[251]](#rn-251){:#n-251} [??, 24](#c??-v24) En griego: (el hipócrita) baja la cabeza, se finge medio sordo, pero cuando menos lo advirtieres te sorprenderá (para hacerte mal). Véase [12, 10](#c12-v10) y nota; 26, 12.
+
+[[252]](#rn-252){:#n-252} [??, 26](#c??-v26) s. Véase [13, 31](#c13-v31); Proverbios [17, 24](proverbios#c17-v24) y notas; Isaías [3, 9](isaias#c3-v9). Por el semblante es conocido el hombre: "No digas, dice San Agustín, que vuestra alma es pura si tenéis ojos impúdicos. Ojos impuros anuncian un alma corrompida."
+
+[[253]](#rn-253){:#n-253} [??, 28](#c??-v28) En griego y hebreo este versículo es el 1 del cap. 20 y enseña más brevemente, cómo debemos callar ante la reprimenda infundada, y dar lugar a que pase el mal humor de quien nos ofende y que luego quizá se arrepentirá de ello. La réplica nuestra lo empeoraría todo. "Jesús callaba" (Mateo [26, 63](mateo#c26-v63)) dándonos el sumo ejemplo de perdón de las injurias. Véase [8, 6](#c8-v6); [10, 6](#c10-v6); 28, 1 ss. y notas.
+
+[[254]](#rn-254){:#n-254} [??, 1](#c??-v1) El segundo hemistiquio según el hebreo y griego: El que confiesa (su culpa), se ahorrará el daño. Cf. [19, 13](#c19-v13) y nota.
+
+[[255]](#rn-255){:#n-255} [??, 2](#c??-v2) s. El original expresa un concepto diferente, según el cual, tan vano como ese intento del eunuco impotente, es el de quien pretenda, por la fuerza, imponer una virtud o convertir a otro. "La virtud (justicia en sentido general) está en la voluntad y no en el acto externo" (Vaccari).
+
+[[256]](#rn-256){:#n-256} [??, 4](#c??-v4) Véase [21, 7](#c21-v7). Voluntario, es decir, no por flaqueza o ignorancia.
+
+[[257]](#rn-257){:#n-257} [??, 6](#c??-v6) ss. Véase [19, 5](#c19-v5) y nota; Proverbios [10, 19](proverbios#c10-v19). "Atad vuestra lengua, para que no se entregue a excesos, no profiera palabras impuras y no se cargue de pecados" (San Ambrosio). El saber callar es, generalmente, más difícil que el saber hablar; por eso el hombre callado es sabio ante Dios, si su silencio es fruto del recto pensar, mientras que el hombre locuaz, hoy día representado por muchísimos ejemplares, es una peste para el género humano.
+
+[[258]](#rn-258){:#n-258} [??, 7](#c??-v7) Véase en Juan [7, 6](juan#c7-v6) la sátira de Jesús a sus parientes mundanos.
+
+[[259]](#rn-259){:#n-259} [??, 9](#c??-v9) Según el hebreo y el griego, quiere decir: hay desgracias que son para nuestro bien, y, a la inversa, prosperidades que nos resultan dañosas (v. [11](#c??-v11)).
+
+[[260]](#rn-260){:#n-260} [??, 10](#c??-v10) He aquí el contraste entre lo que damos al mundo y lo que damos a Dios.
+
+[[261]](#rn-261){:#n-261} [??, 12](#c??-v12) Es esta una sentencia expresada en el dicho popular "lo barato sale caro". Scío lo refiere al avaro que compra lo más vil y después, cuando lo ha de usar, halla que no le sirve y tiene que comprar una y otra vez inútilmente. Tiene también importancia por su relación con la caridad. Nos enseña que, si pretendemos pagar a vil precio forzamos al vendedor a darnos cosas de mala calidad, que luego redundan en nuestro propio daño.
+
+[[262]](#rn-262){:#n-262} [??, 13](#c??-v13) El que guarda su lengua, se libra de mil peligros y enemigos. "Estén vuestras palabras sazonadas con la sal de la gracia, de suerte que sepáis cómo habéis de responder a cada uno" (Colosenses [4, 6](colosenses#c4-v6)).
+
+[[263]](#rn-263){:#n-263} [??, 14](#c??-v14) Tienen muchas miras: en hebreo; sus ojos son siete: esto es, esperará de ti mucho más.
+
+[[264]](#rn-264){:#n-264} [??, 15](#c??-v15) En vez de dar poco y echarlo muchas veces en cara tenemos que aprender el arte de añadir florecitas de alegría a las dádivas que distribuimos y abrir la boca, no como un volcán (texto original; pregonero), sino para consolar y confortar, o mejor, debemos hacernos ingeniosos en el arte de esparcir silenciosamente semillas de alegría en la vida de nuestra familia y en la de aquellos con los cuales estamos en contacto.
+
+[[265]](#rn-265){:#n-265} [??, 17](#c??-v17) ss. En el texto original es el necio quien habla para proclamar que nadie le agradece dignamente sus grandes beneficios. El final del v. [18](#c??-v18) expresa cuan burlada será esa pedantería. El v. [19](#c??-v19) no existe en griego ni hebreo.
+
+[6821] Lengua traidora.
+
+[[267]](#rn-267){:#n-267} [??, 20](#c??-v20) Según el griego es peor caer con la lengua que caerse al suelo, pues de aquello vendrá nuestra ruina. Véase Proverbios [12, 13](proverbios#c12-v13); [18, 7](proverbios#c18-v7); Santiago [3, 22](santiago#c3-v22). Véase Proverbios [26, 7](proverbios#c26-v7) y [9](proverbios#c26-v9).
+
+[[268]](#rn-268){:#n-268} [??, 23](#c??-v23) Y padece tormentos, etc. En griego: en su descanso no sufrirá remordimientos. Esto es: gracias a la pobreza se librará del pecado y del remordimiento. Véase Lucas [18, 25](lucas#c18-v25).
+
+[[269]](#rn-269){:#n-269} [??, 25](#c??-v25) Por vergüenza promete más de lo que puede cumplir. Así, sin necesidad ni provecho, se acarrea un nuevo enemigo.
+
+[[270]](#rn-270){:#n-270} [??, 30](#c??-v30) En griego falta el segundo miembro, y el tercero dice: El que es acepto a los grandes, se hace perdonar su injusticia. Apliquemos a Dios esta verdad mundana: ¡hagámonos amigos del Hijo para que el Padre nos perdone nuestras culpas! Véase Lucas [16, 9](lucas#c16-v9).
+
+[[271]](#rn-271){:#n-271} [??, 33](#c??-v33) Jesús lo confirma en Mateo [5, 15](mateo#c5-v15); [10, 27](mateo#c10-v27); Lucas [8, 16](lucas#c8-v16); [11, 33](lucas#c11-v33). Véase [4, 28](#c4-v28) y nota.
+
+[[272]](#rn-272){:#n-272} [??, 2](#c??-v2) s. Te morderá: Así dice el texto griego. El traductor latino tradujo: te recibirá. Esto es, el pecado te atraerá y hará que caigas cada vez más. El Eclesiástico compara el pecado con la serpiente venenosa, cuyas acometidas son ocultas y mortales. Lo compara asimismo con los efectos que producen los dientes del león (v. [3](#c??-v3)) que despedazan sin dejar nada de la víctima. El sentido es: quien transige con el pecado está perdido, pues el diablo no tiene piedad de nadie. También San Pedro compara a Satanás con un león que busca cómo devorarnos, y agrega: "Resistidle firmes en la fe" (1 Pedro [5, 8](1-pedro#c5-v8) s.). Cf. Proverbios [5, 8](proverbios#c5-v8) y nota.
+
+[[273]](#rn-273){:#n-273} [??, 6](#c??-v6) Véase [4, 6](#c4-v6); Éxodo [3, 9](exodo#c3-v9); [22, 23](exodo#c22-v23); Job [34, 28](job#c34-v28); Salmo [33, 7](salmos#c33-v7); Santiago [5, 4](santiago#c5-v4).
+
+[[274]](#rn-274){:#n-274} [??, 9](#c??-v9) El invierno es el tiempo más impropio para reunir piedras y construir casas. Según otros: como el que junta piedras en vez de leña para calentarse. Nácar-Colunga vierte: para su sepultura.
+
+[[275]](#rn-275){:#n-275} [??, 11](#c??-v11) "Ancha es la puerta y espacioso el camino que conduce a la perdición" (Mateo [7, 13](mateo#c7-v13)). Véase Génesis [37, 35](genesis#c37-v35); Proverbios [7, 27](proverbios#c7-v27); [14, 12](proverbios#c14-v12); [16, 25](proverbios#c16-v25).
+
+[[276]](#rn-276){:#n-276} [??, 12](#c??-v12) La sabiduría se muestra en el perfecto conocimiento de la voluntad de Dios y en el cumplimiento de lo que le agrada ([1, 34](book#c1-v34); [2, 19](book#c2-v19); 4, 15 y notas). Es la que lleva al amor, como lo explica Jesús en Juan [14, 21](juan#c14-v21): "Quien ha recibido mis mandamientos y los observa, ese es el que me ama." Véase [27, 10](#c27-v10) y nota, y la admirable luz que Jesús da en Juan [7, 17](juan#c7-v17).
+
+[[277]](#rn-277){:#n-277} [??, 15](#c??-v15) En griego al revés: Hay una prudencia que produce mucha amargura. Es la prudencia humana que la Escritura condena implacablemente (Santiago [3, 15](santiago#c3-v15); Romanos [8, 5](romanos#c8-v5)-7; 1 Corintios [2, 14](1-corintios#c2-v14), etc.) aunque el mundo la elogia como gran virtud.
+
+[[278]](#rn-278){:#n-278} [??, 16](#c??-v16) Fuente perenne de vida es la ciencia de Dios, es decir, su conocimiento (cf. Juan [17, 3](juan#c17-v3)). La ciencia que no conoce a Dios, hincha, como dice el Apóstol (1 Corintios [8, 1](1-corintios#c8-v1)), por donde vemos que para llegar a la fuente de vida, debemos ser humildes, hacernos vacíos para poder recibir.
+
+[[279]](#rn-279){:#n-279} [??, 18](#c??-v18) Es la paradoja que señalamos en la nota a Proverbios [9, 7](proverbios#c9-v7). Véase [6, 21](#c6-v21) y nota.
+
+[[280]](#rn-280){:#n-280} [??, 22](#c??-v22) (El v. [24](#c??-v24) es continuación de este.) ¡He aquí planteado el problema básico de toda alma frente a Dios! Si pensamos que Él es un tirano, forzosamente miraremos como odiosas y pesadas esas instrucciones con las cuales su amor de Padre quiere darnos la verdadera vida (Juan [10, 10](juan#c10-v10); [20, 31](juan#c20-v31)). De ahí que la primera enseñanza que nos da la Sabiduría consiste en creer que Dios es bueno (Sabiduría [1, 1](sabiduria#c1-v1)). La Didascalia de los doce Apóstoles (26, 23, 4) dice que los hombres "no quisieron obedecer a nuestro Señor y Maestro, porque creyeron que su palabra era dura como el hierro" (cf. Juan [6, 60](juan#c6-v60); Vulgata 6, 61). Entretanto, Él nos dice que es su Verdad la que nos hace libres (Juan [8, 31](juan#c8-v31) s.) y que su yugo es una carga liviana (Mateo [11, 30](mateo#c11-v30)). Véase [4, 18](#c4-v18) ss. y nota.
+
+[[281]](#rn-281){:#n-281} [??, 23](#c??-v23) Sobre risa y bromas, véase Proverbios [22, 10](proverbios#c22-v10); Eclesiastés [7, 4](eclesiastes#c7-v4) ss. y notas.
+
+[[282]](#rn-282){:#n-282} [??, 26](#c??-v26) s. Nótese cómo Dios nos enseña aun las normas de buena educación ([31, 12](book#c31-v12)).
+
+[[283]](#rn-283){:#n-283} [??, 28](#c??-v28) Oigamos a este respecto las palabras de San Agustín: "Puesto que elegís lo que queréis comer, elegid también lo que debéis decir. Hablad con vuestras obras más bien que con vuestra lengua."
+
+[[284]](#rn-284){:#n-284} [??, 29](#c??-v29) Véase [8, 22](#c8-v22); Proverbios [10, 14](proverbios#c10-v14); [14, 33](proverbios#c14-v33); [16, 23](proverbios#c16-v23). Admirable fórmula para distinguir entre la indiscreción ([20, 23](book#c20-v23)) y la sinceridad y conservar la franqueza sin decir demasiado. El Espíritu Santo nos la da aquí, diciendo que el corazón de los necios está en su boca, y la boca de los sabios está en su corazón. Es decir que el uno está todo vertido hacia afuera, el otro, en cambio, atiende a lo interior recordando que "sobre toda cosa guardada hemos de guardar el corazón" (Proverbios [4, 23](proverbios#c4-v23)). El que así obra no será indiscreto, pues "la boca habla, dice Jesús, de la abundancia del corazón" (Mateo [12, 34](mateo#c12-v34)). Entonces nuestra franqueza será siempre plena delante de Dios y no tendrá más límites que la justa desconfianza que Él nos enseña a tener en todo ser humano (empezando por nosotros mismos), teniendo con ellos "la prudencia de la serpiente" mientras con Él podemos conservar "la sencillez de la paloma" (Mateo [10, 16](mateo#c10-v16)), para "no dar el pan a los perros ni las perlas a los cerdos", según la fuerte expresión del divino Maestro (Mateo [7, 6](mateo#c7-v6)).
+
+[[285]](#rn-285){:#n-285} [??, 30](#c??-v30) Diablo: Satán. En hebreo significa originariamente acusador, calumniador, lo mismo que el vocablo griego diablo.
+
+[[286]](#rn-286){:#n-286} [??, 31](#c??-v31) Y será... hasta el final del versículo falta en el texto original.
+
+[[287]](#rn-287){:#n-287} [??, 1](#c??-v1) Apedreado: en griego y hebreo: comparado. Igual confusión entre ambos verbos hay en el v. [2](#c??-v2).
+
+[[288]](#rn-288){:#n-288} [??, 6](#c??-v6) Un discurso fuera de tiempo es música en un duelo: "Por eso dice San Jerónimo, dejando las artes de la retórica y las pueriles ambiciones de aplausos, me acojo a la Sagrada Escritura, donde está la verdadera medicina de nuestras llagas y los seguros remedios de nuestros dolores; donde la madre recibe devuelto a su único hijo resucitado del féretro (Lucas [7, 12](lucas#c7-v12)-15); donde a la muchedumbre fue dicho: *La doncella no está muerta sino solo dormida*, y Lázaro, de cuatro días difunto, a la voz del Señor, salió del sepulcro" (A Juliano). El azote y la instrucción son sabiduría. Vemos que el castigo corporal suele ser necesario en la educación de los hijos. Cf. [30, 1](#c30-v1); Proverbios [22, 15](proverbios#c22-v15); [23, 13](proverbios#c23-v13); [29, 15](proverbios#c29-v15).
+
+[[289]](#rn-289){:#n-289} [??, 9](#c??-v9) ¿Quién es este? Es decir, mostrará que no se ha enterado de nada.
+
+[[290]](#rn-290){:#n-290} [??, 11](#c??-v11) Entre estos consejos llenos de sabia experiencia, y aun de sabrosa ironía, Dios nos da aquí un pensamiento de gran consuelo ante la muerte de los que amamos: Sin perjuicio de rogar por ellos, hemos de creer que reposan, y no ponernos a cavilar sobre los juicios de la divina Misericordia. "Las lágrimas se evaporan; las flores se marchitan; la oración va a Dios" (San Agustín). Cf. la oración litúrgica: Réquiem aeternam...
+
+[[291]](#rn-291){:#n-291} [??, 18](#c??-v18) Imprudente, fatuo, insensato, loco, necio, tonto, etc. son sinónimos de impío, malo, pecador.
+
+[[292]](#rn-292){:#n-292} [??, 19](#c??-v19) ss. Compara al sabio o justo con un edificio que resiste al viento, como dice el Señor: "Cualquiera que escucha mis enseñanzas y las practica será semejante al hombre cuerdo que fundó su casa sobre piedra" (Mateo [7, 24](mateo#c7-v24)).
+
+[[293]](#rn-293){:#n-293} [??, 21](#c??-v21) Bover-Cantera vierte: Estacas colocadas en lugar alto y a contraviento no pueden sostenerse, y anota: "Debe de referirse este versículo a las empalizadas que usaban para la protección de las viñas, que colocadas en alto ofrecerían escasa resistencia."
+
+[[294]](#rn-294){:#n-294} [??, 23](#c??-v23) Falta en el texto griego y dificulta el sentido del pasaje. En cambio allí se muestra cómo el corazón, débil en sí, será afirmado por el apoyo consciente de las enseñanzas de la sabiduría. Tal es el inmenso valor de la palabra de Dios en el orden de la conducta (cf. Vaccari). Véase 2 Timoteo [3, 16](2-timoteo#c3-v16) s.
+
+[[295]](#rn-295){:#n-295} [??, 29](#c??-v29) En su herencia: es decir, en los días de su prosperidad. Véase cómo se aplica Jesús este concepto en Lucas [22, 28](lucas#c22-v28) s.
+
+[[296]](#rn-296){:#n-296} [??, 30](#c??-v30) ¡Cuántos homicidios comienzan por pequeñas disputas de juego!
+
+[[297]](#rn-297){:#n-297} [??, 31](#c??-v31) Saludar: griego: defender. Sabré sufrirlos: es agregado de la Vulgata.
+
+[[298]](#rn-298){:#n-298} [??, 33](#c??-v33) Comienza aquí una hermosa oración que abarca hasta el cap. 23, 6 y enseña cómo necesitamos el favor de Dios que nos preserve del pecado. Véase Salmo [140, 3](salmos#c140-v3); Santiago [3, 2](santiago#c3-v2).
+
+[[299]](#rn-299){:#n-299} [??, 1](#c??-v1) A la indiscreción de mis labios. Versión perifrástica. El texto dice: al consejo de ellos. Se podría pensar en los necios y malvados de que trata el capítulo anterior, pero mejor será enlazar este versículo con el último del capítulo antecedente y referirlo a la actividad de los labios.
+
+[[300]](#rn-300){:#n-300} [??, 4](#c??-v4) Sus pensamientos: Está tratando de los pensamientos del propio corazón, que son nuestros peores enemigos. Véase Salmo [80, 13](salmos#c80-v13); Romanos [1, 24](romanos#c1-v24) y notas.
+
+[[301]](#rn-301){:#n-301} [??, 9](#c??-v9) Es hombre perfecto el que no peca con la lengua (Santiago [3, 2](santiago#c3-v2)). "Sea pues vuestro modo de hablar: sí, sí; no, no; lo que pasa de esto proviene del Maligno" (Mateo [5, 37](mateo#c5-v37)).
+
+[[302]](#rn-302){:#n-302} [??, 10](#c??-v10) Vemos, pues, cómo debemos combatir no solo el vano juramento, sino también la mala costumbre, harto difundida, de mezclar el Nombre de Dios en las expresiones vulgares. Sabido es que los judíos tenían tanto respeto al nombre de Dios, que no se atrevían a pronunciarlo, sino que lo sustituían por otros nombres. Véase Éxodo [3, 14](exodo#c3-v14) y nota.
+
+[[303]](#rn-303){:#n-303} [??, 13](#c??-v13) "Jurar en falso es muy dañoso, jurar con verdad es peligroso; y no jurar es lo seguro" (San Agustín). Igual doctrina se nos enseña sobre los votos en Eclesiastés [5, 3](eclesiastes#c5-v3) s. Véase la gran lección de San Pedro en Mateo [26, 35](mateo#c26-v35).
+
+[[304]](#rn-304){:#n-304} [??, 15](#c??-v15) Se refiere a la blasfemia, cuyo nombre los judíos casi no osaban pronunciar, por lo cual decían "bendecir" en vez de maldecir y blasfemar (cf. Job [2, 9](job#c2-v9); 1 Reyes [21, 13](1-reyes#c21-v13)). El castigo de la blasfemia era la pena de muerte (Levítico [24, 14](levitico#c24-v14); Mateo [26, 65](mateo#c26-v65)).
+
+[[305]](#rn-305){:#n-305} [??, 18](#c??-v18) s. Alude a los que se avergüenzan de sus padres en presencia de los grandes. Aunque uno se vea elevado a una gran dignidad debe abrigar sentimientos de amor y respeto hacia sus padres por más pobres que ellos sean. El que los desprecia, se desprecia a sí mismo, y el que los respeta, será respetado. Platón, el célebre filósofo pagano, enseña que los hijos deben respetar a sus padres como dioses de la tierra (Dial. II de Legib.); y tiene razón, porque después de Dios el hombre no tiene bienhechores más grandes que los padres, que son para él los representantes del Padre celestial. Cf. Éxodo [20, 12](exodo#c20-v12); Proverbios [6, 20](proverbios#c6-v20) ss.; [15, 20](proverbios#c15-v20); [23, 22](proverbios#c23-v22); Efesios [6, 2](efesios#c6-v2) s.
+
+[[306]](#rn-306){:#n-306} [??, 21](#c??-v21) Dos especies, etc.: sobre esta forma de expresión, véase [25, 1](#c25-v1); Proverbios [6, 16](proverbios#c6-v16); [30, 15](proverbios#c30-v15), etc.
+
+[[307]](#rn-307){:#n-307} [??, 22](#c??-v22) ss. Según Vaccari el hebreo alude a "tres especies de pecados contra el pudor, de gravedad creciente; solo, con mujer libre o con mujer casada". Véase Proverbios [6, 27](proverbios#c6-v27)-35.
+
+[[308]](#rn-308){:#n-308} [??, 28](#c??-v28) s. Admirable descripción de la omnisciente y omnímoda providencia de Dios. "Señor, dice San Agustín en los soliloquios, Tú consideras mis pasos y mis caminos; noche y día velas para custodiarme y todo lo observas. Tú ves todos mis pensamientos y todas mis acciones, como si, olvidando el cielo y la tierra, solo te ocupases de mí." Todas las cosas están presentes ante Dios y fueron conocidas de Él ya antes de ser creadas (v. [29](#c??-v29)); porque para Dios no hay pasado ni futuro; para Él ni pasan los tiempos pasados ni llegan los futuros. Cf. Salmo [93, 11](salmos#c93-v11) y nota.
+
+[[309]](#rn-309){:#n-309} [??, 30](#c??-v30) s. Este tal: es decir, el adúltero, le apedrearán, según prescribe la Ley (Levítico [20, 10](levitico#c20-v10); Deuteronomio [22, 22](deuteronomio#c22-v22)). El v. [31](#c??-v31) falta en griego.
+
+[[310]](#rn-310){:#n-310} [??, 35](#c??-v35) Así murió el fruto del pecado de David (2 Samuel [12, 14](2-samuel#c12-v14)). Es experiencia histórica que la raza adulterina tiene poca o ninguna posteridad.
+
+[[311]](#rn-311){:#n-311} [??, 38](#c??-v38) El que se gloría, gloríese en el Señor, dice San Pablo (2 Corintios [10, 17](2-corintios#c10-v17)). La honra más grande consiste en servir al Rey de los reyes, que es la misma grandeza, la divina y suprema majestad. Los que sirven a Dios, no necesitan de monumentos que conserven su memoria, antes obtendrán una honra eterna y una memoria indestructible e infinita. Notemos también que ya desde el Antiguo Testamento se acentúa la suavidad paternal del yugo de Dios (cf. Mateo [11, 30](mateo#c11-v30)). Servir a Dios es reinar, dice la Iglesia en la espléndida Misa de San Ireneo (28 de junio).
+
+[[312]](#rn-312){:#n-312} [??, 1](#c??-v1) Hasta aquí es el Eclesiástico el que alaba a la Sabiduría. Ahora nos invita a oír cómo Ella misma en un lenguaje de sublimidad sobrehumana, relata su origen divino y los dones con que Dios la ha dotado. Véase Proverbios cap. [8](proverbios#c8); Sabiduría cap. [7](sabiduria#c7) y 8.
+
+[[313]](#rn-313){:#n-313} [??, 2](#c??-v2) Los escuadrones de Dios: son la milicia celestial, los ángeles. En griego: Ella (la Sabiduría) se glorificará delante de la Majestad de (Dios).
+
+[[314]](#rn-314){:#n-314} [??, 3](#c??-v3) s. Faltan en griego y hebreo. Son como una aclaración de lo ya dicho en los vv. [1](#c??-v1) y [2](#c??-v2) sobre el pueblo. Los santos y los escogidos: el pueblo de Israel (v. [11](#c??-v11) y nota), y, en sentido profético la Iglesia, esposa del Cordero (Apocalipsis [19, 6](apocalipsis#c19-v6)-9). Véase Salmo [21, 28](salmos#c21-v28) ss.; 68, 36 s. y nota.
+
+[[315]](#rn-315){:#n-315} [??, 5](#c??-v5) Empieza aquí a hablar la Sabiduría misma, como Verbo eterno del Padre. Véase el prólogo del Evangelio según San Juan y Proverbios [30, 4](proverbios#c30-v4) y nota; Colosenses [1, 15](colosenses#c1-v15), etc. La boca del Altísimo: su espíritu, su inteligencia, su palabra. Oigamos cómo un escritor pagano explica este misterio: "Del mismo modo, dice Séneca, que los rayos del sol, al bajar a la tierra permanecen en el sol que los envía, el grande espíritu viene para hacernos conocer las cosas divinas, conversa con nosotros, pero permanece unido a su origen" (Epístola 41). Mejor que el filósofo pagano lo explican San Juan y San Pablo. Todo el Evangelio de San Juan y su primera Carta no son otra cosa que un comentario a este misterio. "Os anunciamos, dice el Discípulo dilecto, la vida eterna que estaba en el Padre" (1 Juan [1, 2](1-juan#c1-v2)). Cf. Sabiduría [8, 1](sabiduria#c8-v1); Colosenses [1, 17](colosenses#c1-v17); Génesis [1, 1](genesis#c1-v1) y notas).
+
+[[316]](#rn-316){:#n-316} [??, 6](#c??-v6) La luz indeficiente: falta en griego y hebreo, pero expresa un concepto muy exacto: El Verbo era la Luz (Juan [1, 9](juan#c1-v9)). Jesús lo confirma (Juan [8, 12](juan#c8-v12); [12, 46](juan#c12-v46)). Y la vida, que en Él estaba, se nos comunica a los hombres en forma de luz (Juan [1, 4](juan#c1-v4)). Esta luz, que vivifica, está en las palabras que Él habló (Juan [6, 63](juan#c6-v63) y [68](juan#c6-v68); Vulgata [6, 64](book#c6-v64) y [69](book#c6-v69); 17, 17; 2 Timoteo [1, 10](2-timoteo#c1-v10)) y que nos dejó en su Evangelio para que ellas nos hiciesen creer en Él (Juan [20, 31](juan#c20-v31); Lucas [1, 4](lucas#c1-v4); Romanos [10, 17](romanos#c10-v17)) y creyendo seamos hechos hijos de Dios como Él (Juan [1, 12](juan#c1-v12) s.).
+
+[[317]](#rn-317){:#n-317} [??, 11](#c??-v11) Sujeté... pequeños: agregado de la Vulgata. La heredad del Señor: el pueblo de Israel, Véase v. [13](#c??-v13)-16.
+
+[[318]](#rn-318){:#n-318} [??, 12](#c??-v12) Las palabras: Reposó en mi tabernáculo que se leen en algunas fiestas de la Virgen, no son una profecía de la gestación de Jesús en el seno de la Virgen. Aquí se trata, además, de otro problema. El texto griego no dice: "reposó en mi tabernáculo", sino "fijó mi tabernáculo", esto es, lo fijó en Israel, como lo expresan claramente los versículos que siguen: "Y me dijo: Habita en Jacob, y sea Israel tu herencia" (v. [13](#c??-v13)); "y así fijé mi estancia en Sión y fue el lugar de mi reposo la Ciudad Santa" (v. [15](#c??-v15)). Esta y otras muchas diferencias textuales, tan frecuentes en este Libro, deben enseñarnos a ser muy cuidadosos antes de sacar consecuencias por pura complacencia sentimental. Véase la nota 24.
+
+[[319]](#rn-319){:#n-319} [??, 14](#c??-v14) Recibí yo el ser: La divina Sabiduría se hizo hombre en el tiempo, pero ya existía antes, desde la eternidad (Proverbios [8, 22](proverbios#c8-v22) y nota). Y en el tabernáculo, etc.: He aquí el Sacerdocio eterno de Cristo (Hebreos [5, 6](hebreos#c5-v6); Salmo [109, 4](salmos#c109-v4)). Es decir, que también el culto era obra de la Sabiduría, la cual oficiaba como Sacerdotisa (Vaccari) en los sacrificios y ceremonias, ya desde el Tabernáculo de Moisés (Éxodo caps. [25](exodo#c25)-28) y luego en el Templo (I Reyes 6). Cuando se encarnó, siguió rogando al Padre por nosotros y por nuestras obras (Juan [17, 9](juan#c17-v9), 20 y 24), y también por sus verdugos (Isaías [53, 12](isaias#c53-v12); Lucas [23, 34](lucas#c23-v34)). Y todavía hoy continúa sin cesar "intercediendo por nosotros" a la diestra del Padre (Romanos [8, 34](romanos#c8-v34); Hebreos [7, 25](hebreos#c7-v25)), hasta su retorno triunfante en que "transformará nuestro vil cuerpo y le hará semejante al suyo glorioso" (Filipenses [3, 20](filipenses#c3-v20) s.).
+
+[[320]](#rn-320){:#n-320} [??, 15](#c??-v15) Véase [36, 15](#c36-v15). "El griego tiene una variante delicada: En la ciudad amada: Jerusalén, la ciudad querida entre todas por Yahvé. Véase Salmo [86, 2](salmos#c86-v2); 131, 13" (Fillion). Sobre el Monte Sión, véase Salmo [64, 2](salmos#c64-v2).
+
+[[321]](#rn-321){:#n-321} [??, 16](#c??-v16) El pueblo glorioso, la porción de mi Dios, la herencia, la multitud de los santos: sinónimos para señalar al pueblo escogido (Salmo [105, 5](salmos#c105-v5) y nota), donde el Verbo ya obraba místicamente desde antes de encarnarse. Y mi habitación fue, etc., es propio de la Vulgata.
+
+[[322]](#rn-322){:#n-322} [??, 17](#c??-v17) Sión: griego: Hermón, la cumbre del Antilíbano.
+
+[[323]](#rn-323){:#n-323} [??, 23](#c??-v23) Véase la imagen de la vid en Juan [15, 1](juan#c15-v1) s.
+
+[[324]](#rn-324){:#n-324} [??, 24](#c??-v24) Los vv. [24](#c??-v24) y [25](#c??-v25) faltan totalmente en el hebreo. La aplicación que la Liturgia hace a la Santísima Virgen de este y otros textos relativos a la Sabiduría increada, es puramente acomodaticia, como puede verse también en Proverbios [8, 27](proverbios#c8-v27) y nota. El sentido espiritual de esas aplicaciones nos recuerda que María es quien aprovechó más plenamente las enseñanzas de esa Sabiduría divina que había de encarnarse en Ella (Lucas [2, 19](lucas#c2-v19) y [51](lucas#c2-v51); 11, 28). "La Virgo Sapientísima", lejos de atribuirse a sí misma el ser la Sabiduría, nos dice al contrario que es la esclava del Señor (Lucas [1, 38](lucas#c1-v38)); que Él es su Salvador y puso los ojos en la nada de su sierva (ibíd. 1, 48) y que, si todas las generaciones la llamarán dichosa, es porque en Ella hizo grandes cosas el único que posee en propiedad el Poder, la Santidad y la Misericordia (ibíd. 1, 49 ss.) y que elige a los humildes para exaltarlos y a los hambrientos para saciarlos.
+
+[[325]](#rn-325){:#n-325} [??, 25](#c??-v25) Falta en el texto original. La gracia del camino, es decir, la gracia de conocer la verdad y de atinar con el camino que lleva a ella. Virtud; fortaleza.
+
+[[326]](#rn-326){:#n-326} [??, 29](#c??-v29) s. El contraste de este pasaje con Juan [4, 13](juan#c4-v13) s., contiene una enseñanza magnífica: La sabiduría, al mismo tiempo que quita la sed de vanagloria y el hambre de las bellotas que ofrece el mundo, nos despierta un ansia insaciable por penetrar cada vez más en los pensamientos de Dios que Él nos descubre en la Escritura (fe), y una ambición sin límites por alcanzar su amistad (caridad) y sus promesas (esperanza). El Divino Padre se complace al ver que sus hijos aprecian así sus dones, y entonces los aumenta cada vez más. Véase Salmo [80, 10](salmos#c80-v10) y nota; Daniel [9, 23](daniel#c9-v23); [10, 11](daniel#c10-v11) y 19, y el tremendo anuncio de Amós [8, 11](amos#c8-v11) s.
+
+[[327]](#rn-327){:#n-327} [??, 31](#c??-v31) Los que me esclarecen; o sea, "los que me dan a conocer a los demás, especialmente a los pequeñuelos, y a los hambrientos que piden el pan de la divina palabra. Véase San Bernardo, Sermón 39, sobre el Cantar de los Cantares." (Páramo). Coincide con Daniel [12, 3](daniel#c12-v3).
+
+[[328]](#rn-328){:#n-328} [??, 32](#c??-v32) Aquí retoma la palabra el Eclesiástico para exponer cómo la Sabiduría se manifiesta en la Ley de Moisés, y para esclarecer algunos puntos. El libro de la vida, el Testamento del Altísimo, son expresiones que señalan las Sagradas Escrituras, en particular la Ley de Moisés y los Profetas.
+
+[[329]](#rn-329){:#n-329} [??, 34](#c??-v34) "Este versículo y parte del anterior faltan desgraciadamente en el griego" (Fillion). El Rey fortísimo que saldrá de la estirpe de David, es Cristo (2 Samuel [7, 16](2-samuel#c7-v16)). Puso: falta el sujeto: Dios.
+
+[[330]](#rn-330){:#n-330} [??, 35](#c??-v35) ss. Rebosa: el Libro de la Ley (v. [32](#c??-v32)). Fisón y Sehón o Gihón (v. [37](#c??-v37)) son ríos del Paraíso (Génesis [2, 11](genesis#c2-v11) ss.). El Tigris y el Éufrates (v. [36](#c??-v36)) se mencionan aquí no solo por su abundante agua sino más bien por su relación con el Paraíso (Génesis [2, 14](genesis#c2-v14)). Es muy de notar el elogio que Dios hace aquí de las leyes de Moisés como llenas de sabiduría aun en sus disposiciones de orden temporal. No puede sorprendernos que así sea, tratándose de la única legislación civil, penal, social y política dictada por el mismo Dios. Lo que si sorprende es la poca atención que a ella se ha prestado en las instituciones jurídicas posteriores, tanto del Derecho Romano como en el moderno. Véase Éxodo 21 ss.; Levítico 24 s.; Números 35 s.; Deuteronomio 11 ss.; Nehemías [9, 38](nehemias#c9-v38); Salmo [80, 4](salmos#c80-v4) y las notas respectivas.
+
+[[331]](#rn-331){:#n-331} [??, 38](#c??-v38) En griego y hebreo: El primero (que la ha estudiado) no acaba de conocerla perfectamente, y el último tampoco la agotará. Véase [18, 5](#c18-v5) s.; Salmo [138, 6](salmos#c138-v6) y notas. ¡Qué inmenso consuelo el saber que tenemos en las Escrituras un mar sin orillas (v. [39](#c??-v39)), cuya exploración jamás se agota y que por tanto no puede nunca hastiarnos, pues nunca llegaremos a encontrarle el límite, como a los demás libros! ¡Qué estímulo para despertar en los estudiosos el amor a los estudios bíblicos que los Sumos Pontífices recomiendan cada día más a sacerdotes y laicos!
+
+[[332]](#rn-332){:#n-332} [??, 39](#c??-v39) Esto nos muestra que la doctrina divina está llena de secretos de santidad y no es simplemente la de un juez que premia o castiga.
+
+[[333]](#rn-333){:#n-333} [??, 41](#c??-v41) ss. Según la Vulgata habla la Sabiduría (véase v. [32](#c??-v32)). Vaccari, según el hebreo (y también el griego), hace notar que quien habla en este grandioso pasaje, podría ser el mismo autor del Eclesiástico, el cual dice que empezó queriendo sacar un canal del océano de la Ley y los Profetas, para regar tan solo su jardín, es decir, su propia alma; pero que luego le llegó por ese arroyo tal abundancia de sublime doctrina, que su río desbordó hasta hacerse mar (véase Ezequiel [47, 5](ezequiel#c47-v5)), esto es, lo llevó a querer comunicar a todos (v. [47](#c??-v47)) en este Libro, los tesoros que él había recibido. Tal es el fruto apostólico que da siempre el estudio de las Escrituras. La predicación, dice Santo Tomás, consiste en trasmitir a los otros lo que hemos aprendido de Dios; "Contemplata aliis tradere". Véase [33, 16](#c33-v16)-18.
+
+[[334]](#rn-334){:#n-334} [??, 44](#c??-v44) Este versículo y el 47 forman respectivamente el Ofertorio y la Comunión en la Misa de San Ireneo, Obispo y Mártir, "llamado el Padre de la Teología católica y áureo anillo que une el Evangelio a la doctrina de los Padres".
+
+[[335]](#rn-335){:#n-335} [??, 45](#c??-v45) "Parece una profecía del descenso de Cristo a los infiernos" (Scío). Los que duermen: los muertos.
+
+[[336]](#rn-336){:#n-336} [??, 46](#c??-v46) Hasta el siglo santo: según el hebreo y el griego; a los siglos o generaciones venideras. Véase [33, 18](#c33-v18); [51, 35](#c51-v35).
+
+[[337]](#rn-337){:#n-337} [??, 47](#c??-v47) Para mí solo: Si es Cristo quien habla aquí como Sabiduría personificada, cuadra muy bien con su misión, porque Él no buscó su propia gloria sino que se sacrificó por la salvación de todos.
+
+[[338]](#rn-338){:#n-338} [??, 2](#c??-v2) Se explica la complacencia de Dios porque la armonía entre los hombres, sean amigos, hermanos o cónyuges, requiere una tolerancia recíproca, que no puede existir sin la virtud de la caridad, la cual es "la vida de la fe, la fuerza de la esperanza y la medula de todas las virtudes" (Ricardo de San Víctor). Véase [13, 19](#c13-v19). Sobre la bendición a la familia cristiana véase Salmo 127.
+
+[[339]](#rn-339){:#n-339} [??, 4](#c??-v4) El pobre soberbio es más culpable que el rico (véase [10, 34](#c10-v34)), pues ha sido librado de los tremendos peligros de este (Marcos [10, 23](marcos#c10-v23) ss.) y ha recibido la bienaventuranza de la pobreza (Lucas [6, 20](lucas#c6-v20) s.), y no obstante la saludable humillación de la prueba, la ha rechazado (véase [12, 1](#c12-v1) ss. y nuestro estudio sobre el Libro de Job y el dolor). El viejo fatuo. En griego: un viejo adúltero.
+
+[[340]](#rn-340){:#n-340} [??, 5](#c??-v5) Lo que no juntaste: se refiere a la sabiduría (Proverbios [22, 6](proverbios#c22-v6)) y no a la acumulación de riquezas (Mateo [6, 25](mateo#c6-v25) ss.).
+
+[[341]](#rn-341){:#n-341} [??, 9](#c??-v9) Nueve cosas, o sea nueve clases de personas estimo felices. Aquel es el más feliz que es fiel a Dios (v. [13](#c??-v13) ss.).
+
+[[342]](#rn-342){:#n-342} [??, 11](#c??-v11) Una mujer juiciosa. La Biblia fundamenta a la mujer en el seno de la familia, y no en la vida pública. El papel que ella ejerce en la intimidad, mejor dicho, en el santuario de la familia, como esposa y madre, es tan trascendental que nadie puede sustituirla, ni el marido, ni los hijos, ni el Gobierno, ni la Iglesia. Ella es la raíz de la cual brotan las futuras generaciones, que serán buenas si la raíz es buena, y malas si la raíz es mala (cf. Mateo [7, 18](mateo#c7-v18)). La actividad pública de la mujer no consiste en dejar su propio pequeño reino y disputar al hombre el trabajo público, sino en formar a los hijos, y si se quiere, también al marido, que son los exponentes del espíritu que la madre y esposa siembra en el hogar. El término "juiciosa" que el Sabio aquí usa, es un poco vago, pero se perfila y concreta si lo comparamos con otros términos empleados en la Biblia. "Esta mujer juiciosa", es la misma mujer buena, excelente, corona (Proverbios [12, 4](proverbios#c12-v4)) y tesoro (Proverbios [18, 22](proverbios#c18-v22)) del esposo, más valioso que las perlas (Proverbios [31, 10](proverbios#c31-v10)), capaz de crear con su virtud y prudencia el suave ambiente de paz y de alegría que tonifique el alma del esposo y dé a sus días felices duración doblada" (Asensio, Ester Bibl., 1945, p. 242 s.). Sobre el resto del versículo véase [26, 1](#c26-v1) ss.; [14, 1](#c14-v1); 19, 16; Eclesiastés [10, 12](eclesiastes#c10-v12); Tito [2, 8](tito#c2-v8); Santiago [3, 2](santiago#c3-v2); 1 Pedro [3, 10](1-pedro#c3-v10). El hebreo añade: El que no ara con buey y asno juntos: Esto era prohibido por la Ley (Deuteronomio [22, 10](deuteronomio#c22-v10)) y representa la mezcla de buenos y malos (Levítico [19, 19](levitico#c19-v19); 2 Corintios [6, 14](2-corintios#c6-v14)).
+
+[[343]](#rn-343){:#n-343} [??, 12](#c??-v12) A oídos que escuchan: Es la incomparable dicha del apostolado. Véase Daniel [12, 3](daniel#c12-v3).
+
+[[344]](#rn-344){:#n-344} [??, 13](#c??-v13) ss. He aquí el tema fundamental de los Libros sapienciales: el temor de Dios que es "el principio de su amor" (v. [16](#c??-v16)). Es lo que dice San Pablo en Gálatas [5, 6](galatas#c5-v6): La fe obra por la caridad. Cf. Salmo [33, 12](salmos#c33-v12) ss.; Proverbios [1, 7](proverbios#c1-v7) y especialmente Eclesiastés [12, 13](eclesiastes#c12-v13) y nota.
+
+[[345]](#rn-345){:#n-345} [??, 17](#c??-v17) La suma malicia: Cf. las mujeres de Salomón (1 Reyes [11, 4](1-reyes#c11-v4) ss.), Dalila (Jueces [16, 1](jueces#c16-v1) ss.), Jezabel (III Reyes cap. 21), Atalía (2 Reyes [11, 1](2-reyes#c11-v1)), Herodías (Mateo [14, 3](mateo#c14-v3) ss.).
+
+[[346]](#rn-346){:#n-346} [??, 22](#c??-v22) Porque la víbora guarda el veneno en la cabeza.
+
+[[347]](#rn-347){:#n-347} [??, 23](#c??-v23) ss. Véase como contraste Proverbios [31, 10](proverbios#c31-v10) y notas.
+
+[[348]](#rn-348){:#n-348} [??, 26](#c??-v26) "El que tiene por mujer a una perversa, sepa que tiene la paga debida a sus propios pecados" (San Juan Crisóstomo).
+
+[[349]](#rn-349){:#n-349} [??, 28](#c??-v28) s. Ni codicies: En griego y hebreo: no la desees, pues es esclavitud, ignominia y vergüenza que la mujer sustente al marido.
+
+[[350]](#rn-350){:#n-350} [??, 33](#c??-v33) Véase Génesis [3, 6](genesis#c3-v6). Este pecado es el origen y la razón profunda y religiosa de la posición de la mujer, que hoy se quiere olvidar. Dios le dijo expresamente, en castigo: "Estarás bajo la potestad de tu marido, y él te dominará" (Génesis [3, 16](genesis#c3-v16)). "No permito a la mujer que enseñe, ni tome autoridad sobre el marido... Adán no fue engañado, sino la mujer engañada incurrió en la prevaricación" (1 Timoteo [2, 12](1-timoteo#c2-v12) ss.). Cf. Efesios [5, 23](efesios#c5-v23).
+
+[[351]](#rn-351){:#n-351} [??, 35](#c??-v35) s. En griego son un solo versículo: Sepárala: por el divorcio, conforme a la Ley. Cf. [7, 21](#c7-v21) y nota.
+
+[[352]](#rn-352){:#n-352} [??, 1](#c??-v1) ss. Véase el retrato de la mujer buena en el cap. 31 de los Proverbios. "La mujer, dice San Basilio, debe conducirse tan perfectamente en sus modales, en su porte y en toda su persona, que los que la encuentren, viendo en ella una viva imagen de Dios, la saluden por respeto, admirando sus virtudes y venerando su presencia."
+
+[[353]](#rn-353){:#n-353} [??, 3](#c??-v3) Sobre esta verdad tan importante para los jóvenes véase Proverbios [19, 14](proverbios#c19-v14) y nota, y como ejemplo el Libro de Tobías que debería ser el mejor amigo de los futuros esposos.
+
+[[354]](#rn-354){:#n-354} [??, 6](#c??-v6) Delación de una ciudad: en hebreo: la murmuración, esto es, cuando el venticello del descrédito cunde por todas partes contra un inocente.
+
+[[355]](#rn-355){:#n-355} [??, 8](#c??-v8) Sobre los celos véase [9, 1](#c9-v1) y nota.
+
+[[356]](#rn-356){:#n-356} [??, 12](#c??-v12) Véase otros signos para conocer a las personas por su exterior: [12, 10](book#c12-v10); [19, 24](book#c19-v24) y notas.
+
+[[357]](#rn-357){:#n-357} [??, 13](#c??-v13) ss. Sobre la guarda severa de las hijas véase [7, 26](#c7-v26) y nota. ¡Qué diría el Eclesiástico si conociera las modas y los bailes de hoy y las costumbres en las playas, donde las hijas exhiben su carne y se ejercitan en la inmodestia de los ojos! Abrirá la aljaba a cualquiera saeta (v. [15](#c??-v15)): "Expresión velada que indica el abandono de la impúdica" (Bover-Cantera).
+
+[[358]](#rn-358){:#n-358} [??, 21](#c??-v21) ¡Cuán hermoso estímulo encierran estas palabras del Espíritu Santo! Bien vemos que el destino que Dios impuso a la mujer (25, 33 y nota), no le impide ser la luz y alegría de su hogar.
+
+[[359]](#rn-359){:#n-359} [??, 22](#c??-v22) El candelabro sagrado: Véase Éxodo [25, 31](exodo#c25-v31)-39; [26, 32](exodo#c26-v32).
+
+[[360]](#rn-360){:#n-360} [??, 23](#c??-v23) En griego y hebreo: pies elegantes sobre talones firmes; esto es, la gracia de la belleza apoyada sobre una sólida honestidad. Es decir, que no se condena la belleza sino cuando es buscada como objeto de pecado. Cf. [25, 28](#c25-v28) y nota.
+
+[[361]](#rn-361){:#n-361} [??, 24](#c??-v24) Falta en el texto original.
+
+[[362]](#rn-362){:#n-362} [??, 27](#c??-v27) Sobre este punto importantísimo véase [5, 5](#c5-v5) y nota.
+
+[[363]](#rn-363){:#n-363} [??, 28](#c??-v28) De la lengua, falta en griego y hebreo. El tabernero será fácilmente culpable de la corrupción de otros, pues su interés está en hacer que haya muchos bebedores. Hoy puede aplicarse esto a tantas empresas, espectáculos, revistas, editoriales, que viven del escándalo y se enriquecen con el pingüe negocio de explotar los vicios y debilidades humanas. Véase [27, 11](#c27-v11) y nota.
+
+[[364]](#rn-364){:#n-364} [??, 1](#c??-v1) s. Véase [25, 4](#c25-v4) y nota. Por causa de la miseria: el hebreo y griego dicen por dinero. Se refiere, como lo que sigue, a los peligros morales a que se hallan expuestos los negociantes (véase [11, 10](#c11-v10); [26, 28](#c26-v28); Proverbios [30, 8](proverbios#c30-v8) y notas). Solo la ley de Dios, que es de amor y justicia, como propia de un padre que no vende a sus hijos el alimento, puede suprimir, mediante la caridad, ese espíritu de lucha en que la prosperidad de unos se labra sobre la ruina de otros. Véase [38, 25](#c38-v25) ss. y notas. El v. [3](#c??-v3) es agregado.
+
+[[365]](#rn-365){:#n-365} [??, 5](#c??-v5) ss. Texto oscuro. Bover-Cantera vierte: Al zarandear el harnero queda la cascarilla; así la basura del hombre en la reflexión; Nácar-Colunga: Zarandeando la criba quedan las granzas; así los defectos del hombre cuando se le remueve. Otros lo refieren al mucho hablar, que es lo que descubre los defectos, así como el tamiz pone en evidencia los desperdicios. De ahí que la prueba o tentación del hombre está en el hablar (v. [7](#c??-v7)), y que no deba juzgársele antes de oírlo (v. [8](#c??-v8)). "No juzguéis por las sospechas, dice San Crisóstomo; no juzguéis antes de estar seguros si lo que refieren es real; no condenéis a nadie antes de imitar a Dios, que dice: Bajaré y veré (Génesis [18, 21](genesis#c18-v21))."
+
+[[366]](#rn-366){:#n-366} [??, 9](#c??-v9) Si vas en pos de la justicia: "No está el amor de Dios en tener lágrimas, ni estos gustos y ternura que por la mayor parte los deseamos y nos consolamos con ellos, sino en servir con justicia y fortaleza (Santa Teresa, Vida IX, 13). Con ella moraras... apoyo: es propio de la Vulgata.
+
+[[367]](#rn-367){:#n-367} [??, 10](#c??-v10) Véase [21, 12](#c21-v12) y nota; Sabiduría [1, 4](sabiduria#c1-v4). Verdad y santidad son correlativos (Juan [17, 17](juan#c17-v17)). "El que tiene esta luz me ama porque el amor sigue a la inteligencia. Cuando más se conoce, más se ama, y este aumento de amor hace crecer el conocimiento" (Diálogos de Santa Catalina de Sena).
+
+[[368]](#rn-368){:#n-368} [??, 11](#c??-v11) Esto es: seremos inevitablemente vencidos si no "vigilamos y oramos" (Marcos [14, 38](marcos#c14-v38)), "fuertes en la fe" (1 Pedro [5, 8](1-pedro#c5-v8)).
+
+[[369]](#rn-369){:#n-369} [??, 12](#c??-v12) Como el sol: falta en griego y hebreo.
+
+[[370]](#rn-370){:#n-370} [??, 14](#c??-v14) Hacen gala: Véase [13, 4](#c13-v4) y nota. Más exactamente parece aludir a que esa risa desvergonzada revela un alma que se goza en el pecado. Es otro dato para conocer a los hombres por su exterior (véase [12, 10](#c12-v10) y nota).
+
+[[371]](#rn-371){:#n-371} [??, 17](#c??-v17) ss. Sobre la amistad véase [22, 27](#c22-v27); [19, 10](#c19-v10); [42, 1](book#c42-v1); [6, 16](book#c6-v16); [13, 19](book#c13-v19); [25, 2](book#c25-v2); Proverbios [11, 13](proverbios#c11-v13); [26, 19](proverbios#c26-v19), etc.
+
+[[372]](#rn-372){:#n-372} [??, 23](#c??-v23) s. Estos dos versículos son más cortos y más claros en el texto original, y dicen: Una herida puede ser vendada y para la injuria hay reconciliación, mas quien revela un secreto pierde la esperanza.
+
+[[373]](#rn-373){:#n-373} [??, 27](#c??-v27) ¡Lo que Dios más odia! No lo olvidemos. Véase [1, 36](#c1-v36); Sabiduría [1, 5](sabiduria#c1-v5) y notas.
+
+[[374]](#rn-374){:#n-374} [??, 28](#c??-v28) ss. El traidor se castiga a sí mismo por las consecuencias de su pecado. Proverbios [26, 27](proverbios#c26-v27); Eclesiástico [10, 8](eclesiastico#c10-v8); Salmo [7, 16](salmos#c7-v16); [9, 16](book#c9-v16); [34, 8](book#c34-v8), etc.
+
+[[375]](#rn-375){:#n-375} [??, 1](#c??-v1) Doctrina fundamental. "Mía es la venganza y Yo les daré el pago a su tiempo", dice el Señor en Deuteronomio [32, 35](deuteronomio#c32-v35). Cf. [8, 6](#c8-v6); [10, 6](#c10-v6); 19, 28; Mateo [6, 14](mateo#c6-v14); [7, 2](mateo#c7-v2); Marcos [11, 25](marcos#c11-v25); Romanos [12, 19](romanos#c12-v19); 1 Tesalonicenses [5, 15](1-tesalonicenses#c5-v15); 1 Pedro [3, 9](1-pedro#c3-v9). Es Él quien vengará terriblemente a sus amigos oprimidos. Véase Salmo [65, 5](salmos#c65-v5); 108, 1 y notas.
+
+[[376]](#rn-376){:#n-376} [??, 2](#c??-v2) s. Verdadero y elocuentísimo anticipo de la quinta petición del Padrenuestro. "Perdónanos nuestras deudas así como nosotros perdonamos a nuestros deudores". Si guardamos rencor, pronunciamos nuestra condenación en la oración dominical que recitamos todos los días. "Nadie que tenga enemistades sea tan audaz para acercarse a Dios y orar" (San Crisóstomo). "El que ejerce la caridad tiene a Dios dentro de sí mismo, pero el que odia, tiene al demonio" (San Basilio). "Aguarda un juicio sin misericordia al que no usó de misericordia; la misericordia se ufana contra el juicio" (Santiago [2, 13](santiago#c2-v13)).
+
+[[377]](#rn-377){:#n-377} [??, 6](#c??-v6) Véase [7, 40](#c7-v40) y nota.
+
+[[378]](#rn-378){:#n-378} [??, 7](#c??-v7) El texto griego dice: Acuérdate de la corrupción, y de la muerte y observa los mandamientos.
+
+[[379]](#rn-379){:#n-379} [??, 9](#c??-v9) No hagas caso: Esto es, no lo consideres, no pongas tu vista en ello, para no caer en la tentación de juzgar al prójimo. "No juzguéis para no ser juzgados; no condenéis para no ser condenados; perdonad para ser perdonados" (Lucas [6, 37](lucas#c6-v37)). El P. Joüon traduce esto último diciendo: "Absolved y seréis absueltos" lo cual va más lejos que perdonar los agravios propios, y abarca todas las culpas ajenas. San Pablo lo confirma en Romanos [14, 4](romanos#c14-v4)-13.
+
+[[380]](#rn-380){:#n-380} [??, 14](#c??-v14) ¡Admirable sentencia! La misma boca puede atizar el litigio o pacificarlo. Jesús llama bienaventurados a los pacíficos, que son los que siembran la paz (Mateo [5, 9](mateo#c5-v9)).
+
+[[381]](#rn-381){:#n-381} [??, 19](#c??-v19) Mujeres varoniles: Parece haber una alusión, pero no podemos referirla como hacen algunos, al acto de Abrahán en Génesis [21, 10](genesis#c21-v10) ss., pues Dios se lo mandó expresamente en el v. [12](#c??-v12) y el Apóstol de las Gentes lo cita en Romanos [9, 7](romanos#c9-v7) ss., y Gálatas [4, 21](galatas#c4-v21) ss.
+
+[[382]](#rn-382){:#n-382} [??, 20](#c??-v20) Notemos que no solo condena al calumniador, sino también al que lo escucha (v. [28](#c??-v28)). Y aún enseña al calumniado a no hacer caso. Véase Salmo [108, 28](salmos#c108-v28) y nota.
+
+[[383]](#rn-383){:#n-383} [??, 25](#c??-v25) De ahí que muchos lleven almas muertas en cuerpos vivos. Es que su lengua "está llena de veneno mortífero" (Santiago [3, 8](santiago#c3-v8)). Sobre los estragos de la lengua calumniadora véase Santiago 3; Job [5, 21](job#c5-v21); Salmo [139, 4](salmos#c139-v4); Proverbios [18, 8](proverbios#c18-v8) y nota.
+
+[[384]](#rn-384){:#n-384} [??, 28](#c??-v28) Sabido es que San Agustín mandó escribir en su comedor el siguiente dístico: Quisquis amat dictis absentum rodere vitam, hanc mensam vetitam noverit esse sibi, que en buen castellano quiere decir: Sépase que a esta mesa no puede sentarse quien critica a los ausentes.
+
+[[385]](#rn-385){:#n-385} [??, 29](#c??-v29) Funde tu oro y tu plato: El texto griego dice: guarda tu oro y tu plata.
+
+[[386]](#rn-386){:#n-386} [??, 1](#c??-v1) El segundo miembro nos da una luz de doctrina preciosísima: Si ejercitamos la misericordia, Dios nos promete que nos haremos capaces de cumplir todos los otros mandamientos, que quizá hoy nos parecen pesados. Es que la perfección según Dios se confunde con la misericordia (cf. Mateo [5, 48](mateo#c5-v48) con Lucas [6, 36](lucas#c6-v36)). Y así esta virtud, fruto de la caridad, que es la plenitud de la Ley (Romanos [13, 8](romanos#c13-v8)-10; Gálatas [5, 14](galatas#c5-v14); Mateo [22, 39](mateo#c22-v39); [25, 34](mateo#c25-v34) ss.), resulta ser la madre de otras virtudes morales, como lo expresa el lema que San Isidoro propone a los Obispos: "Poner su castidad al amparo de la caridad."
+
+[[387]](#rn-387){:#n-387} [??, 2](#c??-v2) Como se ve, no se trata, en este capítulo, de los préstamos dados con el fin de que produzcan creces, porque esto se llama en la Sagrada Escritura usura, y estaba prohibido. Dar a usura es, según San Ambrosio, procurar matar al prójimo. Dar préstamos era, por consiguiente, un puro acto de caridad, y no un negocio, como hoy.
+
+[[388]](#rn-388){:#n-388} [??, 7](#c??-v7) Hallazgo, se refiere aquí al acreedor. En el v. [4](#c??-v4) se trata del deudor. Son dos agudos rasgos de psicología.
+
+[[389]](#rn-389){:#n-389} [??, 10](#c??-v10) ss. A estos exhorta el Sabio a cumplir con los deberes de la caridad para con el prójimo no obstante su ingratitud (Lucas [6, 31](lucas#c6-v31)-3-6). Mejor es perder la suma prestada que esconderla inútil debajo de una losa (v. [13](#c??-v13)). Véase Deuteronomio [15, 8](deuteronomio#c15-v8); Mateo [5, 42](mateo#c5-v42).
+
+[[390]](#rn-390){:#n-390} [??, 14](#c??-v14) Dios es el único Banquero que ofrece hasta el ciento por uno (Mateo [19, 21](mateo#c19-v21) y [29](mateo#c19-v29)).
+
+[[391]](#rn-391){:#n-391} [??, 15](#c??-v15) Véase [17, 18](#c17-v18); Tobías [4, 11](tobias#c4-v11). Encierra tu limosna en el seno del pobre; es decir, en vez de oro y plata, pon en tu caja las bendiciones que te dan los pobres. Es una dicha poder dar. Para San Crisóstomo la gracia de la limosna es igual a la gracia de los milagros, de la curación de los enfermos, de la resurrección de los muertos, de la expulsión de los demonios, y añade: No solo ha ordenado Dios la limosna para auxilio de los indigentes, sino también para aumentar los bienes de los que dan. Véase Mateo [6, 19](mateo#c6-v19) s.; [19, 21](mateo#c19-v21).
+
+[[392]](#rn-392){:#n-392} [??, 16](#c??-v16) ss. De los vv. [17](#c??-v17) y [18](#c??-v18) solo se conservan los números, porque son un agregado, repetición de los vv. [17](#c??-v17) y [18](#c??-v18) del cap. 17.
+
+[[393]](#rn-393){:#n-393} [??, 20](#c??-v20) Ha expuesto por ti su vida. Toda verdadera virtud humana ha de ser como un eco de las de Jesús, el Único que las tuvo todas en propiedad (Juan [1, 16](juan#c1-v16); 1 Juan [2, 29](1-juan#c2-v29); [3, 7](1-juan#c3-v7)). ¡Y Él es quien expuso y entregó su vida por sus amigos! Véase Juan [15, 13](juan#c15-v13).
+
+[[394]](#rn-394){:#n-394} [??, 21](#c??-v21) Los vv. [21](#c??-v21) y [23](#c??-v23) faltan en el texto griego.
+
+[[395]](#rn-395){:#n-395} [??, 26](#c??-v26) El pecador se ofrece fácilmente para fiador, sin duda porque no piensa cumplir. De ahí sus riesgos y castigos.
+
+[[396]](#rn-396){:#n-396} [??, 28](#c??-v28) Clara condenación del nudismo. Nótese que fue el mismo Dios quien hizo el vestido para Adán y Eva después del pecado (Génesis [3, 10](genesis#c3-v10) y [21](genesis#c3-v21)). Véase [39, 31](#c39-v31), donde se añaden como cosas esenciales para la vida: fuego, hierro, sal, leche, miel, vino y aceite. Sobre la casa, véase Proverbios [27, 8](proverbios#c27-v8) y nota.
+
+[[397]](#rn-397){:#n-397} [??, 30](#c??-v30) Conténtate: Véase lo que dice San Juan Bautista en Lucas [3, 14](lucas#c3-v14). Cf. Proverbios [30, 8](proverbios#c30-v8) y nota.
+
+[[398]](#rn-398){:#n-398} [??, 33](#c??-v33) s. Son palabras dirigidas por el dueño de casa a un huésped que no es de su agrado. Quiere decir, el huésped es explotado por los que ejercen la hospitalidad, no de buena gana, sino forzosamente. Haz lugar a otro más honorable que tú: Véase lo que dice Jesús en la parábola de los primeros puestos (Lucas [14, 9](lucas#c14-v9)).
+
+[[399]](#rn-399){:#n-399} [??, 1](#c??-v1) Sobre el castigo corporal de los hijos véase v. [12](#c??-v12); 22, 6; Proverbios [22, 15](proverbios#c22-v15); [23, 13](proverbios#c23-v13); [29, 15](proverbios#c29-v15). Para que no llame, etc., es propio de la Vulgata.
+
+[[400]](#rn-400){:#n-400} [??, 2](#c??-v2) Será honrado en él: Es lo que muchos padres no quieren comprender. El fruto de la buena educación necesita tiempo para madurar, y muchas veces los padres no son sus usufructuarios. Aprendamos esa ley divina, y si vemos a un hijo bien educado o a un hombre de valer, no comencemos a alabarle a él, sino a sus progenitores, en primer lugar a la madre, porque a las madres no se les levanta monumentos de piedra; tienen un monumento vivo en sus hijos.
+
+[[401]](#rn-401){:#n-401} [??, 7](#c??-v7) Por las almas: traducción literal de la voz griega: peri psyjón. El sentido es: Quien trata blandamente a su hijo, tendrá que vendar las heridas que este se causará. Y a cada grito de dolor del hijo se conmoverán las entrañas del padre.
+
+[[402]](#rn-402){:#n-402} [??, 11](#c??-v11) No disimules sus locuras; literalmente: no descuides sus pensamientos, esto es, preocúpate de su vida interior.
+
+[[403]](#rn-403){:#n-403} [??, 12](#c??-v12) Sobre la severidad en la educación véase nota 1. Hay aquí una gran luz para los padres. ¿Quién puede pretender que sabe educar sin apoyarse en Dios? Muchos se dejan cegar por los "cariños que matan", o castigan en proporción a la molestia que les causa la falta y no a su gravedad. Otros obtienen aparentemente gran resultado estimulando el amor propio de los hijos, sin ver que el móvil de sus actos ya no es la virtud sino la soberbia. Dios nos advierte aquí que no hay educación posible sin la humildad, para lo cual debemos enseñarles a meditar la Palabra de Dios (Deuteronomio [11, 19](deuteronomio#c11-v19); Salmo [77, 3](salmos#c77-v3) s. y nota; Isaías [38, 19](isaias#c38-v19); Joel [1, 3](joel#c1-v3)). San Pablo suaviza la severidad de estos castigos en Efesios [6, 4](efesios#c6-v4) y Colosenses [3, 21](colosenses#c3-v21). Cf. Hebreos [12, 7](hebreos#c12-v7) ss.
+
+[[404]](#rn-404){:#n-404} [??, 18](#c??-v18) ss. Sobre un sepulcro: Véase Deuteronomio [26, 14](deuteronomio#c26-v14) y nota. El texto original refiere claramente los vv. [18](#c??-v18)-21 a la inutilidad de los bienes, sin salud para aprovecharlos. El v. [20](#c??-v20) alude simplemente al que está enfermo.
+
+[[405]](#rn-405){:#n-405} [??, 22](#c??-v22) Vemos aquí condenado lo que Hello llamaba "la pasión de la desdicha", esa cavilación pesimista que es incompatible con la fe en la sabiduría paternal de Dios, y con la misericordia de la ley a que estamos sometidos. El admirable elogio de la alegría, que sigue luego, es el mejor mentís para los que miran el cristianismo como "la derrota al pie del Crucifijo". Véase [32, 4](#c32-v4) ss. y nota.
+
+[[406]](#rn-406){:#n-406} [??, 23](#c??-v23) Un tesoro inexhausto de santidad: ¿No es esto lo que se nos enseña a pedir ya en el Salmo [50, 10](salmos#c50-v10) y 14? No quiere Jesús que pongamos nuestra felicidad en la posesión de determinados bienes, que pueden no convenirnos, y por eso Santiago enseña que a veces pedimos y no recibimos (Santiago [4, 3](santiago#c4-v3)); sino que pidamos el don del gozo espiritual, que es en sí mismo alegría inalterable como la de aquel "hombre feliz que no tenía camisa". Cf. Juan [16, 24](juan#c16-v24); Filipenses [4, 4](filipenses#c4-v4) y nota.
+
+[[407]](#rn-407){:#n-407} [??, 26](#c??-v26) San Francisco de Sales (Filotea IV. 12) dice de la tristeza que al lado de los dos arroyos buenos que nacen del manantial de la tristeza, nacen también seis muy malos, y los llama: congoja, pereza, indignación, celos, envidia e impaciencia. Los dos buenos son, según él, la misericordia y la penitencia. Sobre la sabiduría considerada como serenidad, véase el Salmo 36 y notas.
+
+[[408]](#rn-408){:#n-408} [??, 27](#c??-v27) Se guisan con esmero: hebreo y griego: le aprovechan.
+
+[[409]](#rn-409){:#n-409} [??, 2](#c??-v2) El secundo hemistiquio es más exacto en el texto hebreo: y quitan el sueño más que una grave enfermedad.
+
+[[410]](#rn-410){:#n-410} [??, 5](#c??-v5) Porque la avaricia es idolatría (Efesios [5, 5](efesios#c5-v5); Colosenses [3, 5](colosenses#c3-v5)), injusticia y opresión (Proverbios [28, 20](proverbios#c28-v20); Miqueas [2, 2](miqueas#c2-v2)), raíz de todo mal (1 Timoteo [6, 10](1-timoteo#c6-v10)) y excluye del cielo (1 Corintios [6, 10](1-corintios#c6-v10); Efesios [5, 5](efesios#c5-v5); Judit 11). Véase [11, 10](#c11-v10). "El amor a las riquezas es un veneno, una enfermedad incurable, un fuego inextinguible, un tirano" (San Crisóstomo).
+
+[[411]](#rn-411){:#n-411} [??, 7](#c??-v7) Leño de tropiezo, esto es ídolo. Véase Mateo [6, 24](mateo#c6-v24); Colosenses [3, 5](colosenses#c3-v5).
+
+[[412]](#rn-412){:#n-412} [??, 8](#c??-v8) ss. Es este uno de los más admirables pasajes de la Escritura, puesto que resuelve un problema que perturba no pocas veces a quienes han heredado muchos bienes y tenido suerte en sus negocios. Si recordamos el paso de Mateo [19, 24](mateo#c19-v24), donde Jesús compara la situación espiritual del rico con un camello que debe pasar por el ojo de una aguja, comprendemos cómo muchos pierden el ánimo sintiéndose ricos. Aquí nos muestra el Espíritu Santo en qué consiste el ojo de la aguja: en asegurar los bienes en el Señor (v. [11](#c??-v11)), o sea, en dar limosnas y obrar con rectitud (v. [10](#c??-v10) y 11). Hay muy pocos hombres capaces de enfrentar la prueba de la prosperidad (cf. Lucas [18, 25](lucas#c18-v25)) y evitar los escollos de la riqueza, la cual ofrece al rico mil ocasiones de pecar y explotar la necesidad del prójimo; sin embargo, hay para él una pequeña, pero segura esperanza de pasar por el ojo de la aguja si hace buen uso de sus riquezas y se considera como depositario y administrador de bienes que en última instancia pertenecen a Dios. Cf. el ejemplo de David (2 Samuel [7, 18](2-samuel#c7-v18) y nota), del emperador San Enrique, del rey San Luis, de Santa Paula y otros muchos santos que repartieron sus inmensas riquezas para asegurarse la felicidad que Jesús nos ha prometido en la primera bienaventuranza del Sermón de la Montaña (Mateo [5, 3](mateo#c5-v3)). Cf. [3, 20](#c3-v20); [13, 30](#c13-v30); 25, 4; Deuteronomio [8, 11](deuteronomio#c8-v11) ss.; 1 Timoteo [6, 9](1-timoteo#c6-v9) y notas. La Liturgia que aplica estos versículos a algunos santos (Epístola del Común de Confesores), ha cambiado el "Beatus dives" por "Beatus vir".
+
+[[413]](#rn-413){:#n-413} [??, 10](#c??-v10) En griego y hebreo sigue la interrogación: ¿Quién ha podido violar la ley y no la ha violado? ¿Hacer el mal y no lo ha hecho?
+
+[[414]](#rn-414){:#n-414} [??, 11](#c??-v11) Oigamos la voz de San Crisóstomo. "Si os gusta vivir en la memoria de los hombres, os indicaré el medio. Poned vuestros tesoros en las manos de los indigentes, en vez de emplearlos en amontonar piedras y en construir edificios esplendidos, casas de campo y salas de baños. Así viviréis eternamente; vuestro recuerdo permanecerá en la memoria de Dios y os producirá innumerables riquezas, dándoos gran crédito cerca de Dios."
+
+[[415]](#rn-415){:#n-415} [??, 12](#c??-v12) Véase en 21, 26 más normas de buena educación.
+
+[[416]](#rn-416){:#n-416} [??, 15](#c??-v15) El sentido es: el ojo envidioso del que te invitó o del vecino (en la mesa) derrama lágrimas al mirarte comiendo los exquisitos manjares. Por eso no te le anticipes a servirte aquello en que él ha puesto el ojo, no sea que tu mano choque con la suya.
+
+[[417]](#rn-417){:#n-417} [??, 18](#c??-v18) Esta pequeña norma dada para los banquetes, es también una sabia enseñanza general, contenida en la "regla de oro" de Jesús: Hacer para con los demás todo lo que quisiéramos ver hecho para con nosotros (Mateo [7, 12](mateo#c7-v12)).
+
+[[418]](#rn-418){:#n-418} [??, 19](#c??-v19) Mucho comer: el griego parece referirse al no masticar ruidosamente.
+
+[[419]](#rn-419){:#n-419} [??, 22](#c??-v22) Vino, falta en el griego y hebreo.
+
+[[420]](#rn-420){:#n-420} [??, 25](#c??-v25) Vomita, según la costumbre de algunos pueblos antiguos, p. ej. los romanos. Puede traducirse también con el griego: paséate al aire libre. El hebreo coincide con la Vulgata.
+
+[[421]](#rn-421){:#n-421} [??, 28](#c??-v28) s. Se refiere a los que son pródigos en convidar a su mesa. Véase Nehemías [5, 18](nehemias#c5-v18) sobre la virtud de la magnificencia.
+
+[[422]](#rn-422){:#n-422} [??, 30](#c??-v30) No los provoques: condena la necia fórmula del "tomo y obligo". En griego y hebreo: No te hagas el bravo con el vino, es decir, como si fueras capaz de beber mucho.
+
+[[423]](#rn-423){:#n-423} [??, 32](#c??-v32) Vida tranquila: El latín trae: Aequa vita (vida igual) en lugar de Aqua vitæ (agua de vida) que es el texto hebreo. Serás sobrio, y así prolongarás tu vida (cf. [29, 28](#c29-v28); [37, 34](#c37-v34)). "La sobriedad es madre de la salud, de la sabiduría, de la castidad, de la santidad y de la longevidad, mientras que, por el contrario, la gula es madre de las enfermedades, de la locura, de la impureza, de la iniquidad y de la muerte prematura." De ahí la apremiante advertencia de San Pedro: "Sean sobrios" (1 Pedro [5, 8](1-pedro#c5-v8)).
+
+[[424]](#rn-424){:#n-424} [??, 33](#c??-v33) Así también el griego y hebreo. Scío vierte: el hombre que decae por el vino.
+
+[[425]](#rn-425){:#n-425} [??, 34](#c??-v34) Sentido oscuro. Falta en el griego.
+
+[[426]](#rn-426){:#n-426} [??, 35](#c??-v35) ss. Sobre el vino y la alegría véase [40, 20](#c40-v20); Proverbios [31, 6](proverbios#c31-v6); Salmo [103, 15](salmos#c103-v15) y notas; sobre la embriaguez Proverbios [23, 20](proverbios#c23-v20) y [24](proverbios#c23-v24) ss.; 31, 4; Romanos [13, 13](romanos#c13-v13); Efesios [5, 18](efesios#c5-v18).
+
+[[427]](#rn-427){:#n-427} [??, 41](#c??-v41) s. Esto es, ni provocarlo imprudentemente a la disputa, ni afligirlo torpemente en su alegría. Admiremos una vez más la sabiduría y nobleza de las enseñanzas bíblicas, brotadas todas del verdadero espíritu de caridad.
+
+[[428]](#rn-428){:#n-428} [??, 1](#c??-v1) Simposiarca, textualmente rey (del convite); así se llamaba al que presidía el banquete. Le solían dar una corona de flores y una porción especial (v. [3](#c??-v3)). Véase Juan [2, 8](juan#c2-v8).
+
+[[429]](#rn-429){:#n-429} [??, 4](#c??-v4) s. Conversar en la mesa era la prerrogativa de los ancianos. Los jóvenes escuchaban y solamente hablaban cuando eran preguntados (v. [10](#c??-v10)); costumbre que todavía hoy se observa en familias cultas de Oriente (véase [6, 35](#c6-v35) y nota). No faltaba música en los banquetes, ni Dios la condena (v. [7](#c??-v7) s.; [30, 22](book#c30-v22); [32, 15](book#c32-v15) y notas). En todo vemos la suavidad de Dios que mira complacido nuestro bienestar, siempre que no pongamos en ello el corazón, como hace el mundo, despertando sus celos de Padre amante (véase Salmo [105, 19](salmos#c105-v19) y nota).
+
+[[430]](#rn-430){:#n-430} [??, 6](#c??-v6) Donde no hay quien escuche: en griego: donde se escucha (la música); en hebreo: según unos: donde se bebe; según otros: donde se canta.
+
+[[431]](#rn-431){:#n-431} [??, 9](#c??-v9) ss. Escucha en silencio: Cf. [4, 34](#c4-v34) y nota; Proverbios [29, 20](proverbios#c29-v20); Santiago [1, 19](santiago#c1-v19). "No adelantarse a responder; no precipitarse en el hablar. Saber prestar paciente oído, señal es de fuerza y de cordura: de fuerza porque se enfrena el ímpetu; de cordura, porque se soslaya el peligro de falsear el pensamiento" (Fernández, Florilegio Bíblico IX p. 36). Hay pocas reglas tan olvidadas como esta y la otra, que se da a los jóvenes (v. [10](#c??-v10) ss.), de no hablar sino excepcionalmente y excusando su juventud e ignorancia. Véase Santiago [1, 26](santiago#c1-v26). San Antonio decía constantemente: "Contén tu lengua"; y San Francisco de Asís: "El silencio inflama el corazón de amor a Dios."
+
+[[432]](#rn-432){:#n-432} [??, 14](#c??-v14) Granizo: el griego: trueno. Como este sea acompañado del relámpago, así el rubor, signo de modestia en el joven, va despertando simpatía y estimación hacia él.
+
+[6988]15 ss. Muestra que los juegos y esparcimientos son lícitos a la juventud y agradables a Dios como signos de ese espíritu infantil que Él ama con predilección. De ahí que la sana alegría de los juegos aleje del pecado ([30, 22](book#c30-v22)) debiendo llevarnos a bendecir a Dios por su bondad (v. [17](#c??-v17)). Todas estas reglas, que parecen profanas, son la genuina aplicación a la vida social, del espíritu del Decálogo, cuyo fiel cumplimiento haría de la tierra un paraíso. Véase [24, 22](#c24-v22) y nota.
+
+[[434]](#rn-434){:#n-434} [??, 19](#c??-v19) Se escandalizará el hipócrita, y hallará en la misma Ley santa ocasión de ruina. Es el escándalo farisaico tantas veces anunciado por Jesús, que se llamó Él mismo "piedra de tropiezo" (Mateo [11, 6](mateo#c11-v6); [13, 21](mateo#c13-v21) y 57; [15, 12](book#c15-v12); [24, 10](book#c24-v10); Romanos [9, 33](romanos#c9-v33); 1 Pedro [2, 8](1-pedro#c2-v8); Salmo [68, 23](salmos#c68-v23); 117, 22 y nota).
+
+[[435]](#rn-435){:#n-435} [??, 21](#c??-v21) Ejemplos, esto es, excusas para cubrir sus pecados. Véase Salmo [140, 4](salmos#c140-v4) y nota. Sobre la característica del insensato, que consiste en aborrecer la enseñanza, véase [6, 21](#c6-v21); [21, 18](#c21-v18); Proverbios [1, 7](proverbios#c1-v7) y [29](proverbios#c1-v29); 9, 7 y notas.
+
+[[436]](#rn-436){:#n-436} [??, 25](#c??-v25) Admirable paralelo: No exponerse al atractivo del pecado, porque caeríamos en él ([3, 27](book#c3-v27); [9, 4](book#c9-v4) y notas); ni presumirse capaz de grandes heroísmos y promesas, porque caeríamos como le sucedió al apóstol San Pedro (Mateo [20, 33](mateo#c20-v33)). Véase 1 Corintios [7, 5](1-corintios#c7-v5); Proverbios [20, 25](proverbios#c20-v25) y nota. El mejor y más grande de los reyes es el que puede mandar a sus pasiones, dice Sócrates.
+
+[[437]](#rn-437){:#n-437} [??, 26](#c??-v26) Véase [33, 20](#c33-v20); Miqueas [7, 5](miqueas#c7-v5); Mateo [10, 36](mateo#c10-v36).
+
+[[438]](#rn-438){:#n-438} [??, 27](#c??-v27) s. Véase v. [20](#c??-v20). Hay aquí una altísima ley de libertad espiritual (2 Corintios [3, 17](2-corintios#c3-v17); Gálatas [2, 4](galatas#c2-v4); Santiago [1, 25](santiago#c1-v25); Juan [8, 32](juan#c8-v32)), que es precisamente para los rectos de corazón que confían en Dios (v. [28](#c??-v28)) y no en su propia alma, como darían a entender algunas traducciones (véase Gal 5, 13; 1 Pedro [2, 16](1-pedro#c2-v16); Salmo [117, 6](salmos#c117-v6) y nota). El apóstol San Pablo enseña que la conciencia es ley aun para los paganos que no conocen la Ley (Romanos [2, 14](romanos#c2-v14) s.). Así se explica que algunos paganos pudiesen ser tan gratos a Dios en sus oraciones y obras. Véase Hechos de los Apóstoles 10, 1-4 y notas.
+
+[[439]](#rn-439){:#n-439} [??, 1](#c??-v1) Nada malo le sucederá: He aquí una magnífica promesa para los que temen al Señor. "El temor de Dios, dice San Crisóstomo, nos hace firmes e inquebrantables, proporciona tal alegría, que nos hacemos insensibles a todos los males, porque temiendo a Dios como merece, y confiando en Él, se adquiere el principio mismo de la dicha y el manantial de toda alegría." Cf. [1, 16](#c1-v16); Salmo [30, 20](salmos#c30-v20); 110, 10; Proverbios [1, 7](proverbios#c1-v7); [9, 10](proverbios#c9-v10); Eclesiastés [12, 13](eclesiastes#c12-v13) y notas.
+
+[[440]](#rn-440){:#n-440} [??, 3](#c??-v3) Y la Ley será fiel para con él: Otra grande promesa, que vale más aún para la Ley de la gracia. Dichoso el que es fiel a la doctrina de Jesucristo, pues los que siguen sus huellas, tendrán la fuerza de apartarse de todo mal y alcanzar la felicidad eterna. "Dulces y alentadoras deben resonar siempre en nuestros oídos las palabras con que el Maestro divino saludará al siervo fiel, al ponerle en posesión del reino del Padre celestial: Euge, serve bone et fidelis... y corearán los bienaventurados: Euge, Euge..." (Gentilini). El texto griego dice: y para él la Ley es digna de fe como el oráculo de Urim; es decir, como los oráculos que el Sumo Sacerdote daba mediante los "Urim y Tummim" (Éxodo [28, 30](exodo#c28-v30); Levítico [8, 8](levitico#c8-v8)).
+
+[[441]](#rn-441){:#n-441} [??, 4](#c??-v4) En griego abarca al que pregunta y al que responde: Prepara tu discurso, y serás escuchado; reúne tu saber y responde.
+
+[[442]](#rn-442){:#n-442} [??, 5](#c??-v5) Es la falta de unidad mental de los que no viven de fe. Véase Efesios [4, 14](efesios#c4-v14); Romanos [1, 17](romanos#c1-v17).
+
+[[443]](#rn-443){:#n-443} [??, 7](#c??-v7) En los vv. [7](#c??-v7)-15 se trata del problema de la desigualdad entre los hombres según la omnímoda libertad de Dios. Hay en este pasaje un notable paralelismo con Romanos [8, 30](romanos#c8-v30) ss, y 9, 14-33 (véase también Sabiduría [15, 7](sabiduria#c15-v7); Jeremías [18, 6](jeremias#c18-v6)). Nótese de paso la imposibilidad de los sistemas sociales igualitarios (v. [10](#c??-v10) y 11).
+
+[[444]](#rn-444){:#n-444} [??, 15](#c??-v15) Contra el mal está el bien: Es el cumplimiento de la parábola de la cizaña (Mateo [13, 24](mateo#c13-v24) ss.). Aprendamos ante todo a no escudriñar, sino a admirar el misterio de que Dios permita que los malos ataquen a los buenos. Dios forma e instruye a los buenos por medio de los malos, como observa acertadamente San Agustín, y ejercita a los que deben gozar de la libertad eterna por medio del poder transitorio de los que han de ser condenados al fuego eterno. Por esto nadie felicite al hombre que prospera en esta vida, porque los caminos de Dios son inescrutables, y es muy posible que el pecador prospere en esta vida para ser castigado en la eternidad. "Dios, dice San Gregorio, castiga ciertas faltas y deja otras impunes, porque si no castigase a nadie, no se creería que Dios se ocupa de las obras humanas; y si castigase a todos, de nada serviría el último juicio" (Homilía in Job). Pareadas y... opuesta. Véase [42, 25](#c42-v25). He aquí una gran luz para entender el plan de Dios en los misterios de la creación (el día y la noche, etc.), y también en las cosas del espíritu: Antiguo y Nuevo Testamento; Israel y las naciones; pecado y Redención; Venida de Cristo doliente y Venida triunfante, etc. Véase Eclesiastés 3.
+
+[[445]](#rn-445){:#n-445} [??, 16](#c??-v16) ss. Después de los santos Profetas y Hagiógrafos, el Eclesiástico, último libro del Antiguo Testamento, recoge algo de su sustancia moral. Véase [24, 44](#c24-v44) ss. y nota.
+
+[[446]](#rn-446){:#n-446} [??, 19](#c??-v19) La asamblea, textualmente: la Iglesia, esto es, el pueblo escogido de Israel, en sentido espiritual, todos nosotros.
+
+[[447]](#rn-447){:#n-447} [??, 20](#c??-v20) Recordemos esta norma de viril firmeza. Ella significa mantener el orden instituido por Dios desde el principio (Génesis [1, 26](genesis#c1-v26); [2, 18](genesis#c2-v18); [3, 16](genesis#c3-v16); 1 Corintios [11, 3](1-corintios#c11-v3); [14, 34](1-corintios#c14-v34); Efesios [5, 22](efesios#c5-v22) s.; 1 Timoteo [2, 11](1-timoteo#c2-v11) s.; Colosenses [3, 18](colosenses#c3-v18); 1 Pedro [3, 1](1-pedro#c3-v1)) y nos defiende contra nuestra debilidad, causa de innumerables males (véase 1 Samuel [2, 36](1-samuel#c2-v36) y nota).
+
+[[448]](#rn-448){:#n-448} [??, 21](#c??-v21) El segundo hemistiquio dice en el griego: No te enajenes a ninguna carne, es decir, no renuncies a tu autoridad ni a tu propiedad en favor de otro. Véase [22, 6](#c22-v6) y nota; 32, 26.
+
+[[449]](#rn-449){:#n-449} [??, 23](#c??-v23) En todas tus cosas mantén la superioridad: Conserva tu dominio sobre tus bienes para no quedar a merced de los demás. "Pase como acomodación verbal el sentido de: *Procura ser el primero en todas las obras*" (Cardenal Gomá, Biblia y Predicación p. 173).
+
+[[450]](#rn-450){:#n-450} [??, 25](#c??-v25) ss. En Proverbios [29, 21](proverbios#c29-v21) y nota, se explican estas sabias normas, que a primera vista parecen duras, pero que están llenas de caridad y sabiduría para el verdadero bien de los esclavos de aquel tiempo (v. [30](#c??-v30)). Véase también Proverbios [26, 3](proverbios#c26-v3); [29, 19](proverbios#c29-v19) y notas.
+
+[[451]](#rn-451){:#n-451} [??, 29](#c??-v29) Según Ezequiel [16, 49](ezequiel#c16-v49) la ociosidad fue el vicio de Sodoma, por donde se comprende su depravación. "Así como una tierra que no ha sido sembrada ni plantada, produce toda clase de malas hierbas, así cada vez que el alma nada tiene que hacer se entrega a actos perversos" (San Crisóstomo, Homilía VII in II Corintios).
+
+[[452]](#rn-452){:#n-452} [??, 31](#c??-v31) "Este verso nos muestra otro espíritu, que no es el de la sociedad pagana, aunque todavía no es la voz de San Pablo a Filemón (8-20), ni a los Colosenses ([4, 1](book#c4-v1)), o a los Efesios ([6, 5](book#c6-v5)-9)" (Nácar-Colunga). Fiel: falta en el griego. A costa de tu sangre: locución rabínica; con dinero. O también: exponiendo quizá tu vida para tomarlo prisionero en la guerra (cf. Números [31, 26](numeros#c31-v26); Deuteronomio [21, 10](deuteronomio#c21-v10)).
+
+[[453]](#rn-453){:#n-453} [??, 2](#c??-v2) Persigue al viento: Elocuente locución hebrea, que el Eclesiastés emplea como estribillo para designar la vanidad de las aspiraciones de los hombres. Cf. Eclesiastés [1, 14](eclesiastes#c1-v14) y [17](eclesiastes#c1-v17); [2, 11](book#c2-v11) y [26](book#c2-v26); [4, 4](book#c4-v4) y [16](book#c4-v16); 6, 9, etc.
+
+[[454]](#rn-454){:#n-454} [??, 3](#c??-v3) Los sueños no muestran cosas reales, sino que son fantasmas, quimeras, puras semejanzas de cosas, exceptuando los casos en que Dios se manifiesta en ellos (v. [6](#c??-v6)). La imagen... puesta delante: esto es, la del espejo que parece tan real y sabemos que no lo es (Proverbios [27, 19](proverbios#c27-v19)). Recordemos el admirable símil de Santiago [1, 23](santiago#c1-v23).
+
+[[455]](#rn-455){:#n-455} [??, 5](#c??-v5) Las adivinaciones erróneas: como las practican los embusteros para engañar a los supersticiosos. Había legión de ellos, especialmente en Egipto. Véase Éxodo cap. [7](exodo#c7) ss.
+
+[[456]](#rn-456){:#n-456} [??, 6](#c??-v6) Dios se manifiesta a veces a los hombres por medio de sueños, pero no sin darse a conocer en forma indudable (Génesis [20, 3](genesis#c20-v3); [37, 5](genesis#c37-v5); [41, 1](genesis#c41-v1); Números [12, 16](numeros#c12-v16); 1 Samuel [28, 6](1-samuel#c28-v6); Mateo [1, 20](mateo#c1-v20); [2, 13](mateo#c2-v13) y 19).
+
+[[457]](#rn-457){:#n-457} [??, 8](#c??-v8) "Opone a la falacia de los sueños la certeza de la palabra infalible de Dios" (Vaccari). Tenemos aquí el criterio en materia de profecías: estudiar confiadamente las que Dios nos ofrece en las Sagradas Escrituras, y desconfiar de las de origen privado. Véase [39, 1](#c39-v1); Proverbios [1, 6](proverbios#c1-v6) y notas. "No despreciéis las profecías", dice el Apóstol de los Gentiles, pero añade: "Examinad todas las cosas, y ateneos a lo bueno" (1 Tesalonicenses [5, 20](1-tesalonicenses#c5-v20)). "Dios nos ha dado ya en la revelación pública reconocida por la Iglesia, en la Escritura y en la Tradición, todos las verdades que necesitamos para nuestra salvación y para nuestra santificación. Si necesitásemos algo más, Dios nos lo hubiese dado ya también. El centro de nuestra vida espiritual no puede ser otro que Jesucristo, y tal como nos lo presenta la Iglesia católica en el Evangelio" (P. Stachlin, Razón y Fe, julio-agosto 1949, p. 97 s.).
+
+[[458]](#rn-458){:#n-458} [??, 9](#c??-v9) Cf. [4, 18](#c4-v18); Sabiduría [3, 5](sabiduria#c3-v5) y notas; Santiago [1, 2](santiago#c1-v2)-4 y [12](santiago#c1-v12); 1 Pedro [4, 12](1-pedro#c4-v12); [5, 8](1-pedro#c5-v8) s.
+
+[[459]](#rn-459){:#n-459} [??, 11](#c??-v11) Este versículo es propio de la Vulgata. Sobre el valor ascético de la tentación véase Santiago [1, 2](santiago#c1-v2) s.; Tobías [12, 13](tobias#c12-v13); 2 Corintios [12, 7](2-corintios#c12-v7); 1 Pedro [1, 6](1-pedro#c1-v6). En la tentación se prueba la virtud, así como en la llama se purifica el oro. "Cuando sois tentados, dice San Ambrosio, sabed que se os prepara la corona inmortal."
+
+[[460]](#rn-460){:#n-460} [??, 12](#c??-v12) Palabras significa en el hebreo también cosas, hechos, acontecimientos. Aquí tal vez se pone en vez de costumbres.
+
+[[461]](#rn-461){:#n-461} [??, 14](#c??-v14) Texto oscuro. Es buscado, etc.: El texto griego dice: Se mantiene vivo el espíritu de los que temen al Señor. Es decir, vive por la gracia que se da a los que buscan, temen y aman a Dios. Cf. Mateo [7, 7](mateo#c7-v7); Salmo [102, 11](salmos#c102-v11) y 13 y notas.
+
+[[462]](#rn-462){:#n-462} [??, 16](#c??-v16) ¡No temer por nada! Incomparable promesa de serenidad y paz, que se hace desde esta vida a los amigos de Dios. Véase Salmo [22, 4](salmos#c22-v4); 111, 7 s.; Proverbios [3, 23](proverbios#c3-v23) ss.; [28, 1](proverbios#c28-v1); 1 Pedro [3, 14](1-pedro#c3-v14).
+
+[[463]](#rn-463){:#n-463} [??, 19](#c??-v19) Le temen: en griego: le aman (Proverbios [1, 7](proverbios#c1-v7) y nota). Véase la preciosa declaración de Dios en Isaías [66, 2](isaias#c66-v2).
+
+[[464]](#rn-464){:#n-464} [??, 21](#c??-v21) ss. Irrisiones: Vemos aquí cuan terrible cosa, y cuan insensata, es pretender burlarse de Dios obsequiándole con lo que Él abomina, ya se trate de obras (Juan [16, 2](juan#c16-v2)) o de doctrina (Sabiduría [9, 10](sabiduria#c9-v10) y nota). No acepta los dones de los impíos (v. [23](#c??-v23)): Cf. 2 Macabeos [9, 13](2-macabeos#c9-v13) sobre la oración de Antíoco, a la cual faltaba rectitud.
+
+[[465]](#rn-465){:#n-465} [??, 25](#c??-v25) Hombre sanguinario: San Juan aplica esta misma idea al que odia a su hermano (1 Juan [3, 15](1-juan#c3-v15)). Aquí la vemos aplicada a los que quitan al pobre el sustento o no le pagan el jornal. La Sagrada Escritura inculca enérgicamente la obligación de pagar con puntualidad el salario de los obreros e intima a los amos refractarios los más graves castigos. Cf. Levítico [19, 13](levitico#c19-v13); Deuteronomio [24, 14](deuteronomio#c24-v14); Tobías [4, 15](tobias#c4-v15); Santiago [5, 4](santiago#c5-v4).
+
+[[466]](#rn-466){:#n-466} [??, 27](#c??-v27) Imagen de la dualidad que existe en el hipócrita de corazón doble (27, 25; Sabiduría [1, 5](sabiduria#c1-v5) y nota; Mateo [12, 25](mateo#c12-v25)). "Tú pides y haces pedir a Dios por los sacerdotes alguna gracia, mas el pobre oprimido por ti, pide al Señor que vengue los agravios que le haces. ¿Piensas que Dios te oirá a ti y no al pobre?" (Páramo).
+
+[[467]](#rn-467){:#n-467} [??, 30](#c??-v30) s. He aquí la triste situación del alma que no sale de la vía purgativa. El Nuevo Testamento la pinta aún más grave (Lucas [11, 24](lucas#c11-v24) ss.; Hebreos [6, 4](hebreos#c6-v4) ss.; 2 Pedro [2, 20](2-pedro#c2-v20) ss.), pues puede llegar a la apostasía (Hebreos [10, 26](hebreos#c10-v26) y [31](hebreos#c10-v31)). Un remedio que Dios señala y la Iglesia proclama para llegar a la vía unitiva del amor que libra del pecado, es la vía iluminativa de la sabiduría que viene de la Palabra de Dios (véase el gran misterio que Jesús revela en Juan [17, 3](juan#c17-v3) y [17](juan#c17-v17)), mediante la cual el Espíritu Santo transforma el corazón del hombre. Véase Salmo [18, 8](salmos#c18-v8); 118, 11 y notas; 1 Reyes [8, 46](1-reyes#c8-v46); 1 Juan [2, 4](1-juan#c2-v4); [3, 6](1-juan#c3-v6); [4, 4](1-juan#c4-v4)-8.
+
+[[468]](#rn-468){:#n-468} [??, 1](#c??-v1) ss. "Es interesante esta sección por el concepto espiritual que nos da del culto divino, muy en armonía con el Salmo [50, 8](salmos#c50-v8)-15" (Nácar-Colunga). Sobre las normas que siguen véase [34, 21](#c34-v21) ss.; 1 Samuel [15, 22](1-samuel#c15-v22); Salmo [4, 6](salmos#c4-v6); Isaías [1, 10](isaias#c1-v10)-20; Jeremías [7, 3](jeremias#c7-v3); [26, 13](jeremias#c26-v13); Oseas [6, 6](oseas#c6-v6); Mateo [9, 13](mateo#c9-v13) y notas.
+
+[[469]](#rn-469){:#n-469} [??, 5](#c??-v5) El v. [3](#c??-v3) anticipa este concepto que muestra hasta dónde llega la misericordia de Dios que computa como reparación el simple cumplimiento del deber. Véase Salmo [50, 11](salmos#c50-v11) y 19; Proverbios [12, 12](proverbios#c12-v12) y notas.
+
+[[470]](#rn-470){:#n-470} [??, 6](#c??-v6) s. Véase Éxodo [23, 15](exodo#c23-v15); [34, 20](exodo#c34-v20); Deuteronomio [16, 16](deuteronomio#c16-v16). La Ley de Moisés comportaba la obligación de ofrecer víctimas, todas ellas acompañadas de justicia, obediencia y misericordia, como acabamos de ver. "Los justos son amigos de Dios; por el lazo de la caridad y de las virtudes le hablan familiarmente; y Él les oye y les atiende" (San Gregorio).
+
+[[471]](#rn-471){:#n-471} [??, 8](#c??-v8) Engrasa el altar: Es la justicia, o sea la rectitud de corazón, lo que hace el sacrificio pingüe y agradable a Dios.
+
+[[472]](#rn-472){:#n-472} [??, 11](#c??-v11) ss. Dios ama al que da con alegría (2 Corintios [9, 7](2-corintios#c9-v7)). Véase Tobías [4, 9](tobias#c4-v9); Hebreos [13, 17](hebreos#c13-v17); Filemón [14](filemon#v14). Siete veces más (v. [13](#c??-v13)): Jesús va hasta ofrecer el céntuplo (Mateo [19, 29](mateo#c19-v29); Marcos [10, 30](marcos#c10-v30)). Cf. Salmo [111, 9](salmos#c111-v9) y nota.
+
+[[473]](#rn-473){:#n-473} [??, 14](#c??-v14) s. Sobre las víctimas defectuosas véase Levítico [22, 21](levitico#c22-v21); Deuteronomio [15, 21](deuteronomio#c15-v21); sobre bienes adquiridos por medios ilegales, 34, 21 ss. y nota; sobre la acepción de personas, Deuteronomio [10, 17](deuteronomio#c10-v17); 2 Crónicas [19, 7](2-cronicas#c19-v7); Job [34, 19](job#c34-v19); Sabiduría [6, 8](sabiduria#c6-v8); Hechos [10, 34](hechos#c10-v34); Romanos [2, 11](romanos#c2-v11); Gálatas [2, 6](galatas#c2-v6); Colosenses [3, 25](colosenses#c3-v25).
+
+[[474]](#rn-474){:#n-474} [??, 17](#c??-v17) ss. Véase las palabras de Jesús en Lucas [18, 7](lucas#c18-v7) ss. y las de Santiago ([1, 27](book#c1-v27)).
+
+[[475]](#rn-475){:#n-475} [??, 21](#c??-v21) La oración del humilde traspasará las nubes, etc. Y no se apartará hasta que la mire el Altísimo. De todo lo que la Biblia dice de la oración, es este el rasgo más consolador. La humildad da alas a la oración; sin las alas de la humildad la oración no puede levantarse, porque Dios resiste a los soberbios y da su gracia a los humildes (Santiago [4, 6](santiago#c4-v6)). La oración del justo, dice San Agustín, es la llave del cielo; la oración sube, y la misericordia de Dios baja. Cf. Salmo [21, 25](salmos#c21-v25); [50, 18](book#c50-v18); [101, 18](book#c101-v18).
+
+[[476]](#rn-476){:#n-476} [??, 22](#c??-v22) s. Vemos cómo también las naciones serán juzgadas. Alude especialmente a los enemigos del pueblo judío, como se ve en la oración del capítulo siguiente. Véase Salmo [109, 5](salmos#c109-v5) s. y nota.
+
+[[477]](#rn-477){:#n-477} [??, 24](#c??-v24) De Adán: de los hombres herederos de su pecado. Falta en el texto original.
+
+[[478]](#rn-478){:#n-478} [??, 26](#c??-v26) De la tribulación; o sea, de la opresión (de Israel). Sobre la hermosa figura de la lluvia, véase Salmo [142, 1](salmos#c142-v1) y nota.
+
+[[479]](#rn-479){:#n-479} [??, 1](#c??-v1) Para comprender esta plegaria por el pueblo de Israel, hay que tener presente, como observa Crampón, que fue escrita después de la vuelta de Babilonia, por lo cual no puede referirse a aquel cautiverio, sino que en el tiempo en que se escribió el Eclesiástico (dos siglos antes de Jesucristo), los israelitas de las diez tribus, y también muchos judíos continuaban dispersos entre las naciones paganas, y aun los de Palestina estaban sometidos a opresores extranjeros, principalmente a los reyes de Siria y Egipto, continuando luego su dependencia con la ocupación de Jerusalén bajo Pompeyo (63 a. C). Así se estableció la opresión romana que regía en tiempo de Jesús, y que se consumó luego, como Él mismo lo predijo (Lucas [19, 43](lucas#c19-v43) y [21, 6](lucas#c21-v6); Mateo [24, 2](mateo#c24-v2); Marcos [13, 2](marcos#c13-v2)), con la destrucción de Jerusalén y del Templo por Vespasiano y Tito el año 70, y la dispersión de los judíos que durará hasta su conversión total (Romanos [11, 26](romanos#c11-v26)). Los vv. [1](#c??-v1) a 16 se rezan en Laudes de Sábado, y en la Misa votiva por la Propagación de la fe se llega hasta el v. [19](#c??-v19), siendo admirable cómo la Santa Iglesia hace suya la oración de Israel, así como en la Misa "contra paganos" se reza la oración de Mardoqueo (Ester [13, 88](ester#c13-v88) ss.). Cf. Salmo [101, 29](salmos#c101-v29) y nota.
+
+[[480]](#rn-480){:#n-480} [??, 2](#c??-v2) Las naciones: los gentiles. Es de notar que el Eclesiástico no pide el exterminio de los pueblos paganos, opresores de Israel, sino su conversión y santificación, y la manifestación de Dios entre ellos. "De dos maneras se manifiesta Dios en los hombres: en forma positiva y negativa. En los suyos por Su presencia, en los pecadores por Su ausencia; en los suyos por su santificación, en los pecadores por su castigo. Los suyos, son el Sí de Dios, los pecadores el No. Cuando no unimos nuestro sí con el de Dios, frustramos Sus designios" (Elpis).
+
+[[481]](#rn-481){:#n-481} [??, 4](#c??-v4) s. "Dios ha mostrado su santidad en Israel al castigar sus pecados sujetándolo al dominio extranjero. Con librarlo ahora, mostraría su poder en los gentiles, castigándolos por el mal hecho a Israel y a su religión" (Vaccari).
+
+[[482]](#rn-482){:#n-482} [??, 6](#c??-v6) ss. Los prodigios, hechos al librar a Israel de Egipto y del cautiverio babilónico. San Bernardo aplica este pasaje a la Encarnación del Verbo, diciendo: "Señor, añadid otra maravilla a vuestras maravillas; renovad vuestros prodigios y cambiadlos; pues vuestros antiguos milagros están como olvidados y despreciados por su número y continuación. Es verdad que el acto de levantarse y ponerse el sol, la fecundidad de la tierra y el cambio de las estaciones son milagros, grandes milagros, pero los vemos tantas veces, que no nos fijamos en ellos. Renovad vuestros milagros, cambiad vuestras maravillas." Y Dios lo hizo así "En Jesucristo y en María Dios hizo prodigios desconocidos en los siglos; ha trastornado el orden del mundo y de todas las cosas. Una mujer concibe a un Hijo, hombre por su ciencia; niño por la edad, Verbo eterno por su persona. Dios por su naturaleza, nacido de una Virgen en el tiempo, lleno de gracias, teniendo el dulce nombre de Jesús y siendo el Salvador. ¡Cuántos milagros en este gran misterio de la Encarnación!" (Homilía. IV en la Vigilia de la Natividad).
+
+[[483]](#rn-483){:#n-483} [??, 10](#c??-v10) El sentido es, según el hebreo: Apresura el término y haz llegar la fecha establecida: Vaccari lo explica diciendo: "El término de la opresión: el tiempo establecido en tus decretos para dar la salud final a tu pueblo (ideas y expresiones tomadas del mesianismo profético). Cf. Daniel [8, 19](daniel#c8-v19); [9, 25](daniel#c9-v25); [11, 27](daniel#c11-v27)-35.
+
+[[484]](#rn-484){:#n-484} [??, 13](#c??-v13) En hebreo la segunda parte dice: y dales la posesión como antiguamente. Se refiere a "la posesión de la tierra prometida, como antiguamente, cuando tenían su dominio absoluto, independiente" (Vaccari). A raíz del cautiverio asirio las diez tribus del reino de Israel, cuya capital fue Samaria, vivían en la dispersión entre los gentiles, de donde no volvieron; y de las dos tribus de Judá gran parte había dejado su país y el resto sufría las vejaciones de reyes paganos. Sobre la reunión de las doce tribus, véase Salmo [105, 47](salmos#c105-v47) y nota; Ezequiel [16, 53](ezequiel#c16-v53); [20, 40](ezequiel#c20-v40); [37, 15](ezequiel#c37-v15)-23; 39, 25 ss.; Jeremías [3, 18](jeremias#c3-v18); [31, 1](jeremias#c31-v1) y 31 (citado en Hebreos [8, 8](hebreos#c8-v8)); 33, 14 ss.; Isaías [27, 13](isaias#c27-v13); Zacarías [8, 13](zacarias#c8-v13) etc.
+
+[[485]](#rn-485){:#n-485} [??, 14](#c??-v14) Has tratado como a primogénito tuyo. En hebreo: lo llamaste (Bover-Cantera: apellidaste) primogénito tuyo, Cf. Éxodo [4, 22](exodo#c4-v22) y nota.
+
+[[486]](#rn-486){:#n-486} [??, 15](#c??-v15) Sobre Jerusalén véase [24, 15](#c24-v15) y nota.
+
+[[487]](#rn-487){:#n-487} [??, 17](#c??-v17) El primer miembro dice en hebreo: Da testimonio a la primera de tus obras. "La primera de las obras de Dios en dignidad e importancia era la elección de Israel con las consiguientes prerrogativas y las proféticas promesas de un espléndido porvenir" (Vaccari).
+
+[[488]](#rn-488){:#n-488} [??, 18](#c??-v18) El Eclesiástico alude aquí, como en 48, 10, a las profecías sobre la restauración de Israel. Cf. Salmo 113B, 1 s. y nota; Jeremías [30, 3](jeremias#c30-v3); [31, 31](jeremias#c31-v31)-36; Oseas [3, 4](oseas#c3-v4)-5; Amós [9, 14](amos#c9-v14) ss.; Miqueas [4, 6](miqueas#c4-v6) s.; Zacarías [8, 22](zacarias#c8-v22) s., 14, 8 ss.
+
+[[489]](#rn-489){:#n-489} [??, 19](#c??-v19) La bendición que dio Aarón: la versión hebrea: tu favor.
+
+[[490]](#rn-490){:#n-490} [??, 23](#c??-v23) El hombre es el que ha de proceder con precaución en la elección de su futura esposa, mientras que la doncella ha de casarse con el elegido de sus padres. Se refiere a las costumbres de Oriente. Hoy, desgraciadamente, los padres ejercen poca influencia en este importantísimo asunto. Reflexionen los jóvenes sobre esta enseñanza divina infalible, y, reconociendo sabiamente la falta de luces propias en esa edad inexperta, no procedan, sin consejo de padres o prudentes, a comprometer su corazón por pasajeros impulses juveniles en un asunto en que se juega la vida entera, y aun tal vez la eternidad. Si en materia de negocios consultan, no pueden creer que en esta otra puede seguirse la simple inclinación que suele ser puramente sensual, aunque lleve el dulce nombre de amor. Sobre la mujer ejemplar véase Proverbios [31, 10](proverbios#c31-v10) ss. y notas.
+
+[[491]](#rn-491){:#n-491} [??, 24](#c??-v24) Un afecto superior a todos: Esto nos explica por qué Dios eligió en el Cantar de los Cantares la forma de un epitalamio: porque nada puede darnos idea de su infinito amor tanto como ese afecto que es tan intenso en el hombre. "El solo pensar que Jesús siente hacia nosotros esa benevolencia sin límite, ese atractivo y esa gama de afectos que mueven el corazón de un enamorado, basta para llenarnos de felicidad. Pero hay que creerlo de veras."
+
+[[492]](#rn-492){:#n-492} [??, 25](#c??-v25) En hebreo: Si a esto (a la belleza), añade suavidad de lenguaje, su marido no tiene igual entre los hombres.
+
+[[493]](#rn-493){:#n-493} [??, 28](#c??-v28) Según el hebreo y el griego es a la inversa: ¿quién se fía de un ladrón, etc.? Pues así es el que no tiene casa, etc. Aconseja el matrimonio, que entre los hebreos revestía especial importancia (Jueces [11, 35](jueces#c11-v35) y nota). Jesús y San Pablo descubren otro camino para los llamados que aspiran a lo mejor (Mateo [19, 10](mateo#c19-v10)-12; 1 Corintios [7, 7](1-corintios#c7-v7) ss.; 31 ss.).
+
+[[494]](#rn-494){:#n-494} [??, 5](#c??-v5) Fina ironía: El escudo, en vez de la espada, pues no le importa defender al amigo sino protegerse a sí mismo.
+
+[[495]](#rn-495){:#n-495} [??, 6](#c??-v6) En hebreo: No te olvides de tu compañero en el combate, y no le pases por alto en el reparto del botín.
+
+[[496]](#rn-496){:#n-496} [??, 8](#c??-v8) ss. Todo el que es consultado, esto es, muy pocos tienen la humildad de declararse incompetentes para aconsejar. Además, mientras tú crees que te aconsejan por tu bien, lo harán según su interés, y aun te dirán que vas bien cuando vas mal, y te pondrán tropiezos, espiando luego tu caída para aprovecharse de ella.
+
+[[497]](#rn-497){:#n-497} [??, 12](#c??-v12) ss. Ironía. Si no quieres ser defraudado, no hables con ciertas personas sobre ciertas cosas que son ajenas a su competencia u opuestas a su espíritu.
+
+[[498]](#rn-498){:#n-498} [??, 15](#c??-v15) s. ¡Precioso consejo! Descubrir un alma así es el mayor bien de la vida. Dios no lo negará al que se lo pide con rectitud. Véase [25, 2](#c25-v2); [6, 35](#c6-v35) y notas. Ejemplo de esto es la unión que San Pablo tenía con Timoteo (Filipenses [2, 19](filipenses#c2-v19) ss.).
+
+[[499]](#rn-499){:#n-499} [??, 17](#c??-v17) ss. Un corazón de buen consejo: Debe notarse que, según toda la economía doctrinal de la Biblia, esto solo puede referirse al hombre espiritual, y en manera alguna cabe mirarlo como un consejo de confiar en sí mismo a la manera de los estoicos, como si nuestra naturaleza no estuviese depravada. Véase 2 Corintios [11, 14](2-corintios#c11-v14) s.; 1 Juan [2, 20](1-juan#c2-v20) s. y [27](1-juan#c2-v27); 4, 13; Salmo [93, 11](salmos#c93-v11) y nota. El v. [20](#c??-v20) lo aclara todo al confirmar que, a cuanto hagamos o pensemos, debe precederlo la palabra de Dios, a la cual David llama antorcha de mis pies (Salmo [118, 105](salmos#c118-v105) y nota). Así podía San Pablo invocar el testimonio de su propia conciencia "por el Espíritu Santo" (Romanos [9, 1](romanos#c9-v1)).
+
+[[500]](#rn-500){:#n-500} [??, 19](#c??-v19) "Agregar la oración a los consejos, sean exteriores o interiores; en efecto, Dios es el mejor de todos los consejeros" (Fillion).
+
+[[501]](#rn-501){:#n-501} [??, 21](#c??-v21) ss. No vale nada: Tal puede ser el caso de uno que tenga el don de profetizar, como un carisma dado por Dios en beneficio de otras almas, y no sepa aprovecharlo para la propia (Mateo [23, 3](mateo#c23-v3); 1 Corintios [9, 27](1-corintios#c9-v27)). El cuadro opuesto se halla en los vv. [25](#c??-v25) ss., que encarecen el gran valor de la sabiduría, tanto en sí misma cuanto para el apostolado (Daniel [12, 3](daniel#c12-v3); 1 Corintios [14, 12](1-corintios#c14-v12) ss.). Los vv. [23](#c??-v23) s., son un paréntesis sobre la vaciedad de los sabios según el mundo. Véase Kempis III, 43.
+
+[[502]](#rn-502){:#n-502} [??, 27](#c??-v27) Colmado de bendiciones, porque el sabio ve las cosas así como son en sí mismas (San Bernardo), y lleva a otros al conocimiento de Dios, quien es la fuente y el fin de toda sabiduría.
+
+[[503]](#rn-503){:#n-503} [??, 28](#c??-v28) Véase [36, 13](#c36-v13) y [18](#c36-v18). Se refiere a los innumerables días prometidos a Israel por los profetas (Tobías [13, 12](tobias#c13-v12); Jeremías [33, 17](jeremias#c33-v17)-26; Ezequiel [37, 28](ezequiel#c37-v28); Oseas [2, 19](oseas#c2-v19), etc.), para mostrar que, no obstante la fugacidad de nuestra vida, la memoria del sabio no perecerá. Véase Salmo [111, 7](salmos#c111-v7); 101, 24 s. y nota.
+
+[[504]](#rn-504){:#n-504} [??, 30](#c??-v30) ss. Todo el pasaje se refiere a la moderación en los alimentos. Se ha de usar la comida por necesidad, no por placer (San Ambrosio). Los excesos de la mesa embrutecen al hombre y le hacen incapaz para entender y atender las cosas de Dios (Romanos [13, 13](romanos#c13-v13)). "Sed sobrios y vigilad, porque vuestro enemigo, el demonio, anda girando como león rugiente alrededor de vosotros" (1 Pedro [5, 8](1-pedro#c5-v8)).
+
+[[505]](#rn-505){:#n-505} [??, 2](#c??-v2) De Dios viene toda medicina: en griego: la curación o la ciencia de curar. El honor debido al médico, se funda en que es instrumento de Dios, como lo es también el poder civil (Romanos [13, 1](romanos#c13-v1)). El nombre del ángel Rafael, que curó a Tobías, significa en hebreo: medicina de Dios. Cf. v. [4](#c??-v4) s.
+
+[[506]](#rn-506){:#n-506} [??, 5](#c??-v5) Dios endulzó las aguas de Mará por medio de un madero (Éxodo [15, 23](exodo#c15-v23) s.). De lo cual se sigue que las cosas creadas, como las medicinas, plantas, etc., están dotadas de virtudes que han recibido del Creador. Los grandes efectos producidos por causas muy humildes y pequeñas, como las dosis homeopáticas, son cosa muy conforme a la Biblia. Cf. Ezequiel [47, 12](ezequiel#c47-v12); Apocalipsis [22, 2](apocalipsis#c22-v2).
+
+[[507]](#rn-507){:#n-507} [??, 7](#c??-v7) s. La última parte del v. [7](#c??-v7) pertenece al v. [8](#c??-v8). El sentido es: gracias o esos remedios volverá la salud y no desaparecerán las creaturas de Dios, porque su paz se extiende sobre la tierra (Salmo [144, 9](salmos#c144-v9)). El concepto de bendición ha de aplicarse a las creaturas, no a la tierra como tal. Cf. Génesis [3, 17](genesis#c3-v17); Romanos [8, 19](romanos#c8-v19) ss.
+
+[[508]](#rn-508){:#n-508} [??, 9](#c??-v9) s. Texto que debería estar a la vista de los enfermos en todos los hospitales. El doctor Fritz Lachmann, profesor de la Universidad Hebrea de Jerusalén, hace notar que los médicos no eran conocidos en Israel en los primitivos tiempos de fe, y que la primera vez que aparece el título de "rofé", médico, se refiere a simples embalsamadores (Génesis [50, 2](genesis#c50-v2)). La enfermedad era mirada como un anuncio de la muerte (1 Reyes [15, 23](1-reyes#c15-v23); 2 Crónicas [16, 12](2-cronicas#c16-v12) y notas). La Legislación de Moisés sobre la lepra o "zaraat" tenía más bien carácter social (Levítico caps. [13](levitico#c13) y [14](levitico#c14)), y esta plaga solía mirarse como un castigo de Dios (Números 12; Deuteronomio [24, 8](deuteronomio#c24-v8) s.) y era asunto de incumbencia sacerdotal (Deuteronomio [17, 8](deuteronomio#c17-v8)). Ruega al Señor... apártate del pecado, porque la primera causa del desequilibrio de la salud física es el desorden moral traído por el pecado (cf. Génesis [3, 16](genesis#c3-v16)-19).
+
+[[509]](#rn-509){:#n-509} [??, 11](#c??-v11) En memoria, como dice Moisés en Levítico [2, 2](levitico#c2-v2): "para recuerdo y olor suavísimo", esto es, para hacer presente tu petición ante Dios.
+
+[[510]](#rn-510){:#n-510} [??, 13](#c??-v13) El texto original dice: Hay un tiempo en que el éxito está en sus manos (Bover-Cantera); hay ocasiones en que logra acertar (Nácar-Colunga); es decir, no siempre, como se ve en Marcos [5, 26](marcos#c5-v26).
+
+[[511]](#rn-511){:#n-511} [??, 14](#c??-v14) El médico, el farmacéutico y el enfermero, han de saber que no solo de ellos depende la curación del enfermo. Por lo cual deben rogar a que Dios ayude su arte y su técnica, así como también el enfermo ha de acudir a la oración, la mejor medicina en todas las enfermedades (v. [9](#c??-v9)). Dios mismo nos muestra que de Él vienen la enfermedad y la salud (Deuteronomio [32, 39](deuteronomio#c32-v39); Job [5, 18](job#c5-v18)) y promete que Él quitará las pestilencias del pueblo por la oración y el arrepentimiento (2 Crónicas [7, 13](2-cronicas#c7-v13) s.). El primer enfermo (no leproso) curado que aparece en la Biblia es el rey Ezequías (siglo VIII a. C., por obra de un milagro (IV Reyes 20; Isaías 38).
+
+[[512]](#rn-512){:#n-512} [??, 15](#c??-v15) Caerá en manos del médico. Los Libros históricos de la Biblia, narran, con sorpresa, que el rey Asá, sufriendo una dolorosa enfermedad, ni aun en su dolencia buscó al Señor sino a los médicos 2 Crónicas [16, 12](2-cronicas#c16-v12)), como confirmado que antes que estos hay que buscar a Dios. La providencia del Padre Celestial, para no tener que condenar en la vida futura (cf. Lucas [16, 25](lucas#c16-v25)), envía pruebas que purifican, o castiga al pecador con una sensible o larga enfermedad, y aun con la muerte, como hizo con los del Diluvio (1 Pedro [3, 20](1-pedro#c3-v20); [4, 6](1-pedro#c4-v6); 1 Corintios [5, 5](1-corintios#c5-v5)).
+
+[[513]](#rn-513){:#n-513} [??, 16](#c??-v16) ss. Este es, sin duda, el origen del luto. Los judíos eran muy expresivos en las manifestaciones del dolor.
+
+[[514]](#rn-514){:#n-514} [??, 20](#c??-v20) Texto difícil. El sentido parece ser que la tristeza ha de pasar cuando llevan el cadáver al sepulcro, porque nuestra vida depende del estado de nuestro corazón.
+
+[[515]](#rn-515){:#n-515} [??, 22](#c??-v22) No se vuelve: Se deduce de aquí la falacia del espiritismo. Cf. Isaías [8, 19](isaias#c8-v19) s. No ayudarás a él; se refiere al muerto en sentido material, porque no tiene ningún provecho de tu tristeza.
+
+[[516]](#rn-516){:#n-516} [??, 23](#c??-v23) Palabras que nos dicen nuestros muertos; muy apropiadas para un epitafio. Hugo de San Víctor observa que la Escritura no dice mañana, sino hoy, ya que muchos mueren cada día y nadie está cierto de vivir el día de mañana. Los romanos ponían: "Hodie mihi; cras tibi." El refrán popular expresa, a la inversa, lo que hemos de pensar los vivos: "Hoy por ti, mañana por mí."
+
+[[517]](#rn-517){:#n-517} [??, 24](#c??-v24) Es el mayor argumento para consolar al que de veras ama: saber que la persona amada está mejor que aquí abajo, y aun que se la puede favorecer con oraciones (2 Macabeos [12, 43](2-macabeos#c12-v43)).
+
+[[518]](#rn-518){:#n-518} [??, 25](#c??-v25) De aquí la fórmula de muchos santos: "Vacare Deo", dedicarse a Dios, adherir a Dios, disfrutar de Dios. Es el ocio santo, que suele escandalizar al mundo; "la buena parte" que eligió María (Lucas [10, 42](lucas#c10-v42)) y que permite escuchar las palabras que nos ha dicho Dios (39, 1; Isaías [30, 15](isaias#c30-v15); Salmo [1, 1](salmos#c1-v1) ss.). San Gregorio recuerda a los que han de dirigir almas, que no podrán hacerlo sin larga meditación de las Escrituras. Véase 2 Timoteo [2, 4](2-timoteo#c2-v4).
+
+[[519]](#rn-519){:#n-519} [??, 26](#c??-v26) ss. La dificultad que tienen para adquirir la sabiduría los que están aferrados a los negocios o trabajos temporales, se muestra en repetidas expresiones: "pone su gloria" (v. [26](#c??-v26)), "aplica su corazón" (v. [27](#c??-v27)); "tiene su corazón atento" (v. [28](#c??-v28)), etc. Es lo qué enseña Jesús al decirnos que nuestro corazón estará allí donde está nuestro tesoro. Marta no podrá alcanzar el privilegio de María, mientras piense que su propia actividad es lo mejor. Lo enseña también Jesús en la parábola del vino nuevo (Lucas [5, 37](lucas#c5-v37) ss.). En cambio, si los humildes artesanos ponen su corazón en conocer las palabras de Dios, sepan que Él revela a los pequeños lo que oculta a los sabios (Lucas [10, 21](lucas#c10-v21)).
+
+[[520]](#rn-520){:#n-520} [??, 35](#c??-v35) ss. Considerando que las muchas ocupaciones temporales obstaculizan la sabiduría (27, 1 y nota) y aun pueden hacer muy difícil la salvación (Lucas [18, 25](lucas#c18-v25); Santiago [5, 1](santiago#c5-v1); 1 Timoteo [6, 9](1-timoteo#c6-v9)), el sumo acierto consiste en entregarse de propósito al estudio de la sabiduría revelada en las Sagradas Escrituras, como se ve en 39, 1 ss. Para que no temamos empobrecernos con esto, Jesús hace la asombrosa promesa de Mateo [6, 33](mateo#c6-v33): "Buscad primero el reino de Dios y su justicia y todo lo demás se os dará por añadidura."
+
+[[521]](#rn-521){:#n-521} [??, 38](#c??-v38) Moral: El latín dice: disciplina: el hebreo y el griego: justicia. La palabra moral es de origen latino (de mores: costumbres) y no figura en la Biblia.
+
+[[522]](#rn-522){:#n-522} [??, 39](#c??-v39) Aplicando, etc.: En el griego y el hebreo estas palabras encabezan el cap. 39 y se refieren, inversamente de la Vulgata, al sabio de que va a tratarse en adelante.
+
+[[523]](#rn-523){:#n-523} [??, 1](#c??-v1) He aquí el concepto que Dios tiene del verdadero sabio, bien diferente del que tiene el mundo. Es aquel que medita las Sagradas Escrituras y dedica su tiempo al estudio de los Profetas. Véase [7, 40](#c7-v40); [18, 24](#c18-v24); 34, 8; Salmo [118, 162](salmos#c118-v162); Proverbios [1, 6](proverbios#c1-v6) y notas; Isaías [21, 12](isaias#c21-v12); [34, 16](isaias#c34-v16); Sabiduría [8, 5](sabiduria#c8-v5); Ester [11, 12](ester#c11-v12); 1 Tesalonicenses [5, 20](1-tesalonicenses#c5-v20); Apocalipsis [1, 3](apocalipsis#c1-v3), etc. La Sagrada Escritura es un océano sin fondo. La profundidad de tus Escrituras, Señor, es admirable, exclama San Agustín; no pueden considerarse sino con temor, temor de respeto y temor de amor. En la Sagrada Escritura, dice San Gregorio, nada el humilde cordero, y se ahoga el orgulloso elefante, es decir, los pequeños y humildes entienden mejor la palabra de Dios que los que presumen de su ciencia y cultura (cf. Mateo [11, 25](mateo#c11-v25); Lucas [10, 21](lucas#c10-v21)). Papías, discípulo de San Juan y Obispo dé Hierápolis, hizo grandes viajes y gastó muchísimo dinero para recoger de la boca de los discípulos de Jesús todas las palabras del Redentor que no están en el Evangelio; y llenó cinco libros de los cuales desgraciadamente se han conservado solamente unos pocos fragmentos. También San Jerónimo, el Doctor Máximo en Sagradas Escrituras, hizo viajes a Constantinopla y a Alejandría, para ilustrarse y buscar soluciones a las dificultades que se le ofrecían en la interpretación de los textos bíblicos. En Constantinopla se entrevistó con San Gregorio Nacianceno, y en Alejandría con Dídimo.
+
+[[524]](#rn-524){:#n-524} [??, 2](#c??-v2) s. Parábolas, la forma literaria en que los sabios y profetas presentaban las enseñanzas más importantes y que usaba el mismo Jesucristo, es reconocida como el mejor método de enseñar cosas espirituales, porque las cosas que no se ven necesitan de imágenes y figuras concretas, tomadas de la vida del pueblo, de la naturaleza o de la historia, que las hagan "visibles" y comprensibles. Las parábolas o semejanzas son, por decirlo así, el lenguaje de lo invisible. De ahí la importancia trascendental que tienen en la enseñanza religiosa. El Proverbio (v. [3](#c??-v3)) es una parábola abreviada, una semejanza en miniatura.
+
+[[525]](#rn-525){:#n-525} [??, 6](#c??-v6) ss. Estos versículos figuran en la Epístola del Común de Doctores.
+
+[[526]](#rn-526){:#n-526} [??, 9](#c??-v9) La verdadera sabiduría es fruto de la oración (Santiago [1, 5](santiago#c1-v5); [3, 17](santiago#c3-v17)). Santo Tomás de Aquino solía interrumpir su trabajo y pasar a la oración, cuando sentía que le faltaban luces.
+
+[[527]](#rn-527){:#n-527} [??, 11](#c??-v11) He aquí el lema del predicador, según la fórmula de Santo Tomás: "Transmitir a otros lo contemplado en la oración." Cf. Proverbios [1, 20](proverbios#c1-v20).
+
+[[528]](#rn-528){:#n-528} [??, 12](#c??-v12) El pescador Pedro, dice San Crisóstomo, resplandeció aun después de su muerte, con un fulgor más brillante que el sol.
+
+[[529]](#rn-529){:#n-529} [??, 15](#c??-v15) Si descansare; o sea, pasando a mejor vida. Las expresiones "descansar" y "dormir" significaban ya en la antigüedad el "sueño" de la muerte. De ahí el nombre de cementerio que los primeros cristianos daban a las necrópolis. Cementerio viene del verbo griego "koimasthai", que significa dormir.
+
+[[530]](#rn-530){:#n-530} [??, 16](#c??-v16) Me siento poseído, etc. En el texto griego: estoy henchido como luna llena. ¡Magnífica plenitud del Espíritu Santo! A veces el tiempo no es propicio para estas explosiones del celo, y entonces debemos, como dice San Pablo, ser moderados para con los hombres, pero siempre podemos conservar ese sagrado entusiasmo para con Dios, cuyo exceso de amor por nosotros nos urge a corresponderle (2 Corintios [5, 13](2-corintios#c5-v13) s.).
+
+[[531]](#rn-531){:#n-531} [??, 17](#c??-v17) Una voz: textualmente: en una vos dice (el Espíritu). Estos líricos acentos son recordados en la Liturgia de la Virgen, en cuyo Magníficat (Lucas [1, 46](lucas#c1-v46) ss.) parece resonar un eco de estas alabanzas.
+
+[[532]](#rn-532){:#n-532} [??, 22](#c??-v22) Alusión al paso del mar Rojo (Éxodo [14, 21](exodo#c14-v21); [15, 8](exodo#c15-v8)). Lo mismo en el v. [29](#c??-v29).
+
+[[533]](#rn-533){:#n-533} [??, 23](#c??-v23) ss. Preciosa enseñanza sobre la Providencia, y sobre la Ley de amor que la gobierna. Véase [18, 5](#c18-v5) ss.; Romanos [8, 28](romanos#c8-v28).
+
+[[534]](#rn-534){:#n-534} [??, 27](#c??-v27) Su bendición es como un río que inunda: La bondad de Dios es verdaderamente un río inmenso que sale del trono del Altísimo y corre hasta el centro de la tierra, y todo lo riega, fecundiza y vivifica. Corre sin cesar y penetra también en el alma que, más que la naturaleza, está sedienta del riego de la divina gracia. Corre a través de los siglos y nos inunda con las aguas que incesantemente salen de la Cruz, para limpiarnos del pecado.
+
+[[535]](#rn-535){:#n-535} [??, 30](#c??-v30) Jesús nos confirma esta bondad del Padre, que no excluye de sus bienes ni aun a los que son malos. Véase Mateo [5, 45](mateo#c5-v45); Lucas [6, 35](lucas#c6-v35).
+
+[[536]](#rn-536){:#n-536} [??, 31](#c??-v31) Es notable cómo en estos alimentos se contienen, según la medicina moderna, cuantas, proteínas, hidratos de carbono, grasas, sales y vitaminas necesita el hombre.
+
+[[537]](#rn-537){:#n-537} [??, 32](#c??-v32) Véase 2 Samuel [22, 26](2-samuel#c22-v26); Salmo [17, 26](salmos#c17-v26). El vino es un ejemplo: tonifica a los sobrios y daña a los ebrios.
+
+[[538]](#rn-538){:#n-538} [??, 34](#c??-v34) s. Según el griego y el hebreo los vv. [33](#c??-v33) y [34](#c??-v34) se refieren a los vientos. En el tiempo de la consumación (de que habla San Pedro en Hechos [3, 20](hechos#c3-v20) s.; 2 Pedro [3, 11](2-pedro#c3-v11) ss., y San Pablo en 1 Corintios [3, 13](1-corintios#c3-v13); Efesios [1, 10](efesios#c1-v10); 1 Tesalonicenses [5, 3](1-tesalonicenses#c5-v3), etc.), todas las creaturas serán instrumentos para castigar a los enemigos de Dios (Sabiduría [5, 18](sabiduria#c5-v18)-21 y notas). Libres ya de la corrupción a que hoy están sujetas, contra su voluntad, por causa del hombre (Génesis [3, 17](genesis#c3-v17) s.), participarán de la gloria de los hijos de Dios (Romanos [8, 19](romanos#c8-v19) ss.), y todas ellas alabarán a su Creador (Salmo [144, 10](salmos#c144-v10) y nota).
+
+[[539]](#rn-539){:#n-539} [??, 38](#c??-v38) Meditado: a la luz de la fe y bajo la inspiración del Espíritu Santo, que destinaba este Libro a formar parte de la Sagrada Biblia. La simple razón jamás habría bastado para producir este monumento de sabiduría, que penetra también en lo profético.
+
+[[540]](#rn-540){:#n-540} [??, 39](#c??-v39) s. Todas las cosas creadas salieron buenas de manos del Creador (Génesis [1, 4](genesis#c1-v4), 10, 25, etc.). Por eso, no las critique el hombre, pues él es el culpable de que hoy pese una maldición sobre ellas (Génesis [3, 17](genesis#c3-v17)). San Teófilo (Apología 2, 17) dice a este respecto: "Cuando el hombre vuelva a aquella que era su naturaleza, y no peque más, también las fieras volverán a su antigua mansedumbre." Cf. Isaías [11, 6](isaias#c11-v6); [65, 25](isaias#c65-v25); Oseas [2, 18](oseas#c2-v18).
+
+[[541]](#rn-541){:#n-541} [??, 1](#c??-v1) Consecuencia de la naturaleza caída que heredamos. El carácter universal de estas miserias debe servirnos de consuelo (1 Pedro [5, 9](1-pedro#c5-v9)), junto con la "bienaventurada esperanza" (Tito [2, 12](tito#c2-v12) s.; Santiago [5, 7](santiago#c5-v7) ss.). En nuestro libro sobre Job y el problema del dolor hemos tratado detenida-mente esta materia.
+
+[[542]](#rn-542){:#n-542} [??, 2](#c??-v2) Notemos a este respecto la indecible felicidad de los que hoy vivimos bajo la Ley de la Gracia. El miedo a la muerte cede en el cristiano a la perspectiva de que Jesús vendrá para juzgar a los vivos y a los muertos. Véase [41, 1](#c41-v1) y nota; 2 Pedro [3, 10](2-pedro#c3-v10); Lucas [21, 28](lucas#c21-v28); 1 Tesalonicenses [4, 13](1-tesalonicenses#c4-v13)-17; Filipenses [3, 20](filipenses#c3-v20) s.; 1 Corintios [15, 51](1-corintios#c15-v51) ss. (texto griego); Job [7, 1](job#c7-v1) ss.; [14, 1](job#c14-v1) ss. "Los justos, dice San Agustín, se arman de paciencia para vivir, y encuentran delicias en la muerte. La Iglesia hace orar a los sacerdotes todos los días el "Nunc dimittis": ahora, Señor, despides a tu siervo" (Lucas [2, 29](lucas#c2-v29) ss.).
+
+[[543]](#rn-543){:#n-543} [??, 6](#c??-v6) s. La miseria del hombre es tal que ni aún durante el sueño llega a librarse de ella.
+
+[[544]](#rn-544){:#n-544} [??, 8](#c??-v8) No hay peor suplicio que los remordimientos de la mala conciencia. La Biblia nos lo muestra, desde el caso de Caín (Génesis 4), hasta el suicidio de Judas. Un notable escritor francés, Ernesto Hello, señala el contraste entre este remordimiento, sin esperanza, y el arrepentimiento, o contrición del Hijo Pródigo. Cf. Isaías [66, 2](isaias#c66-v2); Lucas [15, 20](lucas#c15-v20) ss.
+
+[[545]](#rn-545){:#n-545} [??, 11](#c??-v11) Véase [41, 13](#c41-v13); Génesis [3, 19](genesis#c3-v19).
+
+[[546]](#rn-546){:#n-546} [??, 12](#c??-v12) s. Se acabarán. Véase 2 Pedro [3, 13](2-pedro#c3-v13); Isaías [65, 17](isaias#c65-v17); [66, 22](isaias#c66-v22); Salmo [71, 12](salmos#c71-v12) y nota. Cf. Proverbios [17, 23](proverbios#c17-v23); Isaías [5, 23](isaias#c5-v23); [33, 15](isaias#c33-v15); Ezequiel [13, 19](ezequiel#c13-v19); Amós [2, 6](amos#c2-v6), etc.
+
+[[547]](#rn-547){:#n-547} [??, 14](#c??-v14) Se alegrará el que acepta el cohecho, pero perecerá con el dinero de iniquidad. Otros entienden que se alegrará el que sabe abrir su mano con generosidad (Deuteronomio [15, 7](deuteronomio#c15-v7) s.).
+
+[[548]](#rn-548){:#n-548} [??, 15](#c??-v15) Harán ruido como raíces viciadas. El texto original es más claro y dice que las raíces de los malvados están sobre roca escarpada, es decir que no pueden extenderse ni tienen agua.
+
+[[549]](#rn-549){:#n-549} [??, 18](#c??-v18) El texto original de este versículo dice: Una vida con vino y licores es dulce, pero a ambas cosas sobrepuja el que halle un tesoro (la sabiduría). Sobre el vino véase [31, 35](#c31-v35); Salmo [103, 15](salmos#c103-v15); Proverbios [31, 4](proverbios#c31-v4) y notas.
+
+[[550]](#rn-550){:#n-550} [??, 23](#c??-v23) Magnífico elogio del matrimonio, considerado como la más perfecta forma de la amistad. La experiencia demuestra, empero, que esta no existe si la unión de los cónyuges no se funda en la unidad de espíritu y en la caridad, sino solamente en los fugaces atractivos humanos. Véase [6, 16](#c6-v16); [25, 2](#c25-v2) y notas.
+
+[[551]](#rn-551){:#n-551} [??, 24](#c??-v24) Es de admirar con gozo esta divina promesa, según la cual el que practica la misericordia no necesita de auxilios humanos, pues el mismo Dios se anticipará a prodigárselos. Véase [29, 15](#c29-v15); Proverbios [16, 6](proverbios#c16-v6); Eclesiastés [11, 1](eclesiastes#c11-v1).
+
+[[552]](#rn-552){:#n-552} [??, 29](#c??-v29) ss. Vigorosa condenación de la mendicidad. Claro está que no se refiere a la virtud evangélica de la pobreza, tan alabada por Cristo como despreciada por el mundo, sino al vicio de los que hacen del pedir una profesión, a veces más lucrativa que el trabajo por la falta de discernimiento de parte de los que dan. Cf. [25, 4](#c25-v4) y nota.
+
+[[553]](#rn-553){:#n-553} [??, 1](#c??-v1) ss. ¡Luminosa meditación! Comentando este pasaje dice el Doctor Místico: "Les es amarga su memoria; porque como aman mucho la vida de este siglo y poco la del otro, temen mucho la muerte. Pero el alma que ama a Dios, más vive en la otra vida que en esta, porque más vive el alma donde ama que donde anima, y así tiene en poco esta vida temporal." Si la muerte duele en la proporción a lo que se deja, feliz del que guarda su corazón sin enterrarlo en lo que perece. "Es doble muerte la del hombre rico; pues su alma debe separarse, no solamente del cuerpo sino también de las riquezas, a las cuales amaba como a su cuerpo" (San Crisóstomo). Sobre la esperanza cristiana véase (v. [3](#c??-v3) s.) que la muerte es dulce al hombre necesitado y decrépito. Pero mucho más dulce es la muerte para el que ama a Dios y tiene ansias de desatar todas las ataduras terrenales y estar con Cristo, "lo cual es, sin comparación, mejor" (Filipenses [1, 23](filipenses#c1-v23)). En Lucas [12, 4](lucas#c12-v4) Jesús enseña a no temer la muerte.
+
+[[554]](#rn-554){:#n-554} [??, 7](#c??-v7) Diversamente traducido. Bover-Cantera vierte: No hay reprensión por la vida en el scheol, y agrega en la nota "que en el scheol no caben ya reproches, acusación y cargo de la vida vivida. Cf. Eclesiastés [9, 10](eclesiastes#c9-v10)." Según Nácar-Colunga dice el Eclesiástico que en la otra vida ya no habrá disputas sobre la duración de la vida.
+
+[[555]](#rn-555){:#n-555} [??, 13](#c??-v13) Cf. Génesis [3, 19](genesis#c3-v19). En tierra se convertirá: En griego: volverá de la tierra a la tierra. En el hebreo: de la nada a la nada. De la maldición a la perdición: "¡Espantosa suerte! caer desde las manos de la maldición en los brazos de la perdición eterna." (Gentilini).
+
+[[556]](#rn-556){:#n-556} [??, 14](#c??-v14) s. Véase Proverbios [22, 1](proverbios#c22-v1); Eclesiastés [7, 2](eclesiastes#c7-v2) y notas. San Crisóstomo enseña que una reputación duradera no se adquiere por medio de grandes monumentos, columnas y títulos, sino con virtudes heroicas, y principalmente con la caridad y la limosna, porque todo esto es vano y caduco, pero las virtudes son algo duradero y estable.
+
+[[557]](#rn-557){:#n-557} [??, 17](#c??-v17) Jesús lo confirma en Marcos [4, 21](marcos#c4-v21); Lucas [8, 16](lucas#c8-v16), etc., añadiendo que en su doctrina no hay ninguna sabiduría esotérica o secreta que no pueda llegar a todas las almas.
+
+[[558]](#rn-558){:#n-558} [??, 21](#c??-v21) ss. Enumera a continuación una serie de cosas malas de las cuales hay que avergonzarse. Véase en el próximo capítulo las obras de las cuales el hombre no ha de avergonzarse. Hay en todo esto un admirable código de conducta individual, social y política.
+
+[[559]](#rn-559){:#n-559} [??, 23](#c??-v23) En el lugar donde mores. En el texto griego (avergüénzate) del robo en el lugar donde habitas.
+
+[[560]](#rn-560){:#n-560} [??, 24](#c??-v24) Comer con los codos encima del pan: quiere decir: yo no doy nada a nadie. Expresión gráfica del egoísmo.
+
+[[561]](#rn-561){:#n-561} [??, 27](#c??-v27) Cf. Mateo [5, 28](mateo#c5-v28). No solicites a su criada, o sea, como interpreta Scío, no la trates con demasiada familiaridad.
+
+[[562]](#rn-562){:#n-562} [??, 28](#c??-v28) Véase [19, 7](#c19-v7) y nota.
+
+[[563]](#rn-563){:#n-563} [??, 2](#c??-v2) Dios nos enseña, al mismo tiempo que la más blanda caridad con las personas, una absoluta firmeza en la doctrina, aun sabiendo que por ella hemos de ser objeto de burla (Gálatas [2, 5](galatas#c2-v5)). ¡Ay del que se avergonzare de Jesucristo! Véase Mateo [24, 10](mateo#c24-v10); [26, 31](mateo#c26-v31); Marcos [8, 38](marcos#c8-v38); Lucas [7, 23](lucas#c7-v23); Romanos [9, 33](romanos#c9-v33).
+
+[[564]](#rn-564){:#n-564} [??, 3](#c??-v3) En el texto griego: (No te avergüences) por cuentas con compañeros y pasajeros ni por particiones de herencia y bienes. Es decir, la amistad no impide que arregles con tus amigos las cuentas, porque como dice el refrán, cuentas claras conservan la amistad, o como dice otro adagio: cuentas claras honran caras.
+
+[[565]](#rn-565){:#n-565} [??, 5](#c??-v5) El primer miembro puede traducirse (con el griego). (No te avergüences) de no hacer distinción en la venta y con los mercaderes, es decir, de no hacer fraude. Sobre el castigo corporal como medida conveniente en la educación, véase [22, 6](#c22-v6); [30, 1](#c30-v1) y nota. Dios asimila en esto los siervos a los propios hijos.
+
+[[566]](#rn-566){:#n-566} [??, 6](#c??-v6) Textualmente: Sobre la mala mujer bueno es el sello.
+
+[[567]](#rn-567){:#n-567} [??, 8](#c??-v8) En el griego: (No te avergüences) de corregir al anciano que es sospechoso de liviandad.
+
+[[568]](#rn-568){:#n-568} [??, 9](#c??-v9) s. Las hijas solían ser casadas por el padre, el que por consiguiente tenía la responsabilidad por la formación y educación de ellas, y aun por la felicidad del futuro matrimonio.
+
+[[569]](#rn-569){:#n-569} [??, 13](#c??-v13) Así de la mujer la malicia del hombre. En el texto griego: así de una mujer la malicia de la otra.
+
+[[570]](#rn-570){:#n-570} [??, 15](#c??-v15) Las enseñanzas de la Sabiduría terminan aquí con un nuevo y estupendo himno de alabanzas al Señor por las maravillas de la creación como obra de la divina Palabra. El sabio va recorriéndolas una tras otra hasta el fin del cap. 43. La conservación del mundo es una creación continua. "Semejante conservación equivale a una creación de cada instante. Así como al ponerse el sol desaparecen los rayos que despedía alrededor suyo, de la misma manera caería el mundo en la nada de que fue sacado, si Dios cesase de obrar. Es lo que nos dice el Rey Profeta. Por la palabra del Señor se fundaron los cielos, y por el espíritu de su boca se formó todo su concierto y belleza (Salmo [32, 6](salmos#c32-v6))." Cf. Salmo [18, 2](salmos#c18-v2)-7; Baruc [3, 35](baruc#c3-v35).
+
+[[571]](#rn-571){:#n-571} [??, 16](#c??-v16) "Pensamiento magnífico. Todo lo que el sol contempla todos los días en su carrera gigantesca, está lleno de la gloria de Dios" (Fillion).
+
+[[572]](#rn-572){:#n-572} [??, 19](#c??-v19) Las señales de los tiempos: los astros (Génesis [1, 14](genesis#c1-v14)), que señalan día y noche y las estaciones del año. El sentido es: lo pasado y lo venidero, lo visible y lo invisible ([33, 8](book#c33-v8) s.). Dios hace gala muchas veces de ser el Único que conoce lo futuro y que nos lo revela. Véase Juan [16, 13](juan#c16-v13); 1 Pedro [1, 11](1-pedro#c1-v11) s.; Apocalipsis [1, 1](apocalipsis#c1-v1).
+
+[[573]](#rn-573){:#n-573} [??, 25](#c??-v25) Véase [33, 15](#c33-v15) y nota.
+
+[[574]](#rn-574){:#n-574} [??, 26](#c??-v26) ¿Quién se saciará de contemplarla? Las delicias que experimentamos al contemplar la obra de Dios, aumentan el apetito de poseerlo y contemplarlo a Él mismo eternamente. Preguntado en el momento de su muerte Santo Tomás, sobre si necesitaba algo, respondió: "No necesito nada, porque pronto lo tendré todo y gozaré del bien supremo y único."
+
+[[575]](#rn-575){:#n-575} [??, 1](#c??-v1) Es este uno de los pasajes, relativamente escasos, en que se presenta a Dios como soberano autor y fuente de la belleza (cf. Salmo [95, 6](salmos#c95-v6) y nota), ¡Qué invitación para contemplar las maravillas del crepúsculo y de la aurora, etc., que el Divino Padre prepara cada día para nosotros, y que tan poco solemos aprovechar y agradecer, prefiriendo casi siempre las pobres obras del arte humano!
+
+[[576]](#rn-576){:#n-576} [??, 2](#c??-v2) Le anuncia: glorifica al Señor. Véase Salmo [18, 2](salmos#c18-v2) ss. y notas.
+
+[[577]](#rn-577){:#n-577} [??, 6](#c??-v6) ss. En hebreo la voz iarej (luna) significa también mes. La luna indicaba a los antiguos los meses y los años, y a los israelitas también las fechas religiosas (Números [28, 11](numeros#c28-v11); 1 Samuel [20, 5](1-samuel#c20-v5) y [24](1-samuel#c20-v24)). Hoy todavía la fecha de la fiesta de Pascua se rige por la luna. Véase [24, 35](#c24-v35); Salmo [80, 4](salmos#c80-v4); 103, 19 y notas, por donde se ve qué interés esto tiene para el calendario.
+
+[[578]](#rn-578){:#n-578} [??, 9](#c??-v9) Un ejército: las estrellas, que muchas veces son llamadas "milicia celestial". Cf. Génesis [2, 1](genesis#c2-v1); Deuteronomio [17, 3](deuteronomio#c17-v3); Isaías [34, 4](isaias#c34-v4); Jeremías [8, 2](jeremias#c8-v2); Sofonías [1, 5](sofonias#c1-v5), etc.
+
+[[579]](#rn-579){:#n-579} [??, 11](#c??-v11) El Santo: Dios. La descripción de las maravillas de la creación tiene su paralelo en los Salmos. Véase especialmente los Salmos [8, 18](salmos#c8-v18), 103, 106, 148. Véase allí las notas.
+
+[[580]](#rn-580){:#n-580} [??, 12](#c??-v12) San Buenaventura ve en el arco iris figurado a Cristo, y dice; "Así como el arco natural tiene su origen en una nube llena de rocío al ser atravesada por el rayo recto, quebrado y reflejo del sol, del mismo modo, y en realidad, Cristo, Sol de justicia, es causa y origen de todo conocimiento humano... porque Él, en cuanto Verbo encarnado, es origen de la fe, origen del conocimiento racional, iluminando el entendimiento, y origen de la contemplación, traspasando el afecto al Padre" (Sermón en la fiesta de la Anunciación de la Virgen).
+
+[[581]](#rn-581){:#n-581} [??, 17](#c??-v17) Ábrego es el nombre del viento que sopla entre poniente y mediodía.
+
+[[582]](#rn-582){:#n-582} [??, 21](#c??-v21) s. Descripción poética de la naturaleza del agua, de la nieve y del hielo. Este se asemeja a una loriga de manera que el agua parece cubierta como con una coraza.
+
+[[583]](#rn-583){:#n-583} [??, 23](#c??-v23) s. Habla del verdor de los montes que se marchita, como se ve señaladamente en los ardientes veranos de Palestina y Egipto (véase v. [4](#c??-v4) donde parecería aludir a la extraordinaria fuerza del sol de montaña, que hoy se ha descubierto en los rayos ultravioletas). Contra ese ardor manda Dios las nubes y el rocío que lo atemperan (v. [24](#c??-v24)), como aquella nube que acompañó a Israel en el desierto. Véase Salmo [104, 39](salmos#c104-v39) y nota.
+
+[[584]](#rn-584){:#n-584} [??, 26](#c??-v26) Véase Salmo [106, 23](salmos#c106-v23) ss.
+
+[[585]](#rn-585){:#n-585} [??, 29](#c??-v29) En griego es más breve y expresivo: Él es el todo. Así dice San Pablo que lo veremos al final, cuando hasta el Hijo "quedará sujeto al que le sujetó todas las cosas, a fin de que en todas las cosas Dios sea todo" (1 Corintios [15, 28](1-corintios#c15-v28)). Por las Sagradas Escrituras sabemos que Él está dando a todos la vida, el aliento y todas las cosas (Hechos [17, 25](hechos#c17-v25)) y que "dentro de Él vivimos, nos movemos y existimos" (ibíd. 28). La suma de cuanto se puede decir: según el texto griego es más bien: el resumen de este discurso. Hoy, gracias al Nuevo Testamento sabemos del Padre mucho más que del Creador. Los misterios antes ocultos (Efesios [3, 9](efesios#c3-v9); Colosenses [1, 26](colosenses#c1-v26)) se nos revelaron en Cristo, enviado y don del Padre, qué nos mereció el hacernos hijos como Él (Juan [1, 12](juan#c1-v12)).
+
+[[586]](#rn-586){:#n-586} [??, 30](#c??-v30) ss. "Cuanto puedas, tanto atrévete, pues Él es mayor que toda alabanza, y no eres capaz de alabarlo bastante" (Santo Tomás, en el himno eucarístico Lauda Sion). "El Señor es grande y digno de suma alabanza; su grandeza es insondable", dice el Real Profeta en el Salmo 144 (v. [3](#c??-v3)). "Por más que se diga, se vea y se sepa de Dios, esta vista, estas palabras y estas ciencias no son, en realidad, lo que una gota de agua en el océano" (San Cipriano. Quod idola non sunt dii).
+
+[[587]](#rn-587){:#n-587} [??, 1](#c??-v1) Desde aquí hasta el cap. 50 v. [26](#c??-v26) se agregan los elogios de los varones ilustres del pueblo de Dios. Su fin es mostrar cuántas y cuan grandes cosas la Sabiduría de Dios obró en ellos y por ellos, para que la gloria sea dada toda a Él, único a quien pertenece. Véase Hechos [14, 2](hechos#c14-v2); [15, 12](hechos#c15-v12); Efesios [2, 9](efesios#c2-v9); Salmo [20, 6](salmos#c20-v6); 148, 13 y notas. Sobre este pasaje tenemos un fragmento de Orígenes que dice: "Así como el sol, la luna y todos los astros del firmamento brillan constantemente a los ojos de todas las creaturas que están debajo del cielo, así también las señales de la virtud de los santos y sus generosos combates resplandecen maravillosamente, y siempre ante todo el mundo, y dan a todos la regla del bien y el ejemplo de la piedad y de la santidad." Los vv. [1](#c??-v1)-15 forman la Epístola de la Misa Común de Confesores Pontífices.
+
+[[588]](#rn-588){:#n-588} [??, 3](#c??-v3) Como profetas que eran; "porque anunciaban misterios grandes, y no solo de paso, sino con espíritu verdaderamente profético, lo que Dios interiormente les inspiraba" (Scío). Quiere decir que, si los patriarcas eran profetas, tenemos que corregir la opinión, muy común, de que el oficio principal del profeta consistiera en anunciar acontecimientos futuros. Profeta es, como dice el nombre, el que habla en nombre de Dios, hoy diríamos, el que predica la palabra de Dios, o como lo define San Pablo, el que edifica, exhorta y consuela (1 Corintios [14, 3](1-corintios#c14-v3)). De ahí que el mismo apóstol diga a los corintios: "Codiciad el don de la profecía" (1 Corintios [14, 39](1-corintios#c14-v39)). Según esto, todo predicador y misionero que anuncia la palabra de Dios sin restricción y sin acomodación, y la anuncia siempre y en toda su amplitud, es un profeta. ¡Ojalá haya muchos profetas en sentido paulino!
+
+[[589]](#rn-589){:#n-589} [??, 5](#c??-v5) V. g.: los Salmos, que tenían melodías, y los otros cánticos que se hallan en la Biblia. Véase [47, 10](#c47-v10) ss.; 1 Reyes [4, 32](1-reyes#c4-v32); 1 Crónicas [15, 19](1-cronicas#c15-v19); 2 Crónicas [7, 6](2-cronicas#c7-v6); [35, 15](2-cronicas#c35-v15); Esdras [10, 24](esdras#c10-v24); Nehemías [12, 35](nehemias#c12-v35). Este amor al canto litúrgico se ve también en San Pablo (Efesios [5, 19](efesios#c5-v19)).
+
+[[590]](#rn-590){:#n-590} [??, 6](#c??-v6) Pacíficos: Recordemos la conducta de Abel (Génesis 4), de Abrahán con su codicioso sobrino Lot (Génesis [13, 9](genesis#c13-v9) ss.), de Isaac (Génesis [26, 17](genesis#c26-v17) ss.), de Jacob (Génesis [32, 13](genesis#c32-v13) ss.), de Moisés (Números [12, 3](numeros#c12-v3)).
+
+[[591]](#rn-591){:#n-591} [??, 9](#c??-v9) Puede entenderse de los que se olvidaron de Dios, y por eso no eran dignos de ser mencionados en las Escrituras.
+
+[[592]](#rn-592){:#n-592} [??, 12](#c??-v12) Una sucesión santa: un linaje temeroso de Dios. En las alianzas: las que Dios hizo con ellos.
+
+[[593]](#rn-593){:#n-593} [??, 16](#c??-v16) Alude a Génesis [5, 24](genesis#c5-v24). Véase Hebreos [11, 5](hebreos#c11-v5). Los Santos Padres trasmiten en sus escritos la misma tradición, según la cual Henoc (cf. [49, 16](#c49-v16)), vendrá con Elías (cf. [48, 10](#c48-v10)) para predicar, aquel a los gentiles y este a los judíos, si bien no todos coinciden en que ellos sean los dos testigos de Apocalipsis [11, 3](apocalipsis#c11-v3). Véase Judas [14](judas#v14).
+
+[[594]](#rn-594){:#n-594} [??, 17](#c??-v17) s. Instrumento de reconciliación de los hombres con Dios. Noé fue en esto figura de Jesucristo. El v. [18](#c??-v18) muestra hasta qué punto Dios hizo valer esa mediación (Génesis [6, 1](genesis#c6-v1)-9, 17). También este pasaje es usado en el Común de Confesores Pontífices.
+
+[[595]](#rn-595){:#n-595} [??, 19](#c??-v19) Véase Génesis [8, 21](genesis#c8-v21); [9, 11](genesis#c9-v11).
+
+[[596]](#rn-596){:#n-596} [??, 20](#c??-v20) Sobre Abrahán véase Hebreos [11, 8](hebreos#c11-v8) ss.; Génesis [12, 1](genesis#c12-v1); [17, 19](genesis#c17-v19); [25, 10](genesis#c25-v10) y notas. Padre de muchas gentes: Así le llama también San Pablo, señalando que este nombre le fue dado por haber creído y esperado contra toda esperanza humana (Romanos [4, 3](romanos#c4-v3) y [18](romanos#c4-v18)).
+
+[[597]](#rn-597){:#n-597} [??, 21](#c??-v21) En su carne: es decir, en la circuncisión, con la cual fue confirmado el pacto entre Dios y Abrahán. Fue hallado fiel, cuando el Señor le mandó sacrificar a su hijo Isaac (Génesis [15, 18](genesis#c15-v18); [17, 10](genesis#c17-v10) ss.; [22, 1](genesis#c22-v1) ss.).
+
+[[598]](#rn-598){:#n-598} [??, 22](#c??-v22) Gloria en su descendencia: Prometiéndole que de su familia nacerá el Mesías (Génesis [22, 15](genesis#c22-v15) ss.). Véase sobre esta promesa el verso final del Magníficat según el texto griego (Lucas [1, 55](lucas#c1-v55)).
+
+[[599]](#rn-599){:#n-599} [??, 23](#c??-v23) De mar a mar: desde el Mediterráneo hasta el mar Muerto. El río: Éufrates. Es la promesa que recuerda la Virgen en Lucas [1, 55](lucas#c1-v55). Cf. Salmo [131, 11](salmos#c131-v11); Isaías [41, 8](isaias#c41-v8).
+
+[[600]](#rn-600){:#n-600} [??, 24](#c??-v24) Véase Génesis [17, 19](genesis#c17-v19); [26, 3](genesis#c26-v3)-5; [26, 24](genesis#c26-v24).
+
+[[601]](#rn-601){:#n-601} [??, 26](#c??-v26) Le dio la herencia (Génesis [28, 13](genesis#c28-v13) s.; [32, 8](genesis#c32-v8) s.) si bien no la recibió en vida, pues, como observan los Santos Padres, tuvo que emigrar a Egipto. (Génesis [42, 1](genesis#c42-v1); [43, 1](genesis#c43-v1); [46, 1](genesis#c46-v1) ss.).
+
+[[602]](#rn-602){:#n-602} [??, 1](#c??-v1) Los vv. [1](#c??-v1)-6 se usan en la Epístola de las Misas de San José y del Común de Abades.
+
+[[603]](#rn-603){:#n-603} [??, 2](#c??-v2) Semejante a los santos, es decir, igual en gloria a los santos patriarcas Abrahán, Isaac y Jacob. Las horrendas plagas: con que Dios castigó a los egipcios (Éxodo [8, 31](exodo#c8-v31); [9, 33](exodo#c9-v33); [10, 18](exodo#c10-v18) s.).
+
+[[604]](#rn-604){:#n-604} [??, 3](#c??-v3) s. Véase Éxodo cap. [3](exodo#c3); [33, 18](book#c33-v18) ss.; [34, 5](book#c34-v5) ss.; Números [12, 3](numeros#c12-v3) y [7](numeros#c12-v7). Por su fe: Jesús nos enseña que Dios nos santifica mediante la verdad (Juan [17, 3](juan#c17-v3) y [17](juan#c17-v17)).
+
+[[605]](#rn-605){:#n-605} [??, 5](#c??-v5) Le hizo entrar en la nube, cuando en el monte Sinaí le entregó las tablas de la Ley (Éxodo [20, 21](exodo#c20-v21); [24, 15](exodo#c24-v15) ss.).
+
+[[606]](#rn-606){:#n-606} [??, 8](#c??-v8) Un pacto eterno; en hebreo: un estatuto perpetuo (según la versión de Vaccari). Véase Éxodo [29, 9](exodo#c29-v9); Números [25, 13](numeros#c25-v13).
+
+[[607]](#rn-607){:#n-607} [??, 9](#c??-v9) ss. Describe los vestidos sagrados que usaba el Sumo Sacerdote. Véase Éxodo cap. [28](exodo#c28) y 39; Sabiduría [18, 24](sabiduria#c18-v24) y nota.
+
+[[608]](#rn-608){:#n-608} [??, 12](#c??-v12) Las palabras: "de varón sabio, dotado de verdadera prudencia", han de traducirse (según Crampón): del racional de juicio (con los) Urim y Tummim. El racional o pectoral era la prenda que el Sumo Sacerdote llevaba sobre el pecho, y que contenía los Urim y Tummim, por medio de los cuales solía consultar a Dios. Véase Éxodo [28, 30](exodo#c28-v30) y nota; Levítico [8, 8](levitico#c8-v8). Cf. [33, 3](#c33-v3) y nota.
+
+[[609]](#rn-609){:#n-609} [??, 18](#c??-v18) Alude a la consagración de Aarón (Levítico cap. [8](levitico#c8)). Le llenó las manos, dándole partes de los sacrificios (Levítico [8, 25](levitico#c8-v25) ss.). Llenar las manos es sinónimo de consagrar. Véase Éxodo [28, 41](exodo#c28-v41) y notas; Levítico [8, 12](levitico#c8-v12), etc.
+
+[[610]](#rn-610){:#n-610} [??, 19](#c??-v19) Eterno: en cuanto este sacerdocio era figura del de Jesucristo, único sacerdote sempiterno (Hebreos [7, 21](hebreos#c7-v21) ss.; Salmo [109, 4](salmos#c109-v4) y nota). Véase también v. [8](#c??-v8) y nota.
+
+[[611]](#rn-611){:#n-611} [??, 21](#c??-v21) Los testimonios: la santa Ley de Dios, sus revelaciones y promesas (cf. Salmo [118, 24](salmos#c118-v24), 99, 129, 144, etc.). Los sacerdotes eran responsables por la instrucción religiosa del pueblo y lo son también hoy. "Nuestros padres, dice San Crisóstomo, nos engendran para la vida presente, pero los sacerdotes nos engendran para la vida eterna."
+
+[[612]](#rn-612){:#n-612} [??, 22](#c??-v22) Véase Números [16, 1](numeros#c16-v1)-35.
+
+[[613]](#rn-613){:#n-613} [??, 27](#c??-v27) Véase Números [18, 20](numeros#c18-v20) y [35, 1](numeros#c35-v1) ss. Los sacerdotes y levitas no recibieron parte alguna en la repartición de la tierra prometida, sino que Dios mismo quiso ser su porción y herencia. Porción: en griego: clero. De ahí el nombre de clero para los sacerdotes que han de vivir alejados de los negocios seculares (38, 25 ss. y notas; 2 Timoteo [2, 4](2-timoteo#c2-v4)). El sacerdote desinteresado, bienhechor, desprendido de los bienes de la tierra, atrae las almas y las lleva al cielo. El sacerdote tibio, empero, y el que busca dinero y honores, peca, y su pecado es más grave que el de los laicos, pues su profesión es ocuparse de Dios y de las almas. "No llevéis bolsa ni alforja, ni calzados", dijo Jesús a sus discípulos (Lucas [10, 4](lucas#c10-v4)), es decir, renunciad a la comodidad y a lo que hoy se llama vida burguesa. Esos pocos hombres abnegados llevaron la fe por el mundo entero, dice San Crisóstomo, y exclama: "¡Ved, cuan poco es nuestro valor, y cuan grande nuestra culpable cobardía! Nosotros, tan numerosos, no podemos atraer a las restantes naciones, siendo así que deberíamos bastar para mil mundos" (Homilía III sobre los Hechos).
+
+[[614]](#rn-614){:#n-614} [??, 29](#c??-v29) Esto fue cuando Fineés se levantó contra los israelitas que pecaban con las mujeres madianitas (Números [25, 1](numeros#c25-v1)-13). Véase Salmo [105, 30](salmos#c105-v30) s. y nota. Cf. Números [25, 12](numeros#c25-v12) y nota.
+
+[[615]](#rn-615){:#n-615} [??, 31](#c??-v31) A él y a su linaje: Después de estas palabras, el texto griego y hebreo expresan que la herencia del rey (trono) solo pasa de hijo a hijo, en tanto que la de Aarón (sacerdocio) se extiende a toda su descendencia. Y añaden un apostrofe a los grandes sacerdotes para que bendigan al Señor, y Él ponga sabiduría en sus corazones para gobernar a su pueblo con justicia, etc. Vaccari hace notar que en tiempo del autor (dos siglos a. C.) ellos tenían la supremacía de la nación, habiendo cesado la autoridad civil de la dinastía davídica. Es decir que se había vuelto al tiempo anterior a los reyes, o sea al régimen más teocrático. Y este es el que imperaba, corrompido por los fariseos, en tiempo de Jesús, y aun de San Pablo, como este lo muestra al aplicar en Hechos [23, 1](hechos#c23-v1) ss. el texto de Éxodo [22, 28](exodo#c22-v28). Dios mostró su desagrado cuando el pueblo escogido quiso tener un rey (véase el notable cap. 8 de I Reyes). En cambio Jesús dio las bases para la distinción de ambos poderes, el religioso y el civil (Mateo [22, 21](mateo#c22-v21); Lucas [12, 14](lucas#c12-v14); Juan [18, 36](juan#c18-v36)).
+
+[[616]](#rn-616){:#n-616} [??, 1](#c??-v1) Jesús, hijo de Nave: Josué hijo de Nun, sucesor de Moisés en el gobierno del pueblo y en el espíritu profético (cf. Números [12, 25](numeros#c12-v25) s. y nota). Su nombre significa: Dios es salvador.
+
+[[617]](#rn-617){:#n-617} [??, 2](#c??-v2) Los escogidos de Dios: el pueblo israelita. La herencia: la tierra prometida.
+
+[[618]](#rn-618){:#n-618} [??, 3](#c??-v3) Levantado su brazo; contra la ciudad de Hai. Cf. Josué [8, 26](josue#c8-v26).
+
+[[619]](#rn-619){:#n-619} [??, 5](#c??-v5) ss. Sobre tales milagros véase [48, 26](#c48-v26) y Josué [10, 6](josue#c10-v6) ss.
+
+[[620]](#rn-620){:#n-620} [??, 9](#c??-v9) Josué y Caleb resistieron a los otros diez exploradores y a todo el pueblo que murmuraba contra el Señor (Números [13, 31](numeros#c13-v31)-14, 9).
+
+[[621]](#rn-621){:#n-621} [??, 11](#c??-v11) La montaña: la región montañosa alrededor de Hebrón, la cual dio Josué a Caleb y sus hijos. Véase Josué [14, 10](josue#c14-v10) ss.
+
+[[622]](#rn-622){:#n-622} [??, 13](#c??-v13) Los jueces. que después de muerto Josué juzgaban, o sea, gobernaban, al pueblo de Israel. Sus nombres y proezas se cuentan en el Libro de los Jueces. Este elogio abarca colectivamente a todos ellos, que fueron suscitados por el Señor (Jueces [2, 16](jueces#c2-v16)). No fue pervertido; esto es, no se entregó a la idolatría. Véase Jueces [2, 17](jueces#c2-v17); [8, 27](jueces#c8-v27); Sabiduría [14, 12](sabiduria#c14-v12); Levítico 20, S; Números [15, 39](numeros#c15-v39).
+
+[[623]](#rn-623){:#n-623} [??, 14](#c??-v14) Reverdezcan sus huesos: Llama la atención esta expresión que se repite en 49, 12. Bover-Cantera la explica como fórmula con que se bendecían los cuerpos de los muertos en el Señor. Según Scío se indica y recomienda la esperanza de la futura resurrección.
+
+[[624]](#rn-624){:#n-624} [??, 16](#c??-v16) Samuel ungió a dos reyes: Saúl y David (I Reyes caps. 8-10 y 16).
+
+[[625]](#rn-625){:#n-625} [??, 19](#c??-v19) Cordero inmaculado: en el texto griego: un cordero que aún mamaba. Así se dice en 1 Samuel [7, 9](1-samuel#c7-v9). Samuel ofreció ese cordero cuando los filisteos acometieron a los israelitas en Masfá, y se hace notar que el Señor oyó sus ruegos. Así escucha el Padre Celestial cuanto le pedimos en nombre del Divino Cordero (Juan [15, 16](juan#c15-v16); [16, 23](juan#c16-v23)).
+
+[[626]](#rn-626){:#n-626} [??, 22](#c??-v22) Su ungido: el rey Saúl (1 Samuel [12, 3](1-samuel#c12-v3)). A la manera del santo Profeta, San Pablo hace también ostentación del sumo desinterés que conviene a todo sacerdote, según el mandato expreso de Jesús (Hechos [20, 34](hechos#c20-v34); 1 Corintios [4, 12](1-corintios#c4-v12); 1 Tesalonicenses [2, 9](1-tesalonicenses#c2-v9); 2 Tesalonicenses [3, 8](2-tesalonicenses#c3-v8); Mateo [10, 8](mateo#c10-v8)).
+
+[[627]](#rn-627){:#n-627} [??, 23](#c??-v23) Confirma la realidad de la aparición de 1 Samuel [28, 3](1-samuel#c28-v3)-25, en que Saúl consulta a la pitonisa de Endor y oye la voz del profeta Samuel que le anuncia la derrota y la muerte. "Este sentido sirve para hacer ver que se tenía fe viva de la inmortalidad del alma" (Páramo).
+
+[[628]](#rn-628){:#n-628} [??, 2](#c??-v2) Como la grosura, es decir, la mejor parte de la víctima, la porción que se ofrecía a Dios.
+
+[[629]](#rn-629){:#n-629} [??, 3](#c??-v3) ss. Sobre estas hazañas del joven David léase 1 Samuel [17, 34](1-samuel#c17-v34) y [17, 40](1-samuel#c17-v40) ss.
+
+[[630]](#rn-630){:#n-630} [??, 6](#c??-v6) Porque invocó al Señor: He aquí la razón y el resumen de los grandes privilegios de David y de los elogios extraordinarios que Dios le prodiga (v. [9](#c??-v9)).
+
+[[631]](#rn-631){:#n-631} [??, 7](#c??-v7) Diez mil. Así cantaban las mujeres de Israel atribuyendo a David la victoria sobre los filisteos (1 Samuel [18, 7](1-samuel#c18-v7)).
+
+[[632]](#rn-632){:#n-632} [??, 9](#c??-v9) En todas sus obras: Nótese la elocuencia de este testimonio, que es como una canonización del santo rey, dada por el mismo Espíritu Santo. Ella es confirmada en 49, 5; Hechos [7, 46](hechos#c7-v46) y [13, 22](hechos#c13-v22), en favor de este feliz amigo de Dios, que supo ser pequeño y confiar en Él no obstante su debilidad, y del cual Jesús se complace en llamarse descendiente (Mateo [21, 9](mateo#c21-v9); Lucas [1, 32](lucas#c1-v32); Marcos [11, 10](marcos#c11-v10); Apocalipsis [22, 16](apocalipsis#c22-v16)). Véase también 1 Samuel [13, 14](1-samuel#c13-v14); [16, 13](1-samuel#c16-v13); 1 Reyes [11, 32](1-reyes#c11-v32) y [34](1-reyes#c11-v34); Salmo [88, 21](salmos#c88-v21), etc., y el prólogo al Libro de los Salmos. Con palabras de suma alabanza: Bover-Cantera vierte: exclamando ¡Gloria!
+
+[[633]](#rn-633){:#n-633} [??, 11](#c??-v11) Sobre la organización davídica del canto véase I Paralipómenos cap. 25 y notas.
+
+[[634]](#rn-634){:#n-634} [??, 13](#c??-v13) Véase 2 Samuel [7, 12](2-samuel#c7-v12)-17; [11, 2](2-samuel#c11-v2) ss.; [12, 13](2-samuel#c12-v13); Salmo [17, 51](salmos#c17-v51); 88, 25-30. Para siempre: En Jesucristo descendiente suyo (Lucas [1, 32](lucas#c1-v32); Isaías [9, 7](isaias#c9-v7); Jeremías [23, 5](jeremias#c23-v5) ss.; Daniel [7, 14](daniel#c7-v14); Miqueas [4, 7](miqueas#c4-v7), etc.).
+
+[[635]](#rn-635){:#n-635} [??, 14](#c??-v14) Aquel: su padre David.
+
+[[636]](#rn-636){:#n-636} [??, 15](#c??-v15) Alusión al nombre de Salomón, que significa Pacífico. "En atención a David y sus virtudes, Dios contuvo por algún tiempo a los enemigos de Israel, para que Salomón pudiera reinar en paz" (Fillion).
+
+[[637]](#rn-637){:#n-637} [??, 18](#c??-v18) ss. Véase 1 Reyes [10, 27](1-reyes#c10-v27); 2 Crónicas [1, 15](2-cronicas#c1-v15); [9, 13](2-cronicas#c9-v13) y 27. La abundancia de su riqueza en sabiduría, más preciosa que el oro (cf. [51, 36](#c51-v36)) corría parejas con la opulencia de sus caudales (v. [20](#c??-v20)) que también procedían de aquella (Sabiduría [7, 11](sabiduria#c7-v11)).
+
+[[638]](#rn-638){:#n-638} [??, 21](#c??-v21) Salomón al fin de su vida se entregó a los placeres y fue seducido por mujeres extranjeras, que lo indujeron a la idolatría (1 Reyes [11, 1](1-reyes#c11-v1)-13; Proverbios [31, 3](proverbios#c31-v3)).
+
+[[639]](#rn-639){:#n-639} [??, 23](#c??-v23) Jeroboam, el primer rey de las diez tribus que se separaron de Roboam, hijo de Salomón, era de la tribu de Efraím (1 Reyes [12, 1](1-reyes#c12-v1) ss.).
+
+[[640]](#rn-640){:#n-640} [??, 24](#c??-v24) Los nietos de su escogido: es decir, los descendientes de David, por amor al cual Dios prometió no apartar su misericordia de Salomón. Véase 2 Samuel [7, 13](2-samuel#c7-v13) ss.; Salmo [88, 31](salmos#c88-v31)-38 y notas.
+
+[[641]](#rn-641){:#n-641} [??, 28](#c??-v28) Con el consejo que le habían dado a Roboam los jóvenes amigos (1 Reyes [12, 10](1-reyes#c12-v10) s.). Solo le quedaron fieles las tribus de Judá y Benjamín.
+
+[[642]](#rn-642){:#n-642} [??, 30](#c??-v30) Por sus pecados fue destruido el reino de Israel y sus habitantes fueron conducidos a Asiria en 722 a. C. o sea, 135 años antes del cautiverio de Judá en Babilonia (2 Reyes [17, 6](2-reyes#c17-v6) y nota; 25, 8 ss.).
+
+[[643]](#rn-643){:#n-643} [??, 1](#c??-v1) Como ardientes teas, por el celo en que ardía por el honor de Dios sin temor a los hombres. Elías es siempre el profeta de fuego (v. [3](#c??-v3) y 9), inflamado de santo celo por la causa de Dios (1 Reyes [17, 1](1-reyes#c17-v1); [18, 21](1-reyes#c18-v21) y notas). De ahí que lo persiguiese la envidia (v. [2](#c??-v2)). Véase Juan, 15, 19.
+
+[[644]](#rn-644){:#n-644} [??, 3](#c??-v3) Véase III Reyes cap. 17. Hizo bajar fuego: Dos veces sobre los soldados y una vez en el sacrificio en el monte Carmelo (2 Reyes [1, 9](2-reyes#c1-v9) ss.; 1 Reyes [18, 38](1-reyes#c18-v38)).
+
+[[645]](#rn-645){:#n-645} [??, 5](#c??-v5) s. Véase 1 Reyes [17, 17](1-reyes#c17-v17) ss.; [21, 21](1-reyes#c21-v21); 2 Reyes [1, 4](2-reyes#c1-v4) y [16](2-reyes#c1-v16), etc. En virtud de la palabra del Señor, o sea, el Verbo que es la Vida (Juan [1, 4](juan#c1-v4)) y resucita a los muertos (Juan [5, 21](juan#c5-v21)). ¿Cuánto más no transformará las almas esa Palabra, que es la santidad misma?
+
+[[646]](#rn-646){:#n-646} [??, 7](#c??-v7) Véase 1 Reyes [19, 1](1-reyes#c19-v1) ss. Horeb es sinónimo de Sinaí.
+
+[[647]](#rn-647){:#n-647} [??, 8](#c??-v8) s. Véase 1 Reyes [19, 15](1-reyes#c19-v15) ss.; 2 Reyes [9, 1](2-reyes#c9-v1) ss.; 2 Reyes [2, 11](2-reyes#c2-v11).
+
+[[648]](#rn-648){:#n-648} [??, 10](#c??-v10) s. El profeta Elías volverá al fin (Malaquías [4, 6](malaquias#c4-v6)). Esta segunda venida de Elías se cumplió ya en cierto modo en San Juan Bautista (Mateo [17, 11](mateo#c17-v11) ss.). Según los santos Padres, la segunda venida del gran profeta no solamente convertirá a los judíos, sino que hará florecer también en la Iglesia la antigua piedad. Como aquí se anuncia, también restablecerá Elías las tribus del pueblo de Israel. Cf. [36, 13](#c36-v13); Mateo [19, 28](mateo#c19-v28); Lucas [22, 29](lucas#c22-v29) s. Tú estás escrito: es decir, "determinado en las Escrituras santas, para aplacar a Dios antes de su furor en la destrucción final del mundo, increpando a su tiempo al pueblo, y reconciliando a Dios con Israel, su hijo, y restituyendo el reino israelítico" (Jünemann).
+
+[[649]](#rn-649){:#n-649} [??, 12](#c??-v12) Notable testimonio de la inmortalidad del alma. El texto griego dice: ¡Felices los que te verán y estarán adornados por el amor! Porque también nosotros ciertamente viviremos.
+
+[[650]](#rn-650){:#n-650} [??, 14](#c??-v14) Profetisa su cuerpo: es decir, obró milagrosamente, resucitando a un muerto al solo contacto con su cuerpo (2 Reyes [13, 21](2-reyes#c13-v21)). Cf. [49, 18](#c49-v18).
+
+[[651]](#rn-651){:#n-651} [??, 16](#c??-v16) Ni se arrepintió. Véase 2 Crónicas [36, 14](2-cronicas#c36-v14), ss. y nota. Lo mismo sucederá en los tiempos del fin (Apocalipsis [9, 21](apocalipsis#c9-v21); [16, 9](apocalipsis#c16-v9)).
+
+[[652]](#rn-652){:#n-652} [??, 19](#c??-v19) Su ciudad: Jerusalén. Véase 2 Crónicas [32, 3](2-cronicas#c32-v3), 4, 30. Condujo el agua: hizo un canal subterráneo desde la fuente Gihón (hoy día fuente de María) hasta la piscina de Siloé (2 Reyes [20, 20](2-reyes#c20-v20); 2 Crónicas [32, 30](2-cronicas#c32-v30)). Una inscripción descubierta en 1880, que hoy se halla en Constantinopla, da cuenta de ese prodigioso trabajo, ejecutado muy rápidamente, trabajando los obreros desde ambos extremos, lo cual produjo una desviación que se solucionó haciendo un codo. Se atribuye a esa inscripción, la fecha de 704 a. C. que coincide con el reinado de Ezequías. Véase en 2 Reyes [18, 27](2-reyes#c18-v27) cómo Senaquerib se burlaba de la Jerusalén sitiada, creyendo que perecería de sed, sin sospechar que existía este acueducto. El mismo lo imitó luego para llevar al interior de Nínive las aguas del río Gómel por un conducto subterráneo que acaba de ser descubierto.
+
+[[653]](#rn-653){:#n-653} [??, 20](#c??-v20) ss. Sobre Senaquerib y su expedición contra Jerusalén, véase IV Reyes cap. 18 y 19; 2 Crónicas [32, 1](2-cronicas#c32-v1) ss.; Isaías [37, 1](isaias#c37-v1) ss.
+
+[[654]](#rn-654){:#n-654} [??, 26](#c??-v26) Véase 2 Reyes [20, 1](2-reyes#c20-v1) ss.; Isaías [38, 8](isaias#c38-v8). Algunos afirman que este retraso de una hora, sumado al que se operó por el milagro de Josué ([46, 5](book#c46-v5)) produjo un día que aparece como sobrante en el Calendario.
+
+[[655]](#rn-655){:#n-655} [??, 27](#c??-v27) Vio los últimos tiempos: "Vio Isaías lo que había de suceder al pueblo de Israel y a todo el mundo en los últimos tiempos, y en particular lo perteneciente a las dos venidas del Mesías" (Scío). Esta importante revelación nos ayuda a descubrir el alcance de muchos misteriosos anuncios de Isaías, y explica que si esas profecías no se han cumplido aún, a pesar de ser del Antiguo Testamento, es porque se refieren a los tiempos finales (cf. por ejemplo Isaías [59, 20](isaias#c59-v20), citado por San Pablo en Romanos [11, 26](romanos#c11-v26); o también Jeremías [31, 31](jeremias#c31-v31) ss., citados en Hebreos [8, 8](hebreos#c8-v8) ss.). Ello muestra que el Antiguo Testamento no es un libro exclusivamente de los judíos, sino que forma parte de la revelación cristiana, lo mismo que el Evangelio, donde Jesús lo cita a cada paso (cf. Pío XI, Encíclica "Mit Brennender Sorge"; Nehemías [13, 1](nehemias#c13-v1) y nota). Véase Isaías [66, 10](isaias#c66-v10).
+
+[[656]](#rn-656){:#n-656} [??, 1](#c??-v1) Sobre Josías, rey de Judá y restaurador del culto, véase IV Reyes cap. 22 y 23; II Paralipómenos cap. 34 y 35. Su obra principal fue la destrucción de los altares de los ídolos.
+
+[[657]](#rn-657){:#n-657} [??, 5](#c??-v5) A excepción de David: Sobre esta admirable absolución véase [47, 9](#c47-v9) y nota.
+
+[[658]](#rn-658){:#n-658} [??, 8](#c??-v8) Se refiere a los babilonios que destruyeron la Ciudad Santa en 587 a. C. (2 Reyes [25, 8](2-reyes#c25-v8) ss.) en castigo de los crímenes de los reyes y del pueblo.
+
+[[659]](#rn-659){:#n-659} [??, 9](#c??-v9) Alude al profeta Jeremías consagrado desde el seno materno (Jeremías [1, 4](jeremias#c1-v4)), pero maltratado por el rey y el pueblo (Jeremías [37, 14](jeremias#c37-v14) ss.; [38, 4](jeremias#c38-v4) ss.). Para trastornar, etc.: Véase Jeremías [1, 10](jeremias#c1-v10).
+
+[[660]](#rn-660){:#n-660} [??, 10](#c??-v10) Sobre ese espectáculo de gloria véase Ezequiel [1, 4](ezequiel#c1-v4) ss. El hebreo dice; él menciona también a Job... que practicó todos los caminos justos (Ezequiel [14, 14](ezequiel#c14-v14) y [20](ezequiel#c14-v20)). Como observa San Jerónimo, Ezequiel profetizaba en Babilonia las mismas cosas que Jeremías en Jerusalén. Cf. Jeremías [30, 3](jeremias#c30-v3) y nota.
+
+[[661]](#rn-661){:#n-661} [??, 12](#c??-v12) Se refiere a los doce Profetas Menores que están en la Biblia. Reverdezcan: Cf. [46, 14](#c46-v14) y nota. Se salvaron a sí mismos por la virtud de la fe. Otras traducciones según el hebreo y el griego: y le aseguraron (a Jacob) mediante la promesa de salud (Bover-Cantera), o: le confortaron con una segunda esperanza (Nácar-Colunga), es decir, con la esperanza y la fe en el Mesías.
+
+[[662]](#rn-662){:#n-662} [??, 13](#c??-v13) Véase Esdras [3, 2](esdras#c3-v2); Ageo [1, 12](ageo#c1-v12); [2, 24](ageo#c2-v24).
+
+[[663]](#rn-663){:#n-663} [??, 14](#c??-v14) Jesús, (o Josué), el Sumo Sacerdote que después del cautiverio babilónico, juntamente con Zorobabel, dirigió la reedificación del Templo (Esdras [3, 2](esdras#c3-v2); Zacarías [3, 1](zacarias#c3-v1)). Destinado para gloria sempiterna: esto es, como observan los expositores, porque tendría el sumo honor de recibir al Mesías (Ageo [2, 8](ageo#c2-v8)), si bien el mismo Jesús debía luego anunciar (Mateo 24) su tremenda destrucción por los romanos, que se produjo el año 70 y dura todavía. Cf. Ezequiel cap. [40](ezequiel#c40)-48.
+
+[[664]](#rn-664){:#n-664} [??, 15](#c??-v15) Véase Nehemías [3, 1](nehemias#c3-v1)-31; [6, 15](nehemias#c6-v15).
+
+[[665]](#rn-665){:#n-665} [??, 16](#c??-v16) Sobre Henoc, que vivió antes del Diluvio y fue arrebatado de la tierra porque agradó a Dios, véase Génesis [5, 24](genesis#c5-v24). Cf. [44, 16](#c44-v16) y nota.
+
+[[666]](#rn-666){:#n-666} [??, 17](#c??-v17) Véase en Génesis caps. [37](genesis#c37) ss. la maravillosa historia de José.
+
+[[667]](#rn-667){:#n-667} [??, 18](#c??-v18) Visitados: El texto griego dice guardados (cf. Génesis [50, 24](genesis#c50-v24) s.; Éxodo [13, 19](exodo#c13-v19)). Profetizaron después de su muerte: es tal vez un agregado tomado de 48, 14.
+
+[[668]](#rn-668){:#n-668} [??, 19](#c??-v19) Sobre Set véase Génesis [4, 25](genesis#c4-v25); [6, 1](genesis#c6-v1); sobre Sem, Génesis [5, 31](genesis#c5-v31). El hebreo y el siríaco añaden a Enós, primero que invocó el nombre de Yahvé (Génesis [4, 26](genesis#c4-v26)). Las palabras por razón de su origen faltan en el hebreo y el griego. Nótese de todas maneras la magnanimidad con que Dios lo trata aquí, no obstante su pecado (cf. 1 Timoteo [2, 13](1-timoteo#c2-v13)), por lo cual hemos de guardarnos de despreciarlo, o de creer que nosotros en su lugar hubiéramos obrado mejor.
+
+[[669]](#rn-669){:#n-669} [??, 1](#c??-v1) Se trata del Sumo Sacerdote Simón II, hijo de Onías II, que vivió hacia el año 200 a. C. Sus acciones heroicas se narran en el llamado III Libro de los Macabeos. La casa: así se llama en hebreo el templo del Señor. Onías es forma griega derivada del hebreo Johanán o sea Juan.
+
+[[670]](#rn-670){:#n-670} [??, 6](#c??-v6) ss. En doce imágenes se traza el elogio de un digno Pontífice, acentuando con estos símbolos todo lo que el buen sacerdote y pastor ha de ser para el bien de la grey, y especialmente para la sana doctrina (1 Timoteo [3, 2](1-timoteo#c3-v2); Tito [1, 7](tito#c1-v7); Hechos [20, 28](hechos#c20-v28) ss.). Nótese el contraste con lo que Jesús había de enrostrar a los fariseos en Lucas [11, 46](lucas#c11-v46)-54 y Mateo cap. [23](mateo#c23). Cf. Jeremías [8, 8](jeremias#c8-v8) s.
+
+[[671]](#rn-671){:#n-671} [??, 8](#c??-v8) Y como el árbol del incienso, etc.: Otra traducción: como la vegetación del Líbano en días de verano.
+
+[[672]](#rn-672){:#n-672} [??, 13](#c??-v13) Las porciones de los sacrificios que el Sumo Sacerdote tenía que ofrecer (Levítico [3, 16](levitico#c3-v16); [4, 16](levitico#c4-v16) ss.) o las ofrendas que le correspondían.
+
+[[673]](#rn-673){:#n-673} [??, 16](#c??-v16) Extendía las manos: igual hace hoy el sacerdote, en el "Hanc igitur" de la Misa, sobre las especies que han de convertirse en la divina Víctima, como imponiendo sobre Jesús-Hostia la pesada carga de nuestras culpas. Véase en Números [15, 5](numeros#c15-v5); [28, 7](numeros#c28-v7); Génesis [49, 11](genesis#c49-v11); Deuteronomio [32, 14](deuteronomio#c32-v14); 1 Macabeos [6, 34](1-macabeos#c6-v34), etc., estos ritos de exquisito simbolismo como figuras del Sacrificio Eucarístico.
+
+[[674]](#rn-674){:#n-674} [??, 18](#c??-v18) Para recuerdo: para que Dios se acordase de su pueblo. La Liturgia de Israel era muy ruidosa, como todas las manifestaciones de los pueblos orientales. Véase [45, 11](#c45-v11); Esdras [3, 13](esdras#c3-v13) y nota.
+
+[[675]](#rn-675){:#n-675} [??, 21](#c??-v21) Al Señor altísimo: el texto griego simple y hermosamente: al Misericordioso. Véase [51, 4](#c51-v4) y nota.
+
+[[676]](#rn-676){:#n-676} [??, 22](#c??-v22) Recuerda la solemne ceremonia de la bendición del pueblo. El Sumo Sacerdote, cuando bendecía al pueblo, pronunciaba tres veces el nombre de Dios. Véase en Números [6, 23](numeros#c6-v23) ss. esa admirable fórmula trinitaria, en cuyo segundo término se invoca sobre el pueblo el Rostro de Dios y su Misericordia (en el hebreo Gracia), cosas ambas que se confunden con el Verbo Encarnado (Hebreos [1, 3](hebreos#c1-v3); Juan [1, 17](juan#c1-v17) s.; Efesios [2, 4](efesios#c2-v4) s.); en tanto que el tercero implora una nueva efusión del Rostro Divino y de su paz, que es don del Espíritu Santo (cf. Juan [14, 16](juan#c14-v16) y [26](juan#c14-v26); Gálatas [5, 22](galatas#c5-v22); Romanos [14, 17](romanos#c14-v17)).
+
+[[677]](#rn-677){:#n-677} [??, 26](#c??-v26) El texto hebreo agrega aquí un augurio a los sacerdotes para que el Señor les prolongue sin fin los favores que hizo a Simón (v. [6](#c??-v6) ss.) y el pacto que prometió a Fineés ([45, 30](book#c45-v30)).
+
+[[678]](#rn-678){:#n-678} [??, 27](#c??-v27) Véase Proverbios [6, 16](proverbios#c6-v16) ss. y nota.
+
+[[679]](#rn-679){:#n-679} [??, 28](#c??-v28) En el monte Seír vivían los idumeos, descendientes de Esaú y enemigos del pueblo de Israel, como lo fueron también los filisteos. Por el pueblo insensato, han de entenderse los samaritanos, cuyo centro era Siquem. Los llama insensatos porque mezclaban la verdadera religión con la idolatría (2 Reyes [17, 24](2-reyes#c17-v24)-41).
+
+[[680]](#rn-680){:#n-680} [??, 29](#c??-v29) Restauró: reiteró la sabiduría de los antiguos, tal cual está asentada en los libros sagrados.
+
+[[681]](#rn-681){:#n-681} [??, 30](#c??-v30) El que practica: El texto hebreo dice: el que medita. La práctica viene precisamente de esa meditación. Cf. Salmo [118, 11](salmos#c118-v11) y nota.
+
+[[682]](#rn-682){:#n-682} [??, 1](#c??-v1) Esta bellísima oración se inspira en los Salmos, especialmente en el Salmo 17 y su paralelo, el himno de acción de gracias del rey David (II Reyes cap. 22). La Iglesia la emplea en el Común de Vírgenes Mártires.
+
+[[683]](#rn-683){:#n-683} [??, 4](#c??-v4) Nada más precioso que asociar (como aquí se nos enseña), la misericordia al Nombre mismo de Dios (50, 21 y nota). Él se reveló a Moisés como el Ser por antonomasia (Éxodo [3, 14](exodo#c3-v14)), pero hoy, después del Evangelio, sabemos mucho más, pues se nos han revelado los secretos escondidos desde los siglos (Colosenses [1, 26](colosenses#c1-v26)) y aun a los ángeles (Efesios [3, 9](efesios#c3-v9) s.). El mayor de todos es el que nos descubre que Dios es Amor (1 Juan [4, 8](1-juan#c4-v8) y [16](1-juan#c4-v16)). A este Nombre, que mejor indica su corazón de Padre, se añade, dice un autor, a manera de apellido o atributo esencial, la misericordia, según lo vemos comparando Lucas [6, 36](lucas#c6-v36) con Mateo [5, 48](mateo#c5-v48) y lo confirman innumerables textos como Efesios [2, 4](efesios#c2-v4). Ya desde el Génesis se nos muestra esa característica del Padre que se inclina con preferencia sobre la miseria (Génesis [3, 15](genesis#c3-v15); [8, 21](genesis#c8-v21) y notas), según había de enseñarlo Jesús, especialmente en la parábola del hijo pródigo (Lucas [15, 11](lucas#c15-v11) ss.) y David muchas veces (Salmo [77, 37](salmos#c77-v37) s.; 102, 13 y notas). Cf. Mons. Guerry "Hacia el Padre".
+
+[[684]](#rn-684){:#n-684} [??, 7](#c??-v7) Infierno, en hebreo scheol: la muerte, el sepulcro. Lo mismo en el v. [9](#c??-v9). Véase [17, 25](#c17-v25); Salmo [6, 6](salmos#c6-v6) y notas.
+
+[[685]](#rn-685){:#n-685} [??, 11](#c??-v11) s. Acordarnos de las misericordias pasadas es uno de los grandes secretos que nos da la Escritura para sostenernos en la confianza (Salmo [76, 11](salmos#c76-v11) ss.; 62, 7 y notas; Romanos [5, 1](romanos#c5-v1)-4) y librarnos de la tremenda duda (Salmo [72, 2](salmos#c72-v2); 76, 8 y notas).
+
+[[686]](#rn-686){:#n-686} [??, 14](#c??-v14) Señor, Padre de mi Señor: Parece una notable luz sobre el Mesías, Hijo de Dios, más explícito todavía que la del Salmo 109: "Dijo el Señor a mi Señor".
+
+[[687]](#rn-687){:#n-687} [??, 17](#c??-v17) Aquí comienza, en el texto hebreo, una letanía de alabanzas con el estribillo "porque es eterna tu misericordia". Cf. Salmo [117, 1](salmos#c117-v1)-4; 135, 1-26.
+
+[[688]](#rn-688){:#n-688} [??, 18](#c??-v18) Errante: más que al sentido moral parece aludir a los viajes que para instruirse hizo el autor de este libro sagrado. Véase [34, 12](#c34-v12); [39, 5](#c39-v5). Empieza aquí un pasaje de los más estupendamente ricos en doctrina acerca de la sabiduría, que recuerda los mejores de Salomón. Es en hebreo un poema alfabético que cierra el libro, como el de Proverbios [31, 10](proverbios#c31-v10) a 31. Cf, Sabiduría cap. [7](sabiduria#c7).
+
+[[689]](#rn-689){:#n-689} [??, 26](#c??-v26) Mi ignorancia: He aquí el inevitable punto de partida para elevarse a la sabiduría: La persuasión y confesión de la propia ignorancia, impotencia y maldad. Dios recompensó copiosamente su humildad y le hizo feliz, concediéndole ese don de la sabiduría, con el cual nos vienen todos los demás bienes (Sabiduría [7, 11](sabiduria#c7-v11)). Así es como la verdadera felicidad consiste en levantar el corazón a las cosas celestiales (San Agustín).
+
+[[690]](#rn-690){:#n-690} [??, 27](#c??-v27) La hallé en el conocimiento, esto es, el conocimiento sobrenatural de Dios, en el cual consiste la verdadera fe y la vida eterna (Juan [17, 3](juan#c17-v3)), y no, como algunos traducen, en el conocimiento propio, que era un simple ideal pagano (véase Salmo [118, 37](salmos#c118-v37) y nota). El querer conocer la sabiduría es ya una certeza de tenerla, según nos dice el mismo Dios (Sabiduría [6, 12](sabiduria#c6-v12)-21).
+
+[[691]](#rn-691){:#n-691} [??, 28](#c??-v28) Fui dueño de mi corazón: ¡Suma conquista! El corazón liberado por la verdad (Juan [8, 32](juan#c8-v32)), se adhiere al único Bien verdadero, con amor de preferencia, esto es, espontánea y desinteresadamente, porque desprecia los otros afectos. Entonces puede "amar a Dios sobre todas las cosas", yendo derecho a Él como una flecha, sediento de Él "como el ciervo desea la fuente" (Salmo [41, 2](salmos#c41-v2)). El que así domina su corazón vale más que un conquistador de ciudades (Proverbios [21, 22](proverbios#c21-v22)). No es otro el secreto que nos da Jesús en las parábolas del tesoro escondido y la perla preciosa (Mateo [13, 44](mateo#c13-v44) ss.).
+
+[[692]](#rn-692){:#n-692} [??, 32](#c??-v32) Ardiendo de sed, es decir, que así estamos todos sin saberlo. ¿Qué son sino eso todas nuestras inquietudes y ansias de felicidad? Dios nos llama aquí la atención sobre ello, y a continuación nos ofrece gratis el remedio. El misterio de iniquidad es lo que nos aparta de aprovecharlo. Véase la terrible profecía de Amós [8, 11](amos#c8-v11) ss.
+
+[[693]](#rn-693){:#n-693} [??, 33](#c??-v33) Sin dinero: Así se ofrece el más grande de los bienes. Cf. Isaías [55, 1](isaias#c55-v1) ss. ¿Quién querrá comprar poco?
+
+[[694]](#rn-694){:#n-694} [??, 34](#c??-v34) Su yugo: Yugo adorable que nos hace felices; ¿qué enamorado no desea el yugo del himeneo? "Yugo suave", que en vez de pesar alivia (Mateo [11, 29](mateo#c11-v29) s.) y que consiste en negar nuestro orgulloso entendimiento razonador (2 Corintios [10, 5](2-corintios#c10-v5)) para poder entender lo que solo se revela a los pequeños (Lucas [10, 21](lucas#c10-v21)), y para creer y seguir las paradojas de Aquel que, antes de imponerlas, demostró ser el Hijo de Dios: paradojas que solo parecen tales a los que no creen en Su amor. Cf. Salmo [112, 7](salmos#c112-v7) y nota.
+
+[[695]](#rn-695){:#n-695} [??, 35](#c??-v35) ¡Privilegio de los que confían! Nótese el contraste con Ageo [1, 6](ageo#c1-v6).
+
+[[696]](#rn-696){:#n-696} [??, 36](#c??-v36) Véase [47, 18](#c47-v18) ss. y nota.
+
+[[697]](#rn-697){:#n-697} [??, 37](#c??-v37) Dice a este respecto un maestro de la vida espiritual: "Toda aflicción, o preocupación nuestra es, simplemente y necesariamente, una falta de fe, pues no puede haber problemas para nosotros si creemos que Dios existe y es nuestro Padre y protector amante, omnipotente y bueno, como Él no cesa de repetírnoslo en las Escrituras."
+
 <!--Total de referencias: 697-->
 <!--Rango original de referencias: 6556 - 7252-->
+
+<!-- Total de notas: 697 -->
+<!-- Rango original: [6556] - [7252] -->
