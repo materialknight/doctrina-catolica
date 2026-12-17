@@ -737,7 +737,7 @@ title: Deuteronomio
 [7, 6](#c7-v6) [[61]](#n-61){:#rn-61} Porque tú eres un pueblo santo para Yahvé, tu Dios; a ti te escogió Yahvé, tu Dios, para que seas pueblo peculiar suyo entre todos los pueblos que hay sobre la faz de la tierra.
 {:#c7-v6}
 
-[7, 7](#c7-v7) No por ser vosotros más numerosos que los otros pueblos, se ha prendado dé vosotros Yahvé y os ha escogido —pues sois el más pequeño de todos los pueblos—,
+[7, 7](#c7-v7) No por ser vosotros más numerosos que los otros pueblos se ha prendado de vosotros Yahvé y os ha escogido —pues sois el más pequeño de todos los pueblos—,
 {:#c7-v7}
 
 [7, 8](#c7-v8) sino por el amor que Yahvé tenía hacia vosotros, y para guardar el juramento que había hecho a vuestros padres, os ha sacado con mano fuerte, rescatándoos de la casa de la servidumbre, de la mano del Faraón, rey de Egipto.

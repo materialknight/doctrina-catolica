@@ -949,7 +949,7 @@ Puede verse también Oseas [3, 5](oseas#c3-v5) y Salmo [125, 1](salmos#c125-v1),
 [7, 9](#c7-v9) Texto muy discutido. Parece suspenderse el discurso del Esposo en el primer hemistiquio (después de «**vino generoso**») y la Esposa lo interrumpe diciendo: «**que fluye suavemente para mi amado**», etc.; plausible versión que sigue en parte también la Vulgata.
 {:#nt-c7-v9}
 
-**Mis labios y mis dientes**: Otros: «los labios delos que se adormecen». Según la interpretación espiritual, ese vino es la misma palabra del Evangelio que, a las almas que se han llenado de él, escuchando al Señor como María, les produce una santa embriaguez, por la cual se elevan sobre las cosas de la tierra para buscar las del cielo.
+**Mis labios y mis dientes**: Otros: «los labios de los que se adormecen». Según la interpretación espiritual, ese vino es la misma palabra del Evangelio que, a las almas que se han llenado de él, escuchando al Señor como María, les produce una santa embriaguez, por la cual se elevan sobre las cosas de la tierra para buscar las del cielo.
 
 > «Este es aquel vino excelente, que salía de la boca de los apóstoles, cuando en un principio hablaban un lenguaje tan nuevo, y anunciaban una doctrina tan desconocida a la falsa sabiduría de los mundanos» (Scío).
 

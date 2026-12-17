@@ -831,7 +831,7 @@ N. B.— Sin la comunión jerárquica no puede ejercerse el ministerio sacrament
 
 [119] Cf. 1 Tes [5, 19]({{ "biblia-straubinger/1-tesalonicenses#c5-v19" | relative_url }}) y 1 Jn [4, 1]({{ "biblia-straubinger/1-juan#c4-v1" | relative_url }}).
 
-[120] Epist. ad Diognetum [6]({{ "epistola-a-diogneto#c6" | relative_url }}): ed. Funk, I, p. 400. Cf. San Juan Crisóstomo, In Mt. hom. 46 (47) 2: PG 58, 478, del fermento en la masa.
+[120] *Epist. ad Diognetum* [6]({{ "epistola-a-diogneto#c6" | relative_url }}): ed. Funk, I, p. 400. Cf. San Juan Crisóstomo, In Mt. hom. 46 (47) 2: PG 58, 478, del fermento en la masa.
 
 [121] Misal Romano, Gloria in excelsis. Cf. Lc [1, 35]({{ "biblia-straubinger/lucas#c1-v35" | relative_url }}); Mc [1, 24]({{ "biblia-straubinger/marcos#c1-v24" | relative_url }}); Lc [4, 34]({{ "biblia-straubinger/lucas#c4-v34" | relative_url }}); Jn [6, 69]({{ "biblia-straubinger/juan#c6-v69" | relative_url }}) («ho hagios tou Theou»); Hch [3, 14]({{ "biblia-straubinger/hechos#c3-v14" | relative_url }}); [4, 27]({{ "biblia-straubinger/hechos#c4-v27" | relative_url }}) y [30]({{ "biblia-straubinger/hechos#c4-v30" | relative_url }}); Heb [7, 26]({{ "biblia-straubinger/hebreos#c7-v26" | relative_url }}); 1 Jn [2, 20]({{ "biblia-straubinger/1-juan#c2-v20" | relative_url }}); Ap [3, 7]({{ "biblia-straubinger/apocalipsis#c3-v7" | relative_url }}).
 

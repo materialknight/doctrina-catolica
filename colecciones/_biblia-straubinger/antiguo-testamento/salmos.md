@@ -801,7 +801,7 @@ La presente traducción sigue los mismos principios que la edición del Pontific
 [18, 3](#c18-v3) Cada día transmite al siguiente este mensaje, y una noche lo hace conocer a la otra.
 {:#c18-v3}
 
-[18, 4](#c18-v4) [[\*\*]](#nt-c18-v4) Si bien no es la palabra, tampoco es un lenguaje cuya voz no pueda percibirse.
+[18, 4](#c18-v4) [[\*\*]](#nt-c18-v4) Si bien no es de palabra, tampoco es un lenguaje cuya voz no pueda percibirse.
 {:#c18-v4}
 
 [18, 5](#c18-v5) Por toda la tierra se oye su sonido, y sus acentos hasta los confines del orbe. Allí le puso tienda al sol,

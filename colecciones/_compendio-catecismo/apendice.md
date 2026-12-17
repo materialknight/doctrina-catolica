@@ -999,11 +999,11 @@ Orémus:
 <span class="hemistich">¡Oh, buen Jesús!, óyeme.</span>
 <span class="hemistich">Dentro de tus llagas, escóndeme.</span>
 <span class="hemistich">No permitas que me aparte de Ti.</span>
-<span class="hemistich">Del maligno enemigo, defiéndeme</span>
+<span class="hemistich">Del maligno enemigo, defiéndeme.</span>
 <span class="hemistich">En la hora de mi muerte, llámame.</span>
 <span class="hemistich">Y mándame ir a Ti.</span>
 <span class="hemistich">Para que con tus santos te alabe.</span>
-<span class="hemistich">Por los siglos de los siglos. Amén</span>
+<span class="hemistich">Por los siglos de los siglos. Amén.</span>
 {:.stanza}
 
 ### Anima Christi

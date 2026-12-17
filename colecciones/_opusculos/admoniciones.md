@@ -84,8 +84,11 @@ autor: Francisco de Asís
 [2, 3](#c2-v3) Come, en efecto, del árbol de la ciencia del bien, aquel que se apropia su voluntad y se enaltece del bien que el Señor dice y obra en él;
 {:#c2-v3}
 
-[2, 4](#c2-v4) y así, por la sugestión del diablo y la transgresión del mandamiento, vino a ser la manzana de la ciencia del mal. 5De donde es necesario que sufra la pena.
+[2, 4](#c2-v4) y así, por la sugestión del diablo y la transgresión del mandamiento, vino a ser la manzana de la ciencia del mal.
 {:#c2-v4}
+
+[2, 5](#c2-v5) De donde es necesario que sufra la pena.
+{:#c2-v5}
 
 ## 3. De la perfecta obediencia
 
@@ -412,5 +415,5 @@ autor: Francisco de Asís
 [28, 2](#c28-v2) porque el Altísimo en persona manifestará sus obras a todos aquellos a quienes le plazca.
 {:#c28-v2}
 
-[28, 3](#c28-v3) Bienaventurado el siervo que guarda en su corazón los secretos del Señor (cf. Lc [2, 19]({{ "biblia-straubinger/lucas#c2-v19" | relative_url }}).51).
+[28, 3](#c28-v3) Bienaventurado el siervo que guarda en su corazón los secretos del Señor (cf. Lc [2, 19]({{ "biblia-straubinger/lucas#c2-v19" | relative_url }}). [51]({{ "biblia-straubinger/lucas#c2-v51" | relative_url }})).
 {:#c28-v3}
