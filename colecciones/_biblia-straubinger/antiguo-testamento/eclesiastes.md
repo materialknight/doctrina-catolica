@@ -770,7 +770,7 @@ Los hebreos dividían los libros sagrados en tres grupos: La *Torah* (Ley); los 
 
 ## Comentarios de Mons. Straubinger
 
-[1, 1](#c1-v1) **Hijo de David**: Sobre el autor véase la nota introductoria.
+[1, 1](#c1-v1) **Hijo de David**: Sobre el autor véase la [nota introductoria](#introducci%C3%B3n).
 {:#nt-c1-v1}
 
 [1, 2](#c1-v2) **Vanidad de vanidades** (hebreo: «*habel habalim*»): Forma hebrea de superlativo, como Cantar de los Cantares y Dios de los dioses.
@@ -1004,7 +1004,7 @@ En el Nuevo Testamento se aduce otro motivo de suprema eficacia para huir del pe
 [7, 22](#c7-v22) El que esto medita se cura del ansia de aplausos, al ver que es ilusión el querer librarnos de que se hable mal de nosotros. ¿Acaso no lo hemos hecho con los demás? Así aprendemos a despreciar el mundo y adquirimos la felicísima libertad del espíritu (véase Juan [8, 32](juan#c8-v32)).
 {:#nt-c7-v22}
 
-[7, 27](#c7-v27) Habla de la mala mujer, figura de la necedad (véase Proverbios caps. [6](proverbios#c6)-7). Este versículo y el 29 son una tremenda admonición, tanto para las mujeres, cuyo triste privilegio es ser constantemente un objeto de tentación y pecado para la concupiscencia masculina, cuanto para el varón, a quien Satanás «padre de la mentira», sabe disfrazarle, con las más atrayentes galas de la belleza y del amor, lo que no es sino un apetito de la carne que va contra el espíritu. Cf. Gálatas [5, 17](galatas#c5-v17); Marcos [14, 38](marcos#c14-v38); Juan [3, 6](juan#c3-v6); [6, 64](juan#c6-v64); 1 Corintios [6, 12](1-corintios#c6-v12)-20; [7, 1](1-corintios#c7-v1)-9. Véase como contraste el capítulo sobre la mujer fuerte (Proverbios [31, 10](proverbios#c31-v10)-31).
+[7, 27](#c7-v27) Habla de la mala mujer, figura de la necedad (véase Proverbios caps. [6](proverbios#c6)-[7](proverbios#c7)). Este versículo y el [29](#c7-v29) son una tremenda admonición, tanto para las mujeres, cuyo triste privilegio es ser constantemente un objeto de tentación y pecado para la concupiscencia masculina, cuanto para el varón, a quien Satanás «padre de la mentira», sabe disfrazarle, con las más atrayentes galas de la belleza y del amor, lo que no es sino un apetito de la carne que va contra el espíritu. Cf. Gálatas [5, 17](galatas#c5-v17); Marcos [14, 38](marcos#c14-v38); Juan [3, 6](juan#c3-v6); [6, 64](juan#c6-v64); 1 Corintios [6, 12](1-corintios#c6-v12)-20; [7, 1](1-corintios#c7-v1)-9. Véase como contraste el capítulo sobre la mujer fuerte (Proverbios [31, 10](proverbios#c31-v10)-31).
 {:#nt-c7-v27}
 
 [8, 3](#c8-v3) Léase lo que San Pablo dice sobre la autoridad civil en Romanos [13, 1](romanos#c13-v1) ss. y nota.

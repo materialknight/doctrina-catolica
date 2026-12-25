@@ -5,6 +5,11 @@ li {
    font-size: 1rem;
 }
 
+a[href^="#"] {
+   /* color: purple;
+   font-weight: bold; */
+}
+
 a:first-child {
    /* font-weight: bold; */
    /* color: red; */
@@ -126,20 +131,18 @@ textarea {
    display: block;
 }
 
-.stanza .hemistich::first-letter {
-   color: blue;
-   /* font-style: italic; */
-   /* font-weight: bold; */
+.stanza {
+   display: grid;
+
+   .hemistich::first-letter {
+      color: blue;
+   }
 }
 
 .upper-roman {
    list-style-type: upper-roman;
    border-left: none
 }
-
-/* .square {
-   list-style-type: square;
-} */
 
 .no-list-type {
    list-style-type: none;

@@ -635,7 +635,7 @@ title: Segunda carta de san Pablo a los Corintios
 [10, 14](#c10-v14) Y hasta vosotros hemos llegado ciertamente en la predicación del Evangelio de Cristo; no estamos, pues, extralimitándonos, como si no llegásemos hasta vosotros.
 {:#c10-v14}
 
-[10, 15](#c10-v15) Y según esto, si nos gloriamos (aun en vuestros trabajos) no es fuera de medida, en labores ajenas, pues esperamos que con el aumento de vuestra fe que se produce en vosotros, también nosotros creceremos más y más, conforme a nuestra medida [[\*\*]](#nt-c10-v15),
+[10, 15](#c10-v15) Y según esto, si nos gloriamos (aun en vuestros trabajos), no es fuera de medida, en labores ajenas, pues esperamos que con el aumento de vuestra fe, que se produce en vosotros, también nosotros creceremos más y más, conforme a nuestra medida [[\*\*]](#nt-c10-v15),
 {:#c10-v15}
 
 [10, 16](#c10-v16) llegando a predicar el Evangelio hasta más allá de vosotros, no para gloriarnos en medida ajena, por cosas ya hechas.
@@ -1150,7 +1150,7 @@ La concreta referencia a nuestros **cuerpos**, que se hace en este versículo, c
 [9, 12](#c9-v12) La gratitud más agradable a Dios consiste en glorificarle a Él que es el Padre de quien proceden todos los bienes (Santiago [1, 17](santiago#c1-v17)). No es cristiana la costumbre de colocar placas recordatorias para honrar a los hombres que han hecho obras de beneficencia, puesto que el honor solo ha de ser para Dios (Salmo [148, 13](salmos#c148-v13) y nota). Por lo demás, lejos de favorecerles se les hace el mayor daño, pues Jesús enseña que el que buscó y aceptó aplauso ya tuvo su recompensa y no tendrá otra (Mateo [6, 1](mateo#c6-v1)-5).
 {:#nt-c9-v12}
 
-[10, 1](#c10-v1) San Pablo se defiende categóricamente contra algunos agitadores, que sembraban desconfianza ridiculizándolo por su fragilidad corporal y lo que llamaban «su lenguaje despreciable» (v. [10](#c10-v10)), que contrastaba con la elocuencia de su pluma. Véase [11, 6](#c11-v6).
+[10, 1](#c10-v1) San Pablo se defiende categóricamente contra algunos agitadores, que sembraban *desconfianza* ridiculizándolo por su fragilidad corporal y lo que llamaban «su lenguaje despreciable» (v. [10](#c10-v10)), que contrastaba con la elocuencia de su pluma. Véase [11, 6](#c11-v6).
 {:#nt-c10-v1}
 
 [10, 4](#c10-v4) Aprendamos que no hemos de combatir al mundo con sus propias armas, ni en su propio terreno, sino con las armas espirituales y en el terreno del espíritu. En aquel siempre seremos vencidos, porque en el mundo seguirá dominando Satanás (Juan [14, 30](juan#c14-v30)); en este venceremos con la omnipotencia de Dios. Véase Filipenses [4, 13](filipenses#c4-v13); Romanos [13, 12](romanos#c13-v12); 2 Corintios [13, 10](2-corintios#c13-v10); Efesios [6, 13](efesios#c6-v13)-17.
