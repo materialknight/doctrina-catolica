@@ -1,6 +1,7 @@
 ---
 title: Admoniciones
 autor: Francisco de Asís
+siglo: XIII
 ---
 
 {% include components/toc-auto.html %}

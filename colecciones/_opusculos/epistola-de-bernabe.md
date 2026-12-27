@@ -1,6 +1,6 @@
 ---
 title: Epístola de Bernabé
-# published: false
+siglo: I
 ---
 
 {% include components/toc-auto.html %}

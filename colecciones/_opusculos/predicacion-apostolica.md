@@ -1,6 +1,7 @@
 ---
 title: "Predicación Apostólica"
 autor: "Ireneo de Lyón"
+siglo: II
 ---
 
 {% include components/toc-auto.html %}
@@ -56,9 +57,9 @@ Es necesario que las cosas creadas tengan por principio alguna causa grande, y e
 ## [5](#c5). Dios crea por medio del Verbo y del Espíritu
 {:#c5}
 
-He aquí la demostración de esta doctrina, y de que hay un solo Dios, Padre, increado, invisible, creador del universo; ni por encima de Él ni después de Él existe otro Dios; que Dios es racional y por esto todos los seres fueron creados por medio del Verbo; y Dios es Espíritu, y con el Espíritu lo dispuso todo, según dice el profeta: «Por la palabra del Señor fueron establecidos los cielos, y por obra de su Espíritu todas sus potencias» (Sal [32, 6]({{ "biblia-straubinger/salmos#c32-v6" | relative_url }})).
+He aquí la demostración de esta doctrina, y de que hay un solo Dios, Padre, increado, invisible, creador del universo; ni por encima de Él ni después de Él existe otro Dios; que Dios es racional y por esto todos los seres fueron creados por medio del Verbo [[1]](#nt-1){:#rf-1}; y Dios es Espíritu, y con el Espíritu lo dispuso todo, según dice el profeta: «Por la palabra del Señor fueron establecidos los cielos, y por obra de su Espíritu todas sus potencias» (Sal [32, 6]({{ "biblia-straubinger/salmos#c32-v6" | relative_url }})).
 
-Ahora bien, ya que el Verbo establece, es decir, crea y otorga la consistencia a cuanto es, allí donde el Espíritu pone en orden y en forma la múltiple variedad de las potencias, justa y convenientemente el Verbo es denominado Hijo, y el Espíritu, sabiduría de Dios. A este propósito el apóstol Pablo dice: «Un solo Dios Padre, que está por encima de todo, con todo y en todos nosotros» (Ef [4, 6]({{ "biblia-straubinger/efesios#c4-v6" | relative_url }})). Porque «sobre todas las cosas» está el Padre, pero con todo está el Verbo, puesto que por su medio el Padre ha creado el universo; y en todos nosotros está el espíritu que grita «Abbá, Padre» y ha plasmado el hombre a semejanza de Dios.
+Ahora bien, ya que el Verbo establece, es decir, crea y otorga la consistencia a cuanto es, allí donde el Espíritu pone en orden y en forma la múltiple variedad de las potencias, justa y convenientemente el Verbo es denominado Hijo, y el Espíritu, sabiduría de Dios. A este propósito el apóstol Pablo dice: «Un solo Dios Padre, que está por encima de todo, con todo y en todos nosotros» (Ef [4, 6]({{ "biblia-straubinger/efesios#c4-v6" | relative_url }})). Porque «sobre todas las cosas» está el Padre, pero con todo está el Verbo, puesto que por su medio el Padre ha creado el universo; y en todos nosotros está el espíritu que grita «*Abbá*, Padre» (cf. Ga [4, 6]({{ "biblia-straubinger/galatas#c4-v6" | relative_url }})) y ha plasmado el hombre a semejanza de Dios.
 
 Así pues, el Espíritu muestra al Verbo; a su vez los profetas anunciaron al Hijo de Dios; mas el Verbo lleva consigo el Espíritu, y así es Él mismo quien comunica a los profetas el mensaje y eleva al hombre hasta el Padre.
 
@@ -806,3 +807,8 @@ También a estas personas hay que contarlas entre los incrédulos. Otros todaví
 {:#c100}
 
 En lo referente a los tres artículos de nuestro bautismo, el error motivó muchas digresiones lejanas de la verdad. Porque o desprecian al Padre, o no acogen al Hijo hablando en contra de la economía de la encarnación, o rechazan al Espíritu (es decir, desechan la profecía). Debemos defendernos de esta clase de personas, evitar sus caminos si de verdad queremos agradar a Dios y obtener la salvación.
+
+## Notas
+
+[[1]](#rf-1) Juego de palabras: «Dios es racional (*λογικός* = *logikós*) y por esto todos los seres fueron creados por medio del Verbo (*λόγος* = *lógos*)».
+{:#nt-1}

@@ -1,5 +1,6 @@
 ---
 title: Epístola a Diogneto
+siglo: II
 ---
 
 {% include components/toc-auto.html %}

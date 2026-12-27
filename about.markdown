@@ -3,7 +3,7 @@ title: Información
 permalink: /info
 ---
 
-## Sobre esta colección digital
+## Uso e instalación
 
 Los capítulos, versículos, numerales, etc. de cada documento son enlaces que puedes copiar, guardar en favoritos y compartir.
 
@@ -26,9 +26,9 @@ En Brave para móvil está en:
 
 `... > Add to Home screen > Install`
 
-## Sobre nuestra labor
+## Ayúdanos
 
-Nuestra labor consiste en adaptar obras de doctrina católica a un formato digital fácil de leer, navegar y referenciar, de manera que estén conectadas entre sí. Por ejemplo, cuando nuestra versión digital del [Catecismo]({{ "catecismo" | relative_url }}) cita la [Didajé]({{ "didaje" | relative_url }}) o la [Epístola a Diogneto]({{ "epistola-a-diogneto" | relative_url }}), la referencia en el Catecismo es un enlace al pasaje correspondiente de esas obras. La meta es conectar de esa manera el Catecismo a todas sus fuentes, y a estas entre sí. Si quieres ayudar en esta gran tarea editorial, puedes hacerlo con tus oraciones, o yendo al [repositorio de este sitio](https://github.com/materialknight/doctrina-catolica) para:
+Queremos conectar los catecismos católicos a todas sus fuentes (dando prioridad a las más antiguas), y a estas entre sí, para que el sitio sea un material de consulta y aprendizaje, fácil de usar y referenciar en otros sitios, útil para todos, pero especialmente para el pueblo cristiano. Si quieres ayudarnos en esta abrumadora tarea editorial, puedes hacerlo con tus oraciones, o yendo al [repositorio de este sitio](https://github.com/materialknight/doctrina-catolica) para:
 
 1. Agregar una obra o enlace que falte.
 3. Reportar o corregir errores en el contenido o el funcionamiento de este sitio.
@@ -66,4 +66,8 @@ O escaneado el siguiente código QR (o copiando el enlace de abajo) en un monede
 
 ## Agradecimientos a:
 
-- [Manuel Troncoso](https://www.youtube.com/@chillanense).
+- [Manuel Troncoso](https://www.youtube.com/@chillanense)
+
+## Otros recursos recomendados:
+
+- [Cursos de Biblia del Padre Valentín Aparicio Lara](https://www.curadetoledo.com/cursos-de-biblia)

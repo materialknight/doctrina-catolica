@@ -3,36 +3,84 @@ layout: page
 title: Doctrina Católica
 ---
 
-## Obras principales
+## Biblia y Catecismos
 
 <ol>
+
 {% assign index_docs = site.documents | where: "slug", "index" %}
+
 {% for doc in index_docs %}
+
    <li>
       <a href="{{ doc.url | relative_url }}">
          {{ doc.title }}
-         {% if doc.autor %}
-            - {{ doc.autor }}
-         {% endif %}
+         {% if doc.autor %}- {{ doc.autor }}{% endif %}
       </a>
    </li>
+
 {% endfor %}
+
 </ol>
 
-## Obras cortas
+## Fuentes de la Edad Antigua
 
-{% assign opusculos = site.opusculos | sort: "title" %}
+### Siglo I
+
 <ol>
-{% for opusculo in opusculos %}
+
+{% assign siglo_I = site.documents | where: "siglo", "I" %}
+
+{% for doc in siglo_I %}
+
    <li>
-      <a href="{{ opusculo.url | relative_url }}">
-         {{ opusculo.title }}
-         {% if opusculo.autor %}
-            - {{ opusculo.autor }}
-         {% endif %}
+      <a href="{{ doc.url | relative_url }}">
+         {{ doc.title }}
+         {% if doc.autor %}- {{ doc.autor }}{% endif %}
       </a>
    </li>
+
 {% endfor %}
+
+</ol>
+
+### Siglo II
+
+<ol>
+
+{% assign siglo_II = site.documents | where: "siglo", "II" %}
+
+{% for doc in siglo_II %}
+
+   <li>
+      <a href="{{ doc.url | relative_url }}">
+         {{ doc.title }}
+         {% if doc.autor %}- {{ doc.autor }}{% endif %}
+      </a>
+   </li>
+
+{% endfor %}
+
+</ol>
+
+## Fuentes de la Edad Media
+
+### Siglo XIII
+
+<ol>
+
+{% assign siglo_XIII = site.documents | where: "siglo", "XIII" %}
+
+{% for doc in siglo_XIII %}
+
+   <li>
+      <a href="{{ doc.url | relative_url }}">
+         {{ doc.title }}
+         {% if doc.autor %}- {{ doc.autor }}{% endif %}
+      </a>
+   </li>
+
+{% endfor %}
+
 </ol>
 
 ## Documentos eclesiásticos

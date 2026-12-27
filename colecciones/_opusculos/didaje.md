@@ -1,5 +1,6 @@
 ---
 title: Doctrina de los Doce Apóstoles
+siglo: I
 ---
 
 {% include components/toc-auto.html %}
@@ -14,9 +15,9 @@ También la *Didajé* es el testimonio más antiguo de la fidelidad con que la I
 
 El manuscrito que preserva completa la *Didajé* (el *Codex Hierosolymitanus*) fue descubierto en 1873 por el arzobispo Filoteo Bryennios en la biblioteca del Patriarcado Ortodoxo Griego de Constantinopla (hoy Estambul, Turquía).
 
-## Primera Parte: Los Dos Caminos
+## Parte I: Los Dos Caminos
 
-### [1](#c1). El Camino de la Vida y el Primer Mandamiento de esta Doctrina
+### [1](#c1). El Camino de la Vida y el Primer Mandamiento
 {:#c1}
 
 [1, 1](#c1-v1) Existen dos caminos muy diferentes entre sí: el de la vida y el de la muerte.
@@ -37,7 +38,7 @@ El manuscrito que preserva completa la *Didajé* (el *Codex Hierosolymitanus*) f
 [1, 6](#c1-v6) De esto también fue dicho: «Antes de dar limosna, déjala sudar en las manos, hasta que sepas a quién la das».
 {:#c1-v6}
 
-### [2](#c2). El Segundo Mandamiento de esta Doctrina
+### [2](#c2). El Segundo Mandamiento
 {:#c2}
 
 [2, 1](#c2-v1) He aquí el segundo mandamiento de la Doctrina:
@@ -157,7 +158,7 @@ El manuscrito que preserva completa la *Didajé* (el *Codex Hierosolymitanus*) f
 [6, 3](#c6-v3) Y en cuanto a la comida, sé moderado, y no comas lo sacrificado a los ídolos, porque hacerlo es dar culto a dioses muertos.
 {:#c6-v3}
 
-## Segunda Parte: De la Liturgia y de la disciplina
+## Parte II: Sacramentos, liturgia, penitencia y ministerios
 
 ### [7](#c7). Sobre el Bautismo
 {:#c7}
@@ -406,7 +407,7 @@ Lo que aparece al final de este versículo es «La Regla de Plata»: «No hagas 
 [7, 2](#c7-v2) «Otra agua» sería, por ejemplo: agua salada (como la del mar) o estancada (como la de una pila).
 {:#nt-c7-v2}
 
-[8, 1](#c8-v1) En esta obra, como en Mateo [6]({{ "biblia-straubinger/mateo#c6" | relative_url }}), «los hipócritas» son el Israel según la carne que rechazó a Jesús.
+[8, 1](#c8-v1) En esta obra, «los hipócritas» son probablemente el Israel según la carne que rechazó al Señor Jesús. Cp. Mateo [6]({{ "biblia-straubinger/mateo#c6" | relative_url }}).
 {:#nt-c8-v1}
 
 [8, 2](#c8-v2) Cp. Mateo [6, 5]({{ "biblia-straubinger/mateo#c6-v5" | relative_url }})-15.

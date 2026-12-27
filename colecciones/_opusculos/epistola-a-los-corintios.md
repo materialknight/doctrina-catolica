@@ -1,7 +1,7 @@
 ---
 title: Epístola a los Corintios
 autor: Clemente de Roma
-# published: false
+siglo: I
 ---
 
 {% include components/toc-auto.html %}

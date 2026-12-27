@@ -79,6 +79,7 @@ textarea {
       font-size: 29px;
       color: forestgreen;
       hyphens: auto;
+      /* padding-left: 16px; */
       /* font-weight: bold; */
    }
 
@@ -86,18 +87,21 @@ textarea {
       font-size: 25px;
       color: darkgoldenrod;
       hyphens: auto;
+      /* padding-left: 32px; */
       /* font-weight: bold; */
    }
 
    h5 {
       font-size: 22px;
       color: crimson;
+      /* padding-left: 48px; */
       /* font-weight: bold; */
    }
 
    h6 {
       font-size: 19px;
       color: forestgreen;
+      /* padding-left: 64px; */
       /* font-weight: bold; */
    }
 }
