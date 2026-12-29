@@ -336,10 +336,10 @@ S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este di
 [3, 21](#c3-v21) A Este es necesario que lo reciba el cielo hasta los tiempos de la restauración de todas las cosas, de las que Dios ha hablado desde antiguo por boca de sus santos profetas [[\*\*]](#nt-c3-v21).
 {:#c3-v21}
 
-[3, 22](#c3-v22) Porque Moisés ha anunciado: El Señor Dios vuestro os suscitará un profeta de entre vuestros hermanos, como a mí; a Él habéis de escuchar en todo cuanto os diga [[\*\*]](#nt-c3-v22);
+[3, 22](#c3-v22) Porque Moisés ha anunciado: "El Señor Dios vuestro os suscitará un profeta de entre vuestros hermanos, como a mí; a Él habéis de escuchar en todo cuanto os diga [[\*\*]](#nt-c3-v22);
 {:#c3-v22}
 
-[3, 23](#c3-v23) y toda alma que no escuchare a aquel Profeta, será exterminada de en medio del pueblo.
+[3, 23](#c3-v23) y toda alma que no escuchare a aquel Profeta, será exterminada de en medio del pueblo".
 {:#c3-v23}
 
 [3, 24](#c3-v24) Todos los profetas, desde Samuel y los que lo siguieron, todos los que han hablado, han anunciado asimismo estos días [[\*\*]](#nt-c3-v24).
@@ -3506,10 +3506,10 @@ Dante alude a esto en el «Paraíso» por boca de S. Pedro Damián, presentando 
 
 Se entiende por esto «la época en que el universo entero será restaurado, transformado, regenerado con todo lo que contiene. En efecto, según la doctrina bíblica, si la tierra, que participó en cierto modo en los pecados de la humanidad, fue condenada con ella, será también transfigurada con ella al fin de los tiempos. Sobre esta enseñanza, cf. Romanos [8, 19](romanos#c8-v19) ss.; 2 Pedro [3, 10](2-pedro#c3-v10)-13; Apocalipsis [21, 5](apocalipsis#c21-v5), etc.» (Fillion).
 
-[3, 22](#c3-v22) **Os suscitará un profeta**: Este notable pasaje puede traducirse también: «*Os resucitará un profeta*». Según esta interpretación, el célebre vaticinio de Moisés sobre el Mesías (Deuteronomio [18, 15](deuteronomio#c18-v15)) anunciaría que tales profecías habían de cumplirse en Él después de muerto y resucitado.
+[3, 22](#c3-v22) **Os suscitará un profeta**: Este notable pasaje puede traducirse también: «Os *resucitará* un profeta». Según esta interpretación, el célebre vaticinio de Moisés sobre el Mesías (Deuteronomio [18, 15](deuteronomio#c18-v15) y [19](deuteronomio#c18-v19)) anunciaría que tales profecías habían de cumplirse en Él después de muerto y resucitado.
 {:#nt-c3-v22}
 
-Lucas al narrar, y Pedro al hablar aquí, usan en griego el verbo *anastesei* (lo mismo que el texto de Moisés en los LXX, que es la versión citada por S. Pedro), cuyo sentido principal es «*resucitará*», y repiten el mismo verbo en el v. [26](#c3-v26), donde tal sentido es evidente y exclusivo de todo otro: «levantar de entre los muertos». Esta versión tiene en su favor circunstancias importantes, puesto que Pedro está hablando de la *Resurrección* de Jesús, y su intención expresa es aquí (como en [2, 24](#c2-v24) ss., donde usa el mismo verbo), mostrar precisamente que esa resurrección estaba anunciada desde Moisés, como lo estaba por David (véase [2, 25](#c2-v25) ss., cita del Salmo [15, 8](salmos#c15-v8) ss., y [2, 30](#c2-v30), cita del Salmo [131](salmos#c131)).
+Lucas al narrar, y Pedro al hablar aquí, usan en griego el verbo «*anastesei*» (lo mismo que el texto de Moisés en los LXX, que es la versión citada por S. Pedro), cuyo sentido principal es «*resucitará*», y repiten el mismo verbo en el v. [26](#c3-v26), donde tal sentido es evidente y exclusivo de todo otro: «levantar de entre los muertos». Esta versión tiene en su favor circunstancias importantes, puesto que Pedro está hablando de la *Resurrección* de Jesús, y su intención expresa es aquí (como en [2, 24](#c2-v24) ss., donde usa el mismo verbo), mostrar precisamente que esa resurrección estaba anunciada desde Moisés, como lo estaba por David (véase [2, 25](#c2-v25) ss., cita del Salmo [15, 8](salmos#c15-v8) ss., y [2, 30](#c2-v30), cita del Salmo [131](salmos#c131)).
 
 Igual testimonio que estos de Pedro, da Pablo en [13, 33](#c13-v33) ss., con idénticos argumentos y usando el mismo verbo. Por lo demás, Jesús ya lo había dicho a los discípulos de Emaús (uno de los cuales era tal vez el mismo Lucas) llamándolos «necios y tardos de corazón» en comprender que su rechazo por Israel, sus dolores, muerte y resurrección estaban previstos, para lo cual «comenzando por Moisés» les hizo interpretación de las profecías (Lucas [24, 25](lucas#c24-v25)-27). Y el mismo Lucas relata luego que, a fin de hacerles comprender esos anuncios, el divino Maestro «les abrió la inteligencia para que entendiesen las Escrituras» y les dijo que estaba escrito «en Moisés, en los Profetas y en los Salmos» que el Cristo sufriese «y resucitase de entre los muertos al tercer día» (Lucas [24, 44](lucas#c24-v44)-46). Cf. [26, 23](#c26-v23).
 
