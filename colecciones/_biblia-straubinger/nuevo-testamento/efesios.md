@@ -750,7 +750,7 @@ Jesús nos señala especialmente este papel de intercesor que tiene el Santo Esp
 [4, 32](#c4-v32) Aquí está sintetizado el Evangelio, desde el Sermón de la Montaña (Mateo [5](mateo#c5) ss.) hasta el Mandamiento Nuevo de Jesús (Juan [13, 34](juan#c13-v34)).
 {:#nt-c4-v32}
 
-[5, 1](#c5-v1) Sobre la *imitación de Dios*, Cf. Mateo [5, 44](mateo#c5-v44)-48; Lucas [6, 35](lucas#c6-v35) s. y notas.
+[5, 1](#c5-v1) Sobre la *imitación de Dios*, cf. Mateo [5, 44](mateo#c5-v44)-48; Lucas [6, 35](lucas#c6-v35) s. y notas.
 {:#nt-c5-v1}
 
 [5, 2](#c5-v2) **Vivid en amor**: Cf. 1 Corintios [14, 1](1-corintios#c14-v1) y nota.

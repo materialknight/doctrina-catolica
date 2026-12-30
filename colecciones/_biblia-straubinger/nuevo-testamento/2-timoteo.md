@@ -344,7 +344,7 @@ Acerca del éxito obtenido ya entonces por esos «hombres de mentira», anota sa
 [2, 22](#c2-v22)
 {:#nt-c2-v22}
 
-> «El máximo culto le es dado a Dios por la fe, la esperanza y la caridad» (S. Agustín), Cf. 1 Corintios [3, 13](1-corintios#c3-v13).
+> «El máximo culto le es dado a Dios por la fe, la esperanza y la caridad» (S. Agustín). Cf. 1 Corintios [3, 13](1-corintios#c3-v13).
 
 [2, 23](#c2-v23) He aquí un programa de *pedagogía cristiana*: La acumulación de palabras, como medio de la predicación, aunque pueda conseguir éxitos momentáneos y personales, de nada sirve para los fines sobrenaturales del apostolado (Juan [21, 15](juan#c21-v15) ss. y nota). Lo mismo ha de decirse de las disputas y «contiendas de palabras» (v. [14](#c2-v14)), porque no dan fruto espiritual, sino que, al contrario, enojan a los oyentes. Hay que dejar caer simplemente la Palabra del Evangelio, puesto que Jesús nos enseña que esta es una semilla (Mateo [13, 24](mateo#c13-v24); Lucas [8, 11](lucas#c8-v11)).
 {:#nt-c2-v23}

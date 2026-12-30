@@ -410,7 +410,7 @@ Es la doctrina del Salmo [93, 18](salmos#c93-v18): «Apenas pienso: "Mi pie va a
 
 > «Este mandamiento de la **caridad** lo llamó 'nuevo' el divino Legislador, no porque hasta entonces no hubiese ley alguna, divina o natural, que prescribiese el amor entre los hombres, sino porque el modo de amarse entre los cristianos era nuevo y hasta entonces nunca oido. Porque la caridad con que Jesucristo es amado de su Padre, y con la que Él ama a los hombres, esa consiguió Él para sus discípulos y seguidores, *a fin de que sean en Él un corazón y una sola alma*, al modo que Él y el Padre son una sola cosa por naturaleza.» (León XIII, Encíclica «*Sapientiae Christianae*»)
 
-[2, 10](#c2-v10) **No hay en él tropiezo**, pues con ello cumple toda la Ley, según lo enseña San Pablo en Romanos [13, 10](romanos#c13-v10), Cf. [3, 10](#c3-v10) y [14](#c3-v14).
+[2, 10](#c2-v10) **No hay en él tropiezo**, pues con ello cumple toda la Ley, según lo enseña San Pablo en Romanos [13, 10](romanos#c13-v10). Cf. [3, 10](#c3-v10) y [14](#c3-v14).
 {:#nt-c2-v10}
 
 [2, 12](#c2-v12) La expresión afectuosa «hijitos», que aparece varias veces en el curso de la Epístola, indica la colectividad entera de los cristianos. Juan los llama así porque él es su pastor y padre espiritual, y porque es la voluntad del Señor que todos los creyentes en Él nos volvamos párvulos (Mateo [18, 3](mateo#c18-v3)),
