@@ -4923,7 +4923,7 @@ El texto griego dice: «y para él la Ley es digna de fe como el oráculo de Uri
 
 [[448]](#rn-448){:#n-448} [33, 21](#c33-v21) El segundo hemistiquio dice en el griego: «No te enajenes a ninguna carne», es decir, no renuncies a tu autoridad ni a tu propiedad en favor de otro. Véase [22, 6](#c22-v6) y nota; [32, 26](#c32-v26).
 
-[[449]](#rn-449){:#n-449} [33, 23](#c33-v23) **En todas tus cosas mantén la superioridad**: Conserva tu dominio sobre tus bienes para no quedar a merced de los demás. «Pase como acomodación verbal el sentido de: "Procura ser el primero en todas las obras» (Cardenal Gomá, Biblia y Predicación p. 173).
+[[449]](#rn-449){:#n-449} [33, 23](#c33-v23) **En todas tus cosas mantén la superioridad**: Conserva tu dominio sobre tus bienes para no quedar a merced de los demás. «Pase como acomodación verbal el sentido de: "Procura ser el primero en todas las obras"» (Cardenal Gomá, Biblia y Predicación p. 173).
 
 [[450]](#rn-450){:#n-450} [33, 25](#c33-v25) ss. En Proverbios [29, 21](proverbios#c29-v21) y nota, se explican estas sabias normas, que a primera vista parecen duras, pero que están llenas de caridad y sabiduría para el verdadero bien de los esclavos de aquel tiempo (v. [30](#c33-v30)). Véase también Proverbios [26, 3](proverbios#c26-v3); [29, 19](proverbios#c29-v19) y notas.
 
@@ -5281,7 +5281,11 @@ Sobre la esperanza cristiana, véase que la muerte es dulce al hombre necesitado
 
 [[586]](#rn-586){:#n-586} [43, 30](#c43-v30) ss.
 
-> «Cuanto puedas, tanto atrévete, pues Él es mayor que toda alabanza, y no eres capaz de alabarlo bastante" (Santo Tomás, en el himno eucarístico "*Lauda Sion*"). "El Señor es grande y digno de suma alabanza; su grandeza es insondable", dice el Real Profeta en el Salmo [144](salmos#c144) (v. [3](salmos#c144-v3)). "Por más que se diga, se vea y se sepa de Dios, esta vista, estas palabras y estas ciencias no son, en realidad, lo que una gota de agua en el océano» (San Cipriano, «*Quod idola non sunt dii*»).
+> «Cuanto puedas, tanto atrévete, pues Él es mayor que toda alabanza, y no eres capaz de alabarlo bastante» (Santo Tomás, en el himno eucarístico «*Lauda Sion*»).
+
+«El Señor es grande y digno de suma alabanza; su grandeza es insondable», dice el Real Profeta en el Salmo [144](salmos#c144) (v. [3](salmos#c144-v3)).
+
+> «Por más que se diga, se vea y se sepa de Dios, esta vista, estas palabras y estas ciencias no son, en realidad, lo que una gota de agua en el océano» (San Cipriano, «*Quod idola non sunt dii*»).
 
 [[587]](#rn-587){:#n-587} [44, 1](#c44-v1) Desde aquí hasta [50, 26](#c50-v26) se agregan los elogios de los **varones ilustres** del pueblo de Dios. Su fin es mostrar cuántas y cuán grandes cosas la Sabiduría de Dios obró en ellos y por ellos, para que la gloria sea dada toda a Él, único a quien pertenece. Véase Hechos [14, 2](hechos#c14-v2); [15, 12](hechos#c15-v12); Efesios [2, 9](efesios#c2-v9); Salmos [20, 6](salmos#c20-v6); [148, 13](salmos#c148-v13) y notas. Sobre este pasaje tenemos un fragmento de Orígenes que dice:
 
@@ -5411,7 +5415,7 @@ Los vv. [1](#c44-v1)-15 forman la Epístola de la Misa Común de Confesores Pont
 
 [[635]](#rn-635){:#n-635} [47, 14](#c47-v14) **Aquel**: su padre David.
 
-[[636]](#rn-636){:#n-636} [47, 15](#c47-v15) Alusión al nombre de Salomón, que significa «Pacífico».
+[[636]](#rn-636){:#n-636} [47, 15](#c47-v15) Alusión al nombre de *Salomón*, que significa «Pacífico».
 
 > «En atención a David y sus virtudes, Dios contuvo por algún tiempo a los enemigos de Israel, para que Salomón pudiera reinar en paz» (Fillion).
 
@@ -5423,31 +5427,37 @@ Los vv. [1](#c44-v1)-15 forman la Epístola de la Misa Común de Confesores Pont
 
 [[640]](#rn-640){:#n-640} [47, 24](#c47-v24) **Los nietos de su escogido**: es decir, los descendientes de David, por amor al cual Dios prometió no apartar su misericordia de Salomón. Véase 2 Samuel [7, 13](2-samuel#c7-v13) ss.; Salmo [88, 31](salmos#c88-v31)-38 y notas.
 
-[[641]](#rn-641){:#n-641} [47, 28](#c47-v28) Con el consejo que le habían dado a Roboam los jóvenes amigos (1 Reyes [12, 10](1-reyes#c12-v10) s.). Solo le quedaron fieles las tribus de Judá y Benjamín.
+[[641]](#rn-641){:#n-641} [47, 28](#c47-v28) Con el **consejo** que le habían dado a Roboam los jóvenes amigos (1 Reyes [12, 10](1-reyes#c12-v10) s.). Solo le quedaron fieles las tribus de Judá y Benjamín.
 
-[[642]](#rn-642){:#n-642} [47, 30](#c47-v30) Por sus pecados fue destruido el reino de Israel y sus habitantes fueron conducidos a Asiria en 722 a. C. o sea, 135 años antes del cautiverio de Judá en Babilonia (2 Reyes [17, 6](2-reyes#c17-v6) y nota; 25, 8 ss.).
+[[642]](#rn-642){:#n-642} [47, 30](#c47-v30) Por sus pecados fue destruido el reino de Israel y sus habitantes fueron conducidos a Asiria en 722 a. C. o sea, 135 años antes del cautiverio de Judá en Babilonia (2 Reyes [17, 6](2-reyes#c17-v6) y nota; [25, 8](2-reyes#c25-v8) ss.).
 
-[[643]](#rn-643){:#n-643} [48, 1](#c48-v1) Como ardientes teas, por el celo en que ardía por el honor de Dios sin temor a los hombres. Elías es siempre el profeta de fuego (vv. [3](#c48-v3) y [9](#c48-v9)), inflamado de santo celo por la causa de Dios (1 Reyes [17, 1](1-reyes#c17-v1); [18, 21](1-reyes#c18-v21) y notas). De ahí que lo persiguiese la envidia (v. [2](#c48-v2)). Véase Juan [15, 19](#c15-v19).
+[[643]](#rn-643){:#n-643} [48, 1](#c48-v1) **Como ardientes teas**, por el celo en que ardía por el honor de Dios sin temor a los hombres. Elías es siempre el profeta de fuego (vv. [3](#c48-v3) y [9](#c48-v9)), inflamado de santo celo por la causa de Dios (1 Reyes [17, 1](1-reyes#c17-v1); [18, 21](1-reyes#c18-v21) y notas). De ahí que lo persiguiese la envidia (v. [2](#c48-v2)). Véase Juan [15, 19](#c15-v19).
 
 [[644]](#rn-644){:#n-644} [48, 3](#c48-v3) Véase 1 Reyes cap. [17](1-reyes#c17).
 
 **Hizo bajar fuego**: Dos veces sobre los soldados y una vez en el sacrificio en el monte Carmelo (2 Reyes [1, 9](2-reyes#c1-v9) ss.; 1 Reyes [18, 38](1-reyes#c18-v38)).
 
-[[645]](#rn-645){:#n-645} [48, 5](#c48-v5) s. Véase 1 Reyes [17, 17](1-reyes#c17-v17) ss.; [21, 21](1-reyes#c21-v21); 2 Reyes [1, 4](2-reyes#c1-v4) y [16](2-reyes#c1-v16), etc. En virtud de la palabra del Señor, o sea, el Verbo que es la Vida (Juan [1, 4](juan#c1-v4)) y resucita a los muertos (Juan [5, 21](juan#c5-v21)). ¿Cuánto más no transformará las almas esa Palabra, que es la santidad misma?
+[[645]](#rn-645){:#n-645} [48, 5](#c48-v5) s. Véase 1 Reyes [17, 17](1-reyes#c17-v17) ss.; [21, 21](1-reyes#c21-v21); 2 Reyes [1, 4](2-reyes#c1-v4) y [16](2-reyes#c1-v16), etc.
 
-[[646]](#rn-646){:#n-646} [48, 7](#c48-v7) Véase 1 Reyes [19, 1](1-reyes#c19-v1) ss. Horeb es sinónimo de Sinaí.
+**En virtud de la palabra del Señor**: o sea, el Verbo que es la Vida (Juan [1, 4](juan#c1-v4)) y resucita a los muertos (Juan [5, 21](juan#c5-v21)). ¿Cuánto más no transformará las almas esa Palabra, que es la santidad misma?
+
+[[646]](#rn-646){:#n-646} [48, 7](#c48-v7) Véase 1 Reyes [19, 1](1-reyes#c19-v1) ss. **Horeb** es sinónimo de Sinaí.
 
 [[647]](#rn-647){:#n-647} [48, 8](#c48-v8) s. Véase 1 Reyes [19, 15](1-reyes#c19-v15) ss.; 2 Reyes [9, 1](2-reyes#c9-v1) ss.; 2 Reyes [2, 11](2-reyes#c2-v11).
 
-[[648]](#rn-648){:#n-648} [48, 10](#c48-v10) s. El profeta Elías volverá al fin (Malaquías [4, 6](malaquias#c4-v6)). Esta segunda venida de Elías se cumplió ya en cierto modo en San Juan Bautista (Mateo [17, 11](mateo#c17-v11) ss.). Según los santos Padres, la segunda venida del gran profeta no solamente convertirá a los judíos, sino que hará florecer también en la Iglesia la antigua piedad. Como aquí se anuncia, también restablecerá Elías las tribus del pueblo de Israel. Cf. [36, 13](#c36-v13); Mateo [19, 28](mateo#c19-v28); Lucas [22, 29](lucas#c22-v29) s. Tú estás escrito: es decir, "determinado en las Escrituras santas, para aplacar a Dios antes de su furor en la destrucción final del mundo, increpando a su tiempo al pueblo, y reconciliando a Dios con Israel, su hijo, y restituyendo el reino israelítico" (Jünemann).
+[[648]](#rn-648){:#n-648} [48, 10](#c48-v10) s. El profeta Elías volverá al fin (Malaquías [4, 6](malaquias#c4-v6)). Esta segunda venida de Elías se cumplió ya en cierto modo en San Juan Bautista (Mateo [17, 11](mateo#c17-v11) ss.). Según los santos Padres, la segunda venida del gran profeta no solamente convertirá a los judíos, sino que hará florecer también en la Iglesia la antigua piedad. Como aquí se anuncia, también restablecerá Elías las tribus del pueblo de Israel. Cf. [36, 13](#c36-v13); Mateo [19, 28](mateo#c19-v28); Lucas [22, 29](lucas#c22-v29) s.
 
-[[649]](#rn-649){:#n-649} [48, 12](#c48-v12) Notable testimonio de la inmortalidad del alma. El texto griego dice: ¡Felices los que te verán y estarán adornados por el amor! Porque también nosotros ciertamente viviremos.
+**Tú estás escrito**: es decir, «determinado en las Escrituras santas, para aplacar a Dios antes de su furor en la destrucción final del mundo, increpando a su tiempo al pueblo, y reconciliando a Dios con Israel, su hijo, y restituyendo el reino israelítico» (Jünemann).
+
+[[649]](#rn-649){:#n-649} [48, 12](#c48-v12) Notable testimonio de la inmortalidad del alma. El texto griego dice: «¡Felices los que te verán y estarán adornados por el amor! Porque también nosotros ciertamente viviremos».
 
 [[650]](#rn-650){:#n-650} [48, 14](#c48-v14) **Profetizó su cuerpo**: es decir, obró milagrosamente, resucitando a un muerto al solo contacto con su cuerpo (2 Reyes [13, 21](2-reyes#c13-v21)). Cf. [49, 18](#c49-v18).
 
-[[651]](#rn-651){:#n-651} [48, 16](#c48-v16) Ni se arrepintió. Véase 2 Crónicas [36, 14](2-cronicas#c36-v14), ss. y nota. Lo mismo sucederá en los tiempos del fin (Apocalipsis [9, 21](apocalipsis#c9-v21); [16, 9](apocalipsis#c16-v9)).
+[[651]](#rn-651){:#n-651} [48, 16](#c48-v16) **Ni se arrepintió**: Véase 2 Crónicas [36, 14](2-cronicas#c36-v14), ss. y nota. Lo mismo sucederá en los tiempos del fin (Apocalipsis [9, 21](apocalipsis#c9-v21); [16, 9](apocalipsis#c16-v9)).
 
-[[652]](#rn-652){:#n-652} [48, 19](#c48-v19) **Su ciudad**: Jerusalén. Véase 2 Crónicas [32, 3](2-cronicas#c32-v3), [4](2-cronicas#c32-v4), [30](2-cronicas#c32-v30). Condujo el agua: hizo un canal subterráneo desde la fuente Gihón (hoy día fuente de María) hasta la piscina de Siloé (2 Reyes [20, 20](2-reyes#c20-v20); 2 Crónicas [32, 30](2-cronicas#c32-v30)). Una inscripción descubierta en 1880, que hoy se halla en Constantinopla, da cuenta de ese prodigioso trabajo, ejecutado muy rápidamente, trabajando los obreros desde ambos extremos, lo cual produjo una desviación que se solucionó haciendo un codo. Se atribuye a esa inscripción, la fecha de 704 a. C. que coincide con el reinado de Ezequías. Véase en 2 Reyes [18, 27](2-reyes#c18-v27) cómo Senaquerib se burlaba de la Jerusalén sitiada, creyendo que perecería de sed, sin sospechar que existía este acueducto. El mismo lo imitó luego para llevar al interior de Nínive las aguas del río Gómel por un conducto subterráneo que acaba de ser descubierto.
+[[652]](#rn-652){:#n-652} [48, 19](#c48-v19) **Su ciudad**: Jerusalén. Véase 2 Crónicas [32, 3](2-cronicas#c32-v3), [4](2-cronicas#c32-v4), [30](2-cronicas#c32-v30).
+
+**Condujo el agua**: hizo un canal subterráneo desde la fuente Gihón (hoy día fuente de María) hasta la piscina de Siloé (2 Reyes [20, 20](2-reyes#c20-v20); 2 Crónicas [32, 30](2-cronicas#c32-v30)). Una inscripción descubierta en 1880, que hoy se halla en Constantinopla, da cuenta de ese prodigioso trabajo, ejecutado muy rápidamente, trabajando los obreros desde ambos extremos, lo cual produjo una desviación que se solucionó haciendo un codo. Se atribuye a esa inscripción, la fecha de 704 a. C. que coincide con el reinado de Ezequías. Véase en 2 Reyes [18, 27](2-reyes#c18-v27) cómo Senaquerib se burlaba de la Jerusalén sitiada, creyendo que perecería de sed, sin sospechar que existía este acueducto. El mismo lo imitó luego para llevar al interior de Nínive las aguas del río Gómel por un conducto subterráneo que acaba de ser descubierto.
 
 [[653]](#rn-653){:#n-653} [48, 20](#c48-v20) ss. Sobre **Senaquerib** y su expedición contra Jerusalén, véase 2 Reyes caps. [18](2-reyes#c18) y [19](2-reyes#c19); 2 Crónicas [32, 1](2-cronicas#c32-v1) ss.; Isaías [37, 1](isaias#c37-v1) ss.
 
@@ -5459,63 +5469,77 @@ Los vv. [1](#c44-v1)-15 forman la Epístola de la Misa Común de Confesores Pont
 
 Esta importante revelación nos ayuda a descubrir el alcance de muchos misteriosos anuncios de Isaías, y explica que si esas profecías no se han cumplido aún, a pesar de ser del Antiguo Testamento, es porque se refieren a los tiempos finales (cf. por ejemplo Isaías [59, 20](isaias#c59-v20), citado por San Pablo en Romanos [11, 26](romanos#c11-v26); o también Jeremías [31, 31](jeremias#c31-v31) ss., citados en Hebreos [8, 8](hebreos#c8-v8) ss.). Ello muestra que el Antiguo Testamento no es un libro exclusivamente de los judíos, sino que forma parte de la revelación cristiana, lo mismo que el Evangelio, donde Jesús lo cita a cada paso (cf. Pío XI, Encíclica «*Mit Brennender Sorge*»; Nehemías [13, 1](nehemias#c13-v1) y nota). Véase Isaías [66, 10](isaias#c66-v10).
 
-[[656]](#rn-656){:#n-656} [49, 1](#c49-v1) Sobre Josías, rey de Judá y restaurador del culto, véase 2 Reyes caps. [22](2-reyes#c22) y [23](2-reyes#c23); 2 Crónicas caps. [34](2-cronicas#c34) y [35](2-cronicas#c35). Su obra principal fue la destrucción de los altares de los ídolos.
+[[656]](#rn-656){:#n-656} [49, 1](#c49-v1) Sobre **Josías**, rey de Judá y restaurador del culto, véase 2 Reyes caps. [22](2-reyes#c22) y [23](2-reyes#c23); 2 Crónicas caps. [34](2-cronicas#c34) y [35](2-cronicas#c35). Su obra principal fue la destrucción de los altares de los ídolos.
 
-[[657]](#rn-657){:#n-657} [49, 5](#c49-v5) A excepción de David: Sobre esta admirable absolución véase [47, 9](#c47-v9) y nota.
+[[657]](#rn-657){:#n-657} [49, 5](#c49-v5) **A excepción de David**: Sobre esta admirable absolución véase [47, 9](#c47-v9) y nota.
 
 [[658]](#rn-658){:#n-658} [49, 8](#c49-v8) Se refiere a los babilonios que destruyeron la Ciudad Santa en 587 a. C. (2 Reyes [25, 8](2-reyes#c25-v8) ss.) en castigo de los crímenes de los reyes y del pueblo.
 
-[[659]](#rn-659){:#n-659} [49, 9](#c49-v9) Alude al profeta Jeremías consagrado desde el seno materno (Jeremías [1, 4](jeremias#c1-v4)), pero maltratado por el rey y el pueblo (Jeremías [37, 14](jeremias#c37-v14) ss.; [38, 4](jeremias#c38-v4) ss.). Para trastornar, etc.: Véase Jeremías [1, 10](jeremias#c1-v10).
+[[659]](#rn-659){:#n-659} [49, 9](#c49-v9) Alude al profeta *Jeremías* consagrado desde el seno materno (Jeremías [1, 4](jeremias#c1-v4)), pero maltratado por el rey y el pueblo (Jeremías [37, 14](jeremias#c37-v14) ss.; [38, 4](jeremias#c38-v4) ss.).
 
-[[660]](#rn-660){:#n-660} [49, 10](#c49-v10) Sobre ese espectáculo de gloria véase Ezequiel [1, 4](ezequiel#c1-v4) ss. El hebreo dice; él menciona también a Job... que practicó todos los caminos justos (Ezequiel [14, 14](ezequiel#c14-v14) y [20](ezequiel#c14-v20)). Como observa San Jerónimo, Ezequiel profetizaba en Babilonia las mismas cosas que Jeremías en Jerusalén. Cf. Jeremías [30, 3](jeremias#c30-v3) y nota.
+**Para trastornar**, etc.: Véase Jeremías [1, 10](jeremias#c1-v10).
 
-[[661]](#rn-661){:#n-661} [49, 12](#c49-v12) Se refiere a los doce Profetas Menores que están en la Biblia. Reverdezcan: Cf. [46, 14](#c46-v14) y nota. Se salvaron a sí mismos por la virtud de la fe. Otras traducciones según el hebreo y el griego: y le aseguraron (a Jacob) mediante la promesa de salud (Bover-Cantera), o: le confortaron con una segunda esperanza (Nácar-Colunga), es decir, con la esperanza y la fe en el Mesías.
+[[660]](#rn-660){:#n-660} [49, 10](#c49-v10) Sobre ese **espectáculo de gloria**, véase Ezequiel [1, 4](ezequiel#c1-v4) ss. El hebreo dice: «él menciona también a Job... que practicó todos los caminos justos» (Ezequiel [14, 14](ezequiel#c14-v14) y [20](ezequiel#c14-v20)). Como observa San Jerónimo, Ezequiel profetizaba en Babilonia las mismas cosas que Jeremías en Jerusalén. Cf. Jeremías [30, 3](jeremias#c30-v3) y nota.
+
+[[661]](#rn-661){:#n-661} [49, 12](#c49-v12) Se refiere a los doce Profetas Menores que están en la Biblia.
+
+**Reverdezcan**: Cf. [46, 14](#c46-v14) y nota.
+
+**Se salvaron a sí mismos por la virtud de la fe**: Otras traducciones según el hebreo y el griego: «y le aseguraron (a Jacob) mediante la promesa de salud» (Bover-Cantera), o: «le confortaron con una segunda esperanza» (Nácar-Colunga), es decir, con la esperanza y la fe en el Mesías.
 
 [[662]](#rn-662){:#n-662} [49, 13](#c49-v13) Véase Esdras [3, 2](esdras#c3-v2); Ageo [1, 12](ageo#c1-v12); [2, 24](ageo#c2-v24).
 
-[[663]](#rn-663){:#n-663} [49, 14](#c49-v14) Jesús, (o Josué), el Sumo Sacerdote que después del cautiverio babilónico, juntamente con Zorobabel, dirigió la reedificación del Templo (Esdras [3, 2](esdras#c3-v2); Zacarías [3, 1](zacarias#c3-v1)). Destinado para gloria sempiterna: esto es, como observan los expositores, porque tendría el sumo honor de recibir al Mesías (Ageo [2, 8](ageo#c2-v8)), si bien el mismo Jesús debía luego anunciar (Mateo 24) su tremenda destrucción por los romanos, que se produjo el año 70 y dura todavía. Cf. Ezequiel cap. [40](ezequiel#c40)-48.
+[[663]](#rn-663){:#n-663} [49, 14](#c49-v14) **Jesús**, (o Josué): el Sumo Sacerdote que después del cautiverio babilónico, juntamente con Zorobabel, dirigió la reedificación del Templo (Esdras [3, 2](esdras#c3-v2); Zacarías [3, 1](zacarias#c3-v1)).
+
+**Destinado para gloria sempiterna**: esto es, como observan los expositores, porque tendría el sumo honor de recibir al Mesías (Ageo [2, 8](ageo#c2-v8)), si bien el mismo Jesús debía luego anunciar (Mateo [24](mateo#c24)) su tremenda destrucción por los romanos, que se produjo el año 70 y dura todavía. Cf. Ezequiel cap. [40](ezequiel#c40)-48.
 
 [[664]](#rn-664){:#n-664} [49, 15](#c49-v15) Véase Nehemías [3, 1](nehemias#c3-v1)-31; [6, 15](nehemias#c6-v15).
 
-[[665]](#rn-665){:#n-665} [49, 16](#c49-v16) Sobre Henoc, que vivió antes del Diluvio y fue arrebatado de la tierra porque agradó a Dios, véase Génesis [5, 24](genesis#c5-v24). Cf. [44, 16](#c44-v16) y nota.
+[[665]](#rn-665){:#n-665} [49, 16](#c49-v16) Sobre **Henoc**, que vivió antes del Diluvio y fue arrebatado de la tierra porque agradó a Dios, véase Génesis [5, 24](genesis#c5-v24). Cf. [44, 16](#c44-v16) y nota.
 
 [[666]](#rn-666){:#n-666} [49, 17](#c49-v17) Véase en Génesis caps. [37](genesis#c37) ss. la maravillosa historia de José.
 
-[[667]](#rn-667){:#n-667} [49, 18](#c49-v18) Visitados: El texto griego dice guardados (cf. Génesis [50, 24](genesis#c50-v24) s.; Éxodo [13, 19](exodo#c13-v19)). Profetizaron después de su muerte: es tal vez un agregado tomado de 48, 14.
+[[667]](#rn-667){:#n-667} [49, 18](#c49-v18) **Visitados**: El texto griego dice «guardados» (cf. Génesis [50, 24](genesis#c50-v24) s.; Éxodo [13, 19](exodo#c13-v19)).
 
-[[668]](#rn-668){:#n-668} [49, 19](#c49-v19) Sobre Set véase Génesis [4, 25](genesis#c4-v25); [6, 1](genesis#c6-v1); sobre Sem, Génesis [5, 31](genesis#c5-v31). El hebreo y el siríaco añaden a Enós, primero que invocó el nombre de Yahvé (Génesis [4, 26](genesis#c4-v26)). Las palabras por razón de su origen faltan en el hebreo y el griego. Nótese de todas maneras la magnanimidad con que Dios lo trata aquí, no obstante su pecado (cf. 1 Timoteo [2, 13](1-timoteo#c2-v13)), por lo cual hemos de guardarnos de despreciarlo, o de creer que nosotros en su lugar hubiéramos obrado mejor.
+**Profetizaron después de su muerte**: es tal vez un agregado tomado de [48, 14](#c48-v14).
 
-[[669]](#rn-669){:#n-669} [50, 1](#c50-v1) Se trata del Sumo Sacerdote Simón II, hijo de Onías II, que vivió hacia el año 200 a. C. Sus acciones heroicas se narran en el llamado III Libro de los Macabeos. La casa: así se llama en hebreo el templo del Señor. Onías es forma griega derivada del hebreo Johanán o sea Juan.
+[[668]](#rn-668){:#n-668} [49, 19](#c49-v19) Sobre **Set**, véase Génesis [4, 25](genesis#c4-v25); [6, 1](genesis#c6-v1); sobre **Sem**, Génesis [5, 31](genesis#c5-v31). El hebreo y el siríaco añaden a Enós, primero que invocó el nombre de Yahvé (Génesis [4, 26](genesis#c4-v26)). Las palabras «por razón de su origen» faltan en el hebreo y el griego. Nótese de todas maneras la magnanimidad con que Dios lo trata aquí, no obstante su pecado (cf. 1 Timoteo [2, 13](1-timoteo#c2-v13)), por lo cual hemos de guardarnos de despreciarlo, o de creer que nosotros en su lugar hubiéramos obrado mejor.
+
+[[669]](#rn-669){:#n-669} [50, 1](#c50-v1) Se trata del Sumo Sacerdote **Simón II**, hijo de Onías II, que vivió hacia el año 200 a. C. Sus acciones heroicas se narran en el llamado III Libro de los Macabeos.
+
+**La casa**: así se llama en hebreo el templo del Señor.
+
+**Onías** es forma griega derivada del hebreo «Johanán» o sea «Juan».
 
 [[670]](#rn-670){:#n-670} [50, 6](#c50-v6) ss. En doce imágenes se traza el elogio de un digno Pontífice, acentuando con estos símbolos todo lo que el buen sacerdote y pastor ha de ser para el bien de la grey, y especialmente para la sana doctrina (1 Timoteo [3, 2](1-timoteo#c3-v2); Tito [1, 7](tito#c1-v7); Hechos [20, 28](hechos#c20-v28) ss.). Nótese el contraste con lo que Jesús había de enrostrar a los fariseos en Lucas [11, 46](lucas#c11-v46)-54 y Mateo cap. [23](mateo#c23). Cf. Jeremías [8, 8](jeremias#c8-v8) s.
 
-[[671]](#rn-671){:#n-671} [50, 8](#c50-v8) Y como el árbol del incienso, etc.: Otra traducción: como la vegetación del Líbano en días de verano.
+[[671]](#rn-671){:#n-671} [50, 8](#c50-v8) **Y como el árbol del incienso**, etc.: Otra traducción: «como la vegetación del Líbano en días de verano».
 
 [[672]](#rn-672){:#n-672} [50, 13](#c50-v13) Las porciones de los sacrificios que el Sumo Sacerdote tenía que ofrecer (Levítico [3, 16](levitico#c3-v16); [4, 16](levitico#c4-v16) ss.) o las ofrendas que le correspondían.
 
-[[673]](#rn-673){:#n-673} [50, 16](#c50-v16) Extendía las manos: igual hace hoy el sacerdote, en el "Hanc igitur" de la Misa, sobre las especies que han de convertirse en la divina Víctima, como imponiendo sobre Jesús-Hostia la pesada carga de nuestras culpas. Véase en Números [15, 5](numeros#c15-v5); [28, 7](numeros#c28-v7); Génesis [49, 11](genesis#c49-v11); Deuteronomio [32, 14](deuteronomio#c32-v14); 1 Macabeos [6, 34](1-macabeos#c6-v34), etc., estos ritos de exquisito simbolismo como figuras del Sacrificio Eucarístico.
+[[673]](#rn-673){:#n-673} [50, 16](#c50-v16) **Extendía las manos**: igual hace hoy el sacerdote, en el «*Hanc igitur*» de la Misa, sobre las especies que han de convertirse en la divina Víctima, como imponiendo sobre Jesús-Hostia la pesada carga de nuestras culpas. Véase en Números [15, 5](numeros#c15-v5); [28, 7](numeros#c28-v7); Génesis [49, 11](genesis#c49-v11); Deuteronomio [32, 14](deuteronomio#c32-v14); 1 Macabeos [6, 34](1-macabeos#c6-v34), etc., estos ritos de exquisito simbolismo como figuras del Sacrificio Eucarístico.
 
-[[674]](#rn-674){:#n-674} [50, 18](#c50-v18) Para recuerdo: para que Dios se acordase de su pueblo. La Liturgia de Israel era muy ruidosa, como todas las manifestaciones de los pueblos orientales. Véase [45, 11](#c45-v11); Esdras [3, 13](esdras#c3-v13) y nota.
+[[674]](#rn-674){:#n-674} [50, 18](#c50-v18) **Para recuerdo**: para que Dios se acordase de su pueblo. La Liturgia de Israel era muy ruidosa, como todas las manifestaciones de los pueblos orientales. Véase [45, 11](#c45-v11); Esdras [3, 13](esdras#c3-v13) y nota.
 
-[[675]](#rn-675){:#n-675} [50, 21](#c50-v21) Al Señor altísimo: el texto griego simple y hermosamente: al Misericordioso. Véase [51, 4](#c51-v4) y nota.
+[[675]](#rn-675){:#n-675} [50, 21](#c50-v21) **Al Señor altísimo**: el texto griego simple y hermosamente: «al Misericordioso». Véase [51, 4](#c51-v4) y nota.
 
-[[676]](#rn-676){:#n-676} [50, 22](#c50-v22) Recuerda la solemne ceremonia de la bendición del pueblo. El Sumo Sacerdote, cuando bendecía al pueblo, pronunciaba tres veces el nombre de Dios. Véase en Números [6, 23](numeros#c6-v23) ss. esa admirable fórmula trinitaria, en cuyo segundo término se invoca sobre el pueblo el Rostro de Dios y su Misericordia (en el hebreo Gracia), cosas ambas que se confunden con el Verbo Encarnado (Hebreos [1, 3](hebreos#c1-v3); Juan [1, 17](juan#c1-v17) s.; Efesios [2, 4](efesios#c2-v4) s.); en tanto que el tercero implora una nueva efusión del Rostro Divino y de su paz, que es don del Espíritu Santo (cf. Juan [14, 16](juan#c14-v16) y [26](juan#c14-v26); Gálatas [5, 22](galatas#c5-v22); Romanos [14, 17](romanos#c14-v17)).
+[[676]](#rn-676){:#n-676} [50, 22](#c50-v22) Recuerda la solemne ceremonia de la bendición del pueblo. El Sumo Sacerdote, cuando bendecía al pueblo, pronunciaba tres veces el nombre de Dios. Véase en Números [6, 23](numeros#c6-v23) ss. esa admirable fórmula trinitaria, en cuyo segundo término se invoca sobre el pueblo el «Rostro de Dios y su Misericordia» (en el hebreo: «Gracia»), cosas ambas que se confunden con el Verbo Encarnado (Hebreos [1, 3](hebreos#c1-v3); Juan [1, 17](juan#c1-v17) s.; Efesios [2, 4](efesios#c2-v4) s.); en tanto que el tercero implora una nueva efusión del Rostro Divino y de su paz, que es don del Espíritu Santo (cf. Juan [14, 16](juan#c14-v16) y [26](juan#c14-v26); Gálatas [5, 22](galatas#c5-v22); Romanos [14, 17](romanos#c14-v17)).
 
 [[677]](#rn-677){:#n-677} [50, 26](#c50-v26) El texto hebreo agrega aquí un augurio a los sacerdotes para que el Señor les prolongue sin fin los favores que hizo a Simón (vv. [6](#c50-v6) ss.) y el pacto que prometió a Fineés ([45, 30](#c45-v30)).
 
 [[678]](#rn-678){:#n-678} [50, 27](#c50-v27) Véase Proverbios [6, 16](proverbios#c6-v16) ss. y nota.
 
-[[679]](#rn-679){:#n-679} [50, 28](#c50-v28) En el monte Seír vivían los idumeos, descendientes de Esaú y enemigos del pueblo de Israel, como lo fueron también los filisteos. Por el pueblo insensato, han de entenderse los samaritanos, cuyo centro era Siquem. Los llama insensatos porque mezclaban la verdadera religión con la idolatría (2 Reyes [17, 24](2-reyes#c17-v24)-41).
+[[679]](#rn-679){:#n-679} [50, 28](#c50-v28) En el monte **Seír** vivían los idumeos, descendientes de Esaú y enemigos del pueblo de Israel, como lo fueron también los filisteos. Por el **pueblo insensato**, han de entenderse los samaritanos, cuyo centro era Siquem. Los llama insensatos porque mezclaban la verdadera religión con la idolatría (2 Reyes [17, 24](2-reyes#c17-v24)-41).
 
-[[680]](#rn-680){:#n-680} [50, 29](#c50-v29) Restauró: reiteró la sabiduría de los antiguos, tal cual está asentada en los libros sagrados.
+[[680]](#rn-680){:#n-680} [50, 29](#c50-v29) **Restauró**: reiteró la sabiduría de los antiguos, tal cual está asentada en los libros sagrados.
 
-[[681]](#rn-681){:#n-681} [50, 30](#c50-v30) El que practica: El texto hebreo dice: el que medita. La práctica viene precisamente de esa meditación. Cf. Salmo [118, 11](salmos#c118-v11) y nota.
+[[681]](#rn-681){:#n-681} [50, 30](#c50-v30) **El que practica**: El texto hebreo dice: «el que medita». La práctica viene precisamente de esa meditación. Cf. Salmo [118, 11](salmos#c118-v11) y nota.
 
 [[682]](#rn-682){:#n-682} [51, 1](#c51-v1) Esta bellísima oración se inspira en los Salmos, especialmente en el Salmo [17](salmos#c17) y su paralelo, el himno de acción de gracias del rey David (2 Samuel cap. [22](2-samuel#c22)). La Iglesia la emplea en el Común de Vírgenes Mártires.
 
 [[683]](#rn-683){:#n-683} [51, 4](#c51-v4) Nada más precioso que asociar (como aquí se nos enseña), la misericordia al Nombre mismo de Dios ([50, 21](#c50-v21) y nota). Él se reveló a Moisés como el Ser por antonomasia (Éxodo [3, 14](exodo#c3-v14)), pero hoy, después del Evangelio, sabemos mucho más, pues se nos han revelado los secretos escondidos desde los siglos (Colosenses [1, 26](colosenses#c1-v26)) y aun a los ángeles (Efesios [3, 9](efesios#c3-v9) s.). El mayor de todos es el que nos descubre que Dios es Amor (1 Juan [4, 8](1-juan#c4-v8) y [16](1-juan#c4-v16)). A este Nombre, que mejor indica su corazón de Padre, se añade, dice un autor, a manera de apellido o atributo esencial, la misericordia, según lo vemos comparando Lucas [6, 36](lucas#c6-v36) con Mateo [5, 48](mateo#c5-v48) y lo confirman innumerables textos como Efesios [2, 4](efesios#c2-v4). Ya desde el Génesis se nos muestra esa característica del Padre que se inclina con preferencia sobre la miseria (Génesis [3, 15](genesis#c3-v15); [8, 21](genesis#c8-v21) y notas), según había de enseñarlo Jesús, especialmente en la parábola del hijo pródigo (Lucas [15, 11](lucas#c15-v11) ss.) y David muchas veces (Salmos [77, 37](salmos#c77-v37) s.; [102, 13](salmos#c102-v13) y notas). Cf. Mons. Guerry «Hacia el Padre».
 
-[[684]](#rn-684){:#n-684} [51, 7](#c51-v7) Infierno, en hebreo scheol: la muerte, el sepulcro. Lo mismo en el v. [9](#c51-v9). Véase [17, 25](#c17-v25); Salmo [6, 6](salmos#c6-v6) y notas.
+[[684]](#rn-684){:#n-684} [51, 7](#c51-v7) **Infierno**: En hebreo, «*scheol*»: la muerte, el sepulcro. Lo mismo en el v. [9](#c51-v9). Véase [17, 25](#c17-v25); Salmo [6, 6](salmos#c6-v6) y notas.
 
 [[685]](#rn-685){:#n-685} [51, 11](#c51-v11) s. Acordarnos de las misericordias pasadas es uno de los grandes secretos que nos da la Escritura para sostenernos en la confianza (Salmos [76, 11](salmos#c76-v11) ss.; [62, 7](salmos#c62-v7) y notas; Romanos [5, 1](romanos#c5-v1)-4) y librarnos de la tremenda duda (Salmos [72, 2](salmos#c72-v2); [76, 8](salmos#c76-v8) y notas).
 
@@ -5523,19 +5547,19 @@ Esta importante revelación nos ayuda a descubrir el alcance de muchos misterios
 
 [[687]](#rn-687){:#n-687} [51, 17](#c51-v17) Aquí comienza, en el texto hebreo, una letanía de alabanzas con el estribillo «porque es eterna tu misericordia». Cf. Salmos [117, 1](salmos#c117-v1)-4; [135, 1](salmos#c135-v1)-26.
 
-[[688]](#rn-688){:#n-688} [51, 18](#c51-v18) Errante: más que al sentido moral parece aludir a los viajes que para instruirse hizo el autor de este libro sagrado. Véase [34, 12](#c34-v12); [39, 5](#c39-v5). Empieza aquí un pasaje de los más estupendamente ricos en doctrina acerca de la sabiduría, que recuerda los mejores de Salomón. Es en hebreo un poema alfabético que cierra el libro, como el de Proverbios [31, 10](proverbios#c31-v10)-31. Cf, Sabiduría cap. [7](sabiduria#c7).
+[[688]](#rn-688){:#n-688} [51, 18](#c51-v18) **Errante**: más que al sentido moral parece aludir a los viajes que para instruirse hizo el autor de este libro sagrado. Véase [34, 12](#c34-v12); [39, 5](#c39-v5). Empieza aquí un pasaje de los más estupendamente ricos en doctrina acerca de la sabiduría, que recuerda los mejores de Salomón. Es en hebreo un poema alfabético que cierra el libro, como el de Proverbios [31, 10](proverbios#c31-v10)-31. Cf, Sabiduría cap. [7](sabiduria#c7).
 
-[[689]](#rn-689){:#n-689} [51, 26](#c51-v26) Mi ignorancia: He aquí el inevitable punto de partida para elevarse a la sabiduría: La persuasión y confesión de la propia ignorancia, impotencia y maldad. Dios recompensó copiosamente su humildad y le hizo feliz, concediéndole ese don de la sabiduría, con el cual nos vienen todos los demás bienes (Sabiduría [7, 11](sabiduria#c7-v11)). Así es como la verdadera felicidad consiste en levantar el corazón a las cosas celestiales (San Agustín).
+[[689]](#rn-689){:#n-689} [51, 26](#c51-v26) **Mi ignorancia**: He aquí el inevitable punto de partida para elevarse a la sabiduría: La persuasión y confesión de la propia ignorancia, impotencia y maldad. Dios recompensó copiosamente su humildad y le hizo feliz, concediéndole ese don de la sabiduría, con el cual nos vienen todos los demás bienes (Sabiduría [7, 11](sabiduria#c7-v11)). Así es como la verdadera felicidad consiste en levantar el corazón a las cosas celestiales (San Agustín).
 
-[[690]](#rn-690){:#n-690} [51, 27](#c51-v27) La hallé en el conocimiento, esto es, el conocimiento sobrenatural de Dios, en el cual consiste la verdadera fe y la vida eterna (Juan [17, 3](juan#c17-v3)), y no, como algunos traducen, en el conocimiento propio, que era un simple ideal pagano (véase Salmo [118, 37](salmos#c118-v37) y nota). El querer conocer la sabiduría es ya una certeza de tenerla, según nos dice el mismo Dios (Sabiduría [6, 12](sabiduria#c6-v12)-21).
+[[690]](#rn-690){:#n-690} [51, 27](#c51-v27) **La hallé en el conocimiento**: esto es, el conocimiento sobrenatural de Dios, en el cual consiste la verdadera fe y la vida eterna (Juan [17, 3](juan#c17-v3)), y no, como algunos traducen, en el conocimiento propio, que era un simple ideal pagano (véase Salmo [118, 37](salmos#c118-v37) y nota). El querer conocer la sabiduría es ya una certeza de tenerla, según nos dice el mismo Dios (Sabiduría [6, 12](sabiduria#c6-v12)-21).
 
-[[691]](#rn-691){:#n-691} [51, 28](#c51-v28) Fui dueño de mi corazón: ¡Suma conquista! El corazón liberado por la verdad (Juan [8, 32](juan#c8-v32)), se adhiere al único Bien verdadero, con amor de preferencia, esto es, espontánea y desinteresadamente, porque desprecia los otros afectos. Entonces puede "amar a Dios sobre todas las cosas", yendo derecho a Él como una flecha, sediento de Él "como el ciervo desea la fuente" (Salmo [41, 2](salmos#c41-v2)). El que así domina su corazón vale más que un conquistador de ciudades (Proverbios [21, 22](proverbios#c21-v22)). No es otro el secreto que nos da Jesús en las parábolas del tesoro escondido y la perla preciosa (Mateo [13, 44](mateo#c13-v44) ss.).
+[[691]](#rn-691){:#n-691} [51, 28](#c51-v28) **Fui dueño de mi corazón**: ¡Suma conquista! El corazón liberado por la verdad (Juan [8, 32](juan#c8-v32)), se adhiere al único Bien verdadero, con amor de preferencia, esto es, espontánea y desinteresadamente, porque desprecia los otros afectos. Entonces puede «amar a Dios sobre todas las cosas», yendo derecho a Él como una flecha, sediento de Él «como el ciervo desea la fuente» (Salmo [41, 2](salmos#c41-v2)). El que así domina su corazón «vale más que un conquistador de ciudades» (Proverbios [16, 32](proverbios#c16-v32)). No es otro el secreto que nos da Jesús en las parábolas del tesoro escondido y la perla preciosa (Mateo [13, 44](mateo#c13-v44) ss.).
 
-[[692]](#rn-692){:#n-692} [51, 32](#c51-v32) Ardiendo de sed, es decir, que así estamos todos sin saberlo. ¿Qué son sino eso todas nuestras inquietudes y ansias de felicidad? Dios nos llama aquí la atención sobre ello, y a continuación nos ofrece gratis el remedio. El misterio de iniquidad es lo que nos aparta de aprovecharlo. Véase la terrible profecía de Amós [8, 11](amos#c8-v11) ss.
+[[692]](#rn-692){:#n-692} [51, 32](#c51-v32) **Ardiendo de sed**: es decir, que así estamos todos sin saberlo. ¿Qué son sino eso todas nuestras inquietudes y ansias de felicidad? Dios nos llama aquí la atención sobre ello, y a continuación nos ofrece gratis el remedio. El misterio de iniquidad es lo que nos aparta de aprovecharlo. Véase la terrible profecía de Amós [8, 11](amos#c8-v11) ss.
 
-[[693]](#rn-693){:#n-693} [51, 33](#c51-v33) Sin dinero: Así se ofrece el más grande de los bienes. Cf. Isaías [55, 1](isaias#c55-v1) ss. ¿Quién querrá comprar poco?
+[[693]](#rn-693){:#n-693} [51, 33](#c51-v33) **Sin dinero**: Así se ofrece el más grande de los bienes. Cf. Isaías [55, 1](isaias#c55-v1) ss. ¿Quién querrá comprar poco?
 
-[[694]](#rn-694){:#n-694} [51, 34](#c51-v34) Su yugo: Yugo adorable que nos hace felices; ¿qué enamorado no desea el yugo del himeneo? «Yugo suave», que en vez de pesar alivia (Mateo [11, 29](mateo#c11-v29) s.) y que consiste en negar nuestro orgulloso entendimiento razonador (2 Corintios [10, 5](2-corintios#c10-v5)) para poder entender lo que solo se revela a los pequeños (Lucas [10, 21](lucas#c10-v21)), y para creer y seguir las paradojas de Aquel que, antes de imponerlas, demostró ser el Hijo de Dios: paradojas que solo parecen tales a los que no creen en Su amor. Cf. Salmo [112, 7](salmos#c112-v7) y nota.
+[[694]](#rn-694){:#n-694} [51, 34](#c51-v34) **Su yugo**: Yugo adorable que nos hace felices; ¿qué enamorado no desea el yugo del himeneo? «Yugo suave», que en vez de pesar alivia (Mateo [11, 29](mateo#c11-v29) s.) y que consiste en negar nuestro orgulloso entendimiento razonador (2 Corintios [10, 5](2-corintios#c10-v5)) para poder entender lo que solo se revela a los pequeños (Lucas [10, 21](lucas#c10-v21)), y para creer y seguir las paradojas de Aquel que, antes de imponerlas, demostró ser el Hijo de Dios: paradojas que solo parecen tales a los que no creen en Su amor. Cf. Salmo [112, 7](salmos#c112-v7) y nota.
 
 [[695]](#rn-695){:#n-695} [51, 35](#c51-v35) ¡Privilegio de los que confían! Nótese el contraste con Ageo [1, 6](ageo#c1-v6).
 
